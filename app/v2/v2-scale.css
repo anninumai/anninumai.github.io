@@ -38,10 +38,10 @@
 /* Avoid hundreds of filtered compositor surfaces for the wordmark. */
 .v2-site .v2-knit-letter i.is-knit{filter:none}
 /* Keep the fade, but never blur the entire long, image-heavy case study. */
-.v2-site :is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.experiment-v2-case)>main{animation:v2-content-arrive .3s ease-out both}
+.v2-site :is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.experiment-v2-case,.haptics-case)>main{animation:v2-content-arrive .3s ease-out both}
 @keyframes v2-content-arrive{from{opacity:.35}to{opacity:1}}
 /* A slow or failed script must not leave an opaque loading screen forever. */
 .v2-route-loader.is-active{animation:v2-loader-failsafe 3s step-end forwards}
 @keyframes v2-loader-failsafe{to{opacity:0;visibility:hidden}}
 @media(max-width:760px){.v2-site .v2-shared-header{padding-inline:20px}}
-@media(prefers-reduced-motion:reduce){.v2-site :is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.experiment-v2-case)>main{animation:none}}
+@media(prefers-reduced-motion:reduce){.v2-site :is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.experiment-v2-case,.haptics-case)>main{animation:none}}

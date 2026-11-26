@@ -140,32 +140,32 @@ h2:not(.english-heading){font-size:var(--type-heading)!important}
     58%{opacity:.86;filter:blur(2.5px)}
     100%{opacity:1;filter:blur(0);transform:translateY(0)}
   }
-  :is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.experiment-v2-case)>.site-header{
+  :is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.experiment-v2-case,.haptics-case)>.site-header{
     animation:v2-case-soft-reveal .72s cubic-bezier(.22,1,.36,1) both;
   }
-  :is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.experiment-v2-case)>main{
+  :is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.experiment-v2-case,.haptics-case)>main{
     animation:v2-case-soft-reveal .96s .06s cubic-bezier(.22,1,.36,1) both;
   }
 }
 
 /* V2 reading typography — aligned with Humanity Lab / HASSO SOUND. */
-:is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case) p{
+:is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.haptics-case) p{
   font-size:calc(14 * var(--v2-px, 1px));
   font-weight:400;
   line-height:1.4;
   letter-spacing:.1em;
 }
-:is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case) h2:not(.english-heading),
-:is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case) :is(.intro,.lead-copy,.x-v2-lead,.x-v2-project-subtitle,.persol-v2-role-lead,.persol-v2-project-subtitle,.focus-v2-lead,.focus-v2-project-subtitle,.lens-v2-lead,.lens-v2-project-subtitle,.lens-v2-background-lead,.knitted-v2-intent,.knitted-v2-project-subtitle,.display-v2-project-subtitle){
+:is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.haptics-case) h2:not(.english-heading),
+:is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.haptics-case) :is(.intro,.lead-copy,.x-v2-lead,.x-v2-project-subtitle,.persol-v2-role-lead,.persol-v2-project-subtitle,.focus-v2-lead,.focus-v2-project-subtitle,.lens-v2-lead,.lens-v2-project-subtitle,.lens-v2-background-lead,.knitted-v2-intent,.knitted-v2-project-subtitle,.display-v2-project-subtitle){
   font-size:calc(20 * var(--v2-px, 1px))!important;
   font-weight:500;
   line-height:1.8;
   letter-spacing:.09em;
 }
-:is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case) .title-row{
+:is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.haptics-case) .title-row{
   padding-block:calc(22 * var(--v2-px, 1px)) calc(28 * var(--v2-px, 1px));
 }
-:is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.experiment-v2-case) h1{
+:is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.experiment-v2-case,.haptics-case) h1{
   font-size:calc(20 * var(--v2-px, 1px))!important;
   font-weight:500;
   line-height:1.8!important;
@@ -173,10 +173,10 @@ h2:not(.english-heading){font-size:var(--type-heading)!important}
   color:#006fc7;
   white-space:normal;
 }
-:is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.experiment-v2-case) h1 em{
+:is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.experiment-v2-case,.haptics-case) h1 em{
   font-weight:500;
 }
-:is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.experiment-v2-case) :is(h1,h2,h3,h4,p,a,span,dt,dd,li,button,summary,figcaption,strong,em,label){
+:is(.x-v2-case,.persol-v2-case,.display-v2-case,.knitted-v2-case,.focus-v2-case,.lens-v2-case,.experiment-v2-case,.haptics-case) :is(h1,h2,h3,h4,p,a,span,dt,dd,li,button,summary,figcaption,strong,em,label){
   color:#006fc7!important;
 }
 .v2-title-meta{

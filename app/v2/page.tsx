@@ -33,6 +33,7 @@ export const metadata: Metadata = {
 };
 
 const projects = [
+  { title: 'Stop Motion Haptics 東京大学制作展2026 出展', image: '/assets/v2-thumbs/stop-motion-haptics.webp', href: '/v2/stop-motion-haptics' },
   { title: 'PERSOL AI Interview', image: '/assets/v2-thumbs/persol.webp', href: '/v2/persol' },
   { title: '積水ハウス — Key Visual', image: '/assets/v2-thumbs/sekisuihouse.webp', href: '/v2/sekisuihouse' },
   { title: 'Knitted VJ System TOKYO NODE 出展', image: '/assets/v2-thumbs/knitted-vj.webp', href: '/v2/knitted-vj-system' },

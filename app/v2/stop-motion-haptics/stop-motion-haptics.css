@@ -1,0 +1,86 @@
+.haptics-case {
+  --primary: #006fc7;
+}
+
+
+.haptics-section {
+  padding-block: calc(72 * var(--v2-px, 1px));
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: calc(100 * var(--v2-px, 1px));
+}
+
+.haptics-copy {
+  min-width: 0;
+  max-width: calc(780 * var(--v2-px, 1px));
+}
+
+.haptics-section > .section-label {
+  margin-top: 0;
+  font-size: var(--type-support, 11px) !important;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.haptics-copy > .body-copy:first-child { margin-top: 0; }
+
+.haptics-photo { margin: 0; min-width: 0; }
+.haptics-photo a { display: block; }
+.haptics-photo img { display: block; width: 100%; height: auto; }
+.haptics-photo figcaption,
+.haptics-video figcaption {
+  margin-top: calc(12 * var(--v2-px, 1px));
+  color: var(--muted-foreground);
+}
+.haptics-video { margin: calc(36 * var(--v2-px, 1px)) 0 0; }
+.haptics-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #17233a;
+}
+.haptics-hero-photo { margin-bottom: calc(32 * var(--v2-px, 1px)); }
+.haptics-hero-photo img {
+  max-height: calc(760 * var(--v2-px, 1px));
+  object-fit: contain;
+  background: #eeefec;
+}
+.haptics-media-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: calc(20 * var(--v2-px, 1px));
+  margin-top: calc(36 * var(--v2-px, 1px));
+}
+.haptics-exhibition-photos {
+  display: grid;
+  gap: calc(32 * var(--v2-px, 1px));
+  margin-top: calc(36 * var(--v2-px, 1px));
+}
+
+.haptics-exhibition {
+  margin-top: calc(32 * var(--v2-px, 1px));
+  font-size: calc(14 * var(--v2-px, 1px));
+  line-height: 1.9;
+}
+
+.haptics-exhibition dl > div {
+  display: grid;
+  grid-template-columns: calc(60 * var(--v2-px, 1px)) minmax(0, 1fr);
+  gap: calc(16 * var(--v2-px, 1px));
+  padding-block: calc(12 * var(--v2-px, 1px));
+  border-bottom: 1px solid var(--border);
+}
+
+.haptics-exhibition dt { color: var(--muted-foreground); }
+.haptics-exhibition dd { margin: 0; }
+.haptics-exhibition a {
+  display: inline-block;
+  padding-block: calc(18 * var(--v2-px, 1px));
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}
+
+@media (max-width: 760px) {
+  .haptics-section { padding-block: calc(48 * var(--v2-px, 1px)); }
+  .haptics-media-pair { gap: calc(12 * var(--v2-px, 1px)); }
+  .haptics-media-pair:not(.haptics-comparison) { grid-template-columns: 1fr; }
+}

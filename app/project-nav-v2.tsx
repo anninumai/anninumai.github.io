@@ -1,4 +1,5 @@
 const projects = [
+  ['/v2/stop-motion-haptics', 'Stop Motion Haptics'],
   ['/v2/persol', 'PERSOL AI Interview'],
   ['/v2/sekisuihouse', '積水ハウス — Key Visual'],
   ['/v2/knitted-vj-system', 'Knitted VJ System'],
