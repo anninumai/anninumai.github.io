@@ -17,7 +17,7 @@ export default function KohoTokyoV2() {
     title={<h1 id="project-title">広報東京都</h1>}
     titleLabel="広報東京都 2023年9月号"
     subtitle=""
-    summary="「広報東京都」2023年9月号の表紙企画・デザインを、STUDIO HOLIDAYのチームで担当した。『ブルーピリオド』の絵と東京のアートを重ね、企画からラフ制作、表紙のビジュアルデザインまで携わった。"
+    summary="「広報東京都」2023年9月号の表紙を企画・デザインした。"
     role={['ビジュアルデザイン', 'コンセプトデザイン', 'エディトリアル']}
     period="2023.06–08"
     tools={['Figma', 'Illustrator', 'Photoshop']}

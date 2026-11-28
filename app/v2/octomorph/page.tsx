@@ -41,7 +41,7 @@ export default function OctomorphV2() {
           <ProjectIntroV2
             title={<h1 id="project-title">OCTOMORPH</h1>}
             subtitle="メディア芸術祭アフターイベント｜渋谷サクラステージ 4F・404 Not Found"
-            summary="メディア芸術祭アフターイベントにて、チームたこくりのもう一人のVJ担当とライブVJを行った。二人の映像を重ねて同時に操作できるシステムを設計・制作し、映像制作も担当した。"
+            summary="文化庁メディア芸術祭のアフターイベントでライブVJを担当。二人のVJの映像を重ねて同時に操作できるシステムを設計・制作し、本番の映像制作と操作を行った。"
             role={['ビジュアルデザイン', 'モーションデザイン', 'ライブパフォーマンス']}
             tools={['TouchDesigner']}
             team="チームたこくり"
