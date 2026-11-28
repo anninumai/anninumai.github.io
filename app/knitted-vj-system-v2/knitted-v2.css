@@ -234,9 +234,10 @@
 }
 
 .v2-site main:has(#project-title) .knitted-v2-process figure.project-process-media {
-  width: 100% !important;
+  width: 100vw !important;
   max-width: none !important;
-  margin-inline: 0 !important;
+  margin-inline: calc(-1 * var(--project-media-left)) 0 !important;
+  margin-block: calc(32 * var(--v2-px, 1px)) 0 !important;
 }
 
 .knitted-v2-case .project-switch {
