@@ -233,7 +233,7 @@
   object-fit: cover;
 }
 
-.v2-site .knitted-v2-case .knitted-v2-process figure.project-process-media {
+.v2-site main:has(#project-title) .knitted-v2-process figure.project-process-media {
   width: 100% !important;
   max-width: none !important;
   margin-inline: 0 !important;
