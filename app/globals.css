@@ -115,7 +115,7 @@ figcaption{font-size:calc(11 * var(--v2-px, 1px));line-height:1.7;letter-spacing
 
 /* Portfolio type scale */
 :root{
-  --type-body:calc(10 * var(--v2-px, 1px));
+  --type-body:calc(11.5 * var(--v2-px, 1px));
   --type-lead:calc(20 * var(--v2-px, 1px));
   --type-heading:calc(32 * var(--v2-px, 1px));
   --type-support:calc(10 * var(--v2-px, 1px));
@@ -491,7 +491,7 @@ h2:not(.english-heading){font-size:var(--type-heading)!important}
 .v2-site section:has(.body-copy):has(figure,video) {
   padding-block: calc(64 * var(--v2-px, 1px)) !important;
 }
-.v2-site section:has(.body-copy) :is(figure,video,img):not(.experiment-v2-gallery *):not([class*="gallery"] *) {
+.v2-site section:has(.body-copy) :is(figure,video,img,.haptics-media-pair,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.characters-v2-pair):not(.experiment-v2-gallery *):not([class*="gallery"] *) {
   max-width: calc(672 * var(--v2-px, 1px)) !important;
   margin-inline: 0 auto !important;
 }
