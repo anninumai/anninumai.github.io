@@ -42,13 +42,11 @@ export function UprightImage({
 export function UprightPhoto({
   src,
   alt,
-  caption,
   width,
   height,
 }: {
   src: string;
   alt: string;
-  caption: string;
   width: number;
   height: number;
 }) {
@@ -65,7 +63,6 @@ export function UprightPhoto({
       >
         {photo}
       </button>
-      <figcaption>{caption}</figcaption>
       <dialog
         ref={dialogRef}
         className="knitted-v2-photo-dialog"

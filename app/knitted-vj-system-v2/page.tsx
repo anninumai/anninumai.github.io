@@ -1,3 +1,4 @@
+import { ProjectProcessPlateV2 } from '../project-process-plate-v2';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { V2Header } from '../v2/v2-header';
@@ -37,13 +38,11 @@ function Label({ children }: { n: string; children: ReactNode }) {
 function Photo({
   name,
   alt,
-  caption,
   priority = false,
   className = '',
 }: {
   name: string;
   alt: string;
-  caption: string;
   priority?: boolean;
   className?: string;
 }) {
@@ -60,7 +59,6 @@ function Photo({
           priority={priority}
         />
       </a>
-      <figcaption>{caption}</figcaption>
     </figure>
   );
 }
@@ -109,7 +107,6 @@ export default function KnittedVJSystemV2() {
             </p>
             <figure className="knitted-v2-performance-video">
               <video
-                controls
                 autoPlay
                 muted
                 loop
@@ -127,20 +124,17 @@ export default function KnittedVJSystemV2() {
                 />
                 お使いのブラウザでは動画を再生できません。
               </video>
-              <figcaption>TOKYO NODEでのライブパフォーマンス。</figcaption>
             </figure>
             <div className="knitted-v2-sensory-pair">
               <UprightPhoto
                 src={`${base}hands.webp`}
                 alt="糸の張力を感じながら編む演者の手"
-                caption="糸の抵抗を感じ、手の力と動きを調整する。"
                 width={2000}
                 height={1333}
               />
               <Photo
                 name="interface.webp"
                 alt="衣装、演者の手、糸、センサーがつながる装置"
-                caption="身体と素材、計算機が接する場所。"
               />
             </div>
           </div>
@@ -152,7 +146,6 @@ export default function KnittedVJSystemV2() {
             <Photo
               name="exhibition.webp"
               alt="TOKYO NODEの展示空間に掲示された攻殻機動隊のビジュアル"
-              caption="攻殻機動隊展 Ghost and the Shell — 会場の風景。"
             />
             <div className="knitted-v2-context-copy">
               <p className="body-copy">
@@ -176,18 +169,7 @@ export default function KnittedVJSystemV2() {
               <p className="body-copy">
                 当初は糸の張力の強弱を連続的に映像へ反映する仕組みを検討していましたが、本番での安定性と演者の操作の分かりやすさを優先し、一定の閾値を超えたときに映像を生成する方式へ変更しました。構想、試作、映像制作、協働、本番運用まで一貫して進めました。
               </p>
-              <div className="knitted-v2-tech-pair">
-                <Photo
-                  name="touchdesigner.webp"
-                  alt="映像生成を実装したTouchDesignerの制作画面"
-                  caption="映像の生成・連なり・変形・消失をTouchDesignerで実装。"
-                />
-                <Photo
-                  name="system.webp"
-                  alt="糸とセンサーを取り付けたライブ用の操作機材"
-                  caption="約1週間で試作し、本番運用したライブシステム。"
-                />
-              </div>
+              <ProjectProcessPlateV2 name="knitted-system" alt="TouchDesignerの制作画面と、糸・センサーを取り付けた操作機材をまとめたシステムの制作記録" />
             </div>
           </div>
         </section>

@@ -1,0 +1,12 @@
+.beginning-case .experiment-v2-hero-figure a{background:#fff}
+.beginning-case .experiment-v2-hero-figure img{height:auto;max-height:none;aspect-ratio:3/2;object-fit:contain;background:#fff}
+.beginning-case .experiment-v2-hero.wrap{width:100%;max-width:none;padding-inline:0;padding-bottom:48px}
+.beginning-overview{width:100%;max-width:var(--v2-page-width);margin-inline:auto;padding-inline:var(--gutter)}
+.beginning-case .beginning-photo-story.wrap{display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-width:none;margin-inline:0;padding-inline:0;gap:0;padding-bottom:80px}
+.beginning-photo-story figure{margin:0;width:100%;min-width:0}
+.beginning-photo-story a{display:block}
+.beginning-photo-story img{display:block;width:100%;height:auto}
+@media(max-width:700px){
+  .beginning-case .experiment-v2-hero.wrap{padding-bottom:32px}
+  .beginning-case .beginning-photo-story.wrap{padding-bottom:48px}
+}

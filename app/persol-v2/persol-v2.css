@@ -261,6 +261,15 @@
   height: auto;
 }
 
+.persol-v2-plate > a {
+  border: 0;
+  background: #f0eef1;
+}
+
+.persol-v2-plate picture {
+  display: block;
+}
+
 .persol-v2-pair {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -445,4 +454,57 @@
     animation: none !important;
     transition: none !important;
   }
+}
+
+/* A responsive wall of actual interface crops, inspired by the reference. */
+.persol-hero-mosaic {position:relative;min-height:100svh;overflow:hidden;background:#cececc url("/assets/persol/hero-ui/motif-background-hq.webp") center / cover no-repeat}
+.persol-mosaic-canvas {
+  position:absolute;left:50%;top:50%;
+  width:max(1500px,128vw);aspect-ratio:2100/1300;
+  transform:translate(-50%,-50%);
+}
+.persol-mosaic-card {
+  position:absolute;overflow:hidden;
+  border-radius:10px;background:#fff;
+  box-shadow:0 2px 8px rgb(0 0 0 / .025);
+}
+.persol-mosaic-card img {display:block;width:100%;height:100%;object-fit:cover}
+.v2-site main:has(#project-title) > .hero.wrap .persol-hero-mosaic {background:#cececc url("/assets/persol/hero-ui/motif-background-hq.webp") center / cover no-repeat}
+.v2-site main:has(#project-title) > .hero.wrap .persol-hero-mosaic .persol-mosaic-card img {
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+}
+@media(max-width:760px) {
+  .persol-mosaic-canvas {width:1300px;left:45%}
+  .persol-mosaic-card {border-radius:7px}
+}
+
+.persol-mosaic-card.persol-mosaic-phone{border-radius:0;background:transparent;box-shadow:none}
+
+/* Process plates align to the right at two-thirds of the desktop viewport. */
+.v2-site .persol-v2-case main:has(#project-title) .persol-v2-photo {
+  --persol-body-visual-width:66.666667vw;
+  width:var(--persol-body-visual-width);
+  max-width:none;
+  margin-inline:calc(100vw - var(--persol-body-visual-width) - var(--gutter) - var(--project-media-left)) 0;
+}
+.v2-site .persol-v2-case main:has(#project-title) .persol-v2-photo figcaption {
+  padding-inline:0;
+}
+@media(max-width:760px) {
+  .v2-site .persol-v2-case main:has(#project-title) .persol-v2-photo {
+    --persol-body-visual-width:calc(100vw - 2 * var(--gutter));
+  }
+}
+
+/* Give the finished film a separate, full-width presentation after the process. */
+.v2-site .persol-v2-case .persol-v2-additional {
+  padding-bottom:0;
+}
+.v2-site .persol-v2-case .persol-v2-showcase {
+  padding-top:clamp(56px,7vw,104px);
+}
+.v2-site .persol-v2-case main:has(#project-title) .persol-v2-showcase .persol-v2-film {
+  width:100%;
+  max-width:none;
+  margin:0;
 }

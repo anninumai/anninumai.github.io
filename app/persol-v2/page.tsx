@@ -4,6 +4,8 @@ import { V2Header } from '../v2/v2-header';
 import type { ReactNode } from 'react';
 import { ProjectNavV2 } from '../project-nav-v2';
 import { PersolIntro } from './persol-intro';
+import { PersolHeroMosaic } from './persol-hero-mosaic';
+import plateSizes from './persol-plate-sizes.json';
 import './persol-v2.css';
 
 export const dynamic = 'force-static';
@@ -16,19 +18,8 @@ export const metadata: Metadata = {
 
 const base = '/assets/persol/';
 
-const sizes: Record<string, [number, number]> = {
-  'hero-together.webp': [1672, 941],
-  'agent-directions.webp': [3044, 1706],
-  'agent-ui.webp': [2822, 1780],
-  'interview-selected.webp': [1546, 1106],
-  'device-check.webp': [2940, 876],
-  'notifications.webp': [1946, 1408],
-  'loading-states.webp': [2052, 1750],
-  'interview-states.webp': [1948, 1930],
-  'brand-system.webp': [3140, 1006],
-  'color-rationale.webp': [1772, 1362],
-  'future-network.webp': [1168, 1388],
-  'future-career-park.webp': [1108, 1394],
+const sizes: Record<string, number[]> = {
+  ...plateSizes,
   'interviewer-hypotheses.webp': [1918, 1008],
 };
 
@@ -43,30 +34,29 @@ function Label({ children }: { n: string; children: ReactNode }) {
 function Photo({
   name,
   alt,
-  caption,
   priority = false,
   className = '',
 }: {
   name: string;
   alt: string;
-  caption: string;
   priority?: boolean;
   className?: string;
 }) {
   const [width, height] = sizes[name];
   return (
-    <figure className={`persol-v2-photo ${className}`}>
+    <figure className={`persol-v2-photo${name.startsWith('plates/') ? ' persol-v2-plate' : ''} ${className}`}>
       <a href={`${base}${name}`} target="_blank" rel="noreferrer" aria-label={`${alt}を拡大`}>
-        <Image
+        <picture>
+          <Image
           unoptimized
           src={`${base}${name}`}
           alt={alt}
           width={width}
           height={height}
           priority={priority}
-        />
+          />
+        </picture>
       </a>
-      <figcaption>{caption}</figcaption>
     </figure>
   );
 }
@@ -80,16 +70,7 @@ export default function PersolV2() {
 
       <main>
         <section className="hero wrap persol-v2-hero" aria-labelledby="project-title">
-          <figure className="persol-v2-hero-visual">
-            <Image
-              unoptimized
-              src={`${base}hero-together.webp`}
-              alt="AIキャラクターMikaと、We're in this togetherのメッセージ"
-              width={1672}
-              height={941}
-              priority
-            />
-          </figure>
+          <PersolHeroMosaic />
           <PersolIntro />
         </section>
 
@@ -97,37 +78,12 @@ export default function PersolV2() {
           <Label n="01">CHARACTER INTERACTION</Label>
           <div>
             <p className="body-copy">
-              候補者と同じ目線に立ちながら、少し見守りたくなるパートナーであり、キャラクターの性格や振る舞いを損なわず、候補者が迷わず操作できるインターフェースやインタラクションを検討
+              特に注力したのは、利用者とAIの関係性です。人とAIの関係や、キャラクターへの愛着・安心感に関する学術研究、先行事例を調査しました。調査をもとに複数の仮説やアイデアを提案し、チームで議論して、フィードバックを受けて練り直す。このサイクルを繰り返しながら、画面やキャラクターとのインタラクションへ落とし込みました。
             </p>
-            <div className="persol-v2-pair">
-              <Photo
-                name="agent-directions.webp"
-                alt="AIキャラクターと候補者の関係性を比較した資料"
-                caption="候補者とAIの関係性を複数の方向から検討。"
-              />
-              <Photo
-                name="agent-ui.webp"
-                alt="AIキャラクターの振る舞いをUIへ展開した資料"
-                caption="キャラクターの役割と振る舞いを具体的なUIへ展開。"
-              />
-            </div>
-            <figure className="persol-v2-film">
-              {/* oxlint-disable-next-line jsx-a11y/media-has-caption -- The supplied source has no caption track. */}
-              <video
-                controls
-                autoPlay
-                muted
-                loop
-                playsInline
-                preload="metadata"
-                poster={`${base}hero-together.webp`}
-                aria-label="WITTOのコンセプトムービー"
-              >
-                <source src={`${base}character-interaction.mp4`} type="video/mp4" />
-                お使いのブラウザーでは動画を再生できません。
-              </video>
-              <figcaption>WITTOのコンセプトムービー。</figcaption>
-            </figure>
+            <Photo
+              name="plates/character-exploration.webp"
+              alt="AIキャラクターの方向性と、振る舞いをUIへ展開した検討をまとめた図版"
+            />
           </div>
         </section>
 
@@ -136,47 +92,26 @@ export default function PersolV2() {
             <Label n="02">UI / ACCESSIBILITY</Label>
             <div>
               <p className="body-copy">
-                AI面接では、接続や録画の失敗が選考結果への不安に直結します。そこで、現在地、マイク・カメラの状態、待ち時間、正常・エラー通知を整理し、配色、可読性、情報の強弱など、アクセシビリティの観点を含めてUIを検討しました。候補者が「いま何が起きているか」「次に何をすればよいか」を判断できる状態設計を目指しました。各状態に対して複数のUI案を制作し、それぞれの違いと判断理由を資料化したうえで、デザイナーとしてレビューの場で提案・説明しました。仕様が変化するなかでも継続的にレビューを重ね、フィードバックを受けて案を具体化しながら、それぞれの専門性を持ち寄り、チームで体験を設計しました。
+                利用者が途中で離脱せず、迷わず面接を進められるよう、入力項目の整理やマイクの配置など、アクセシビリティ設計にも取り組みました。現在地、マイク・カメラの状態、待ち時間、正常・エラー通知を整理し、「いま何が起きているか」「次に何をすればよいか」が伝わるUIを目指しました。
               </p>
-              <div className="persol-v2-ui-grid">
-                <Photo
-                  name="interview-selected.webp"
-                  alt="現在地と完了状態を示すAI面接画面"
-                  caption="現在地と、完了した工程の情報の強弱を整理。"
-                />
-                <Photo
-                  name="device-check.webp"
-                  alt="マイクとカメラの接続確認画面"
-                  caption="面接前にマイク・カメラの状態を確認。"
-                />
-                <Photo
-                  name="loading-states.webp"
-                  alt="接続待ち時間の複数のUI案"
-                  caption="待ち時間にも状態と変化が伝わる表示を比較。"
-                />
-                <Photo
-                  name="notifications.webp"
-                  alt="正常時とエラー時の通知UI案"
-                  caption="正常・エラー状態を簡潔に伝える通知を検討。"
-                />
-              </div>
+              <p className="body-copy">
+                各状態に対して複数のUI案を制作し、違いと判断理由を資料化。レビューで提案・説明し、フィードバックを受けて修正するサイクルを重ねながら、チームでデザインを具体化しました。
+              </p>
               <Photo
-                name="brand-system.webp"
-                alt="WITTOのネーミング、カラー、書体、ロゴ、UI、AIキャラクターを整理したFigmaのデザインルール"
-                caption="Figmaで整理したネーミング、カラー、書体、ロゴ、UIとキャラクターのデザインルール。"
-                className="persol-v2-design-reference"
+                name="plates/progress-comparison.webp"
+                alt="面接の現在地と完了状態について、選定案と複数の比較案をまとめた図版"
               />
               <Photo
-                name="color-rationale.webp"
-                alt="複数の配色案と選定理由を比較したトンマナ検討資料"
-                caption="配色の候補を比較し、目指すトンマナと選定理由を整理。"
-                className="persol-v2-design-reference"
+                name="plates/connection-flow.webp"
+                alt="接続開始、マイク確認、発話、カメラ確認の4画面を同じ大きさで並べた図版"
               />
               <Photo
-                name="interview-states.webp"
-                alt="複数のAI面接UI案を比較した資料"
-                caption="各状態に対する選択肢と判断理由を資料化し、レビューで提案。"
-                className="persol-v2-review"
+                name="plates/waiting-feedback.webp"
+                alt="待機中の表示案と、正常・エラー時の通知をまとめた図版"
+              />
+              <Photo
+                name="plates/brand-direction.webp"
+                alt="配色の比較・判断理由と、カラー・書体・ロゴ・キャラクターのルールをまとめた図版"
               />
             </div>
           </div>
@@ -194,25 +129,34 @@ export default function PersolV2() {
             <p className="body-copy">
               こうした検討は、現在の<a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener noreferrer">OpenAIのdots</a>や<a href="https://x.ai/bot" target="_blank" rel="noopener noreferrer">xAIのGrok Bot</a>に見られる、文脈を理解し、自律的に動くAIの方向性とも重なると考えています。人がAIとどんな距離感で関わり、何を任せられるのか。目の前の使いやすさだけでなく、その先の関係性まで視野に入れた取り組みとなりました。
             </p>
-            <div className="persol-v2-proposal-pair">
-              <Photo
-                name="future-network.webp"
-                alt="自律型タレント・ディスカバリー・ネットワークのコンセプト資料"
-                caption="将来の体験案：自律型タレント・ディスカバリー・ネットワーク。"
-              />
-              <Photo
-                name="future-career-park.webp"
-                alt="AIエージェントによる転職フェアのコンセプト資料"
-                caption="将来の体験案：AIエージェントによる転職フェア。"
-              />
-            </div>
+            <Photo
+              name="plates/future-concepts.webp"
+              alt="自律型タレント・ディスカバリー・ネットワークとAIエージェントによる転職フェアの2つの構想"
+            />
             <Photo
               name="interviewer-hypotheses.webp"
               alt="人間型、ロボット型、抽象型のAI面接官を比較した仮説資料"
-              caption="アバター表現の3つの方向性を比較。"
               className="persol-v2-research-evidence"
             />
           </div>
+        </section>
+
+        <section className="persol-v2-showcase" id="concept-film" aria-label="コンセプトムービー">
+          <figure className="persol-v2-film">
+            {/* oxlint-disable-next-line jsx-a11y/media-has-caption -- The supplied source has no caption track. */}
+            <video
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              poster={`${base}hero-together.webp`}
+              aria-label="WITTOのコンセプトムービー"
+            >
+              <source src={`${base}character-interaction.mp4`} type="video/mp4" />
+              お使いのブラウザーでは動画を再生できません。
+            </video>
+          </figure>
         </section>
 
         <ProjectNavV2 current="/v2/persol" />

@@ -1,3 +1,4 @@
+import { ProjectProcessPlateV2 } from '../project-process-plate-v2';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { V2Header } from '../v2/v2-header';
@@ -35,13 +36,11 @@ function Label({ children }: { n: string; children: ReactNode }) {
 function Photo({
   src,
   alt,
-  caption,
   priority = false,
   className = '',
 }: {
   src: string;
   alt: string;
-  caption?: string;
   priority?: boolean;
   className?: string;
 }) {
@@ -58,7 +57,7 @@ function Photo({
           priority={priority}
         />
       </a>
-      {caption ? <figcaption>{caption}</figcaption> : null}
+
     </figure>
   );
 }
@@ -86,6 +85,7 @@ export default function XCoutureV2() {
             period="2021.11–2022.02"
             tools={['Notion', 'Blender', 'Photoshop']}
             team="X couture・CGインターンチーム"
+            links={[{ label: 'yoshiokubo 2022 A/W ショー映像', href: 'https://www.youtube.com/watch?v=PF7KoWcs-2U' }]}
             credits={[
               { label: 'プロジェクト', value: 'X couture' },
               { label: 'ファッション協業', value: 'yoshiokubo' },
@@ -100,30 +100,8 @@ export default function XCoutureV2() {
             <p className="body-copy">
               CGは、当時の私にとって未知の技術領域でした。分からないことを曖昧にしたまま進めるのではなく、プロジェクトマネジメントに加えて自分も制作へ参加し、知らない技術でも面白がって学びながら、メンバーとの対話に必要な共通言語を獲得しました。得た知識を共有し、専門の異なるメンバー同士をつなぐことで、PMがすべてを理解して指示するのではなく、互いの分からなさや困りごとを共有し、それぞれの得意を持ち寄って目標へ進めるチームを目指しました。
             </p>
-            <div className="x-v2-production-pair">
-              <Photo
-                src="/assets/blender.webp"
-                alt="Blenderで写真に合わせてデジタルドレスを調整する制作工程"
-                caption="3DCGによるドレスの調整。"
-              />
-              <Photo
-                src="/assets/compositing.webp"
-                alt="Photoshopで人物写真とデジタルドレスを合成する制作工程"
-                caption="人物写真と3Dドレスの合成。"
-              />
-            </div>
-            <div className="x-v2-learning-pair">
-              <Photo
-                src="/assets/technical-report-detail.webp"
-                alt="3DCGと画像合成の作業内容と課題を記録した活動報告"
-                caption="自分も制作へ参加し、作業内容と課題を共有。"
-              />
-              <Photo
-                src="/assets/knowledge.webp"
-                alt="CG基礎や衣服モデリングの学習資料を集約した技術ラボ"
-                caption="制作で得た知識を、チームで再利用できる形へ。"
-              />
-            </div>
+            <ProjectProcessPlateV2 name="x-production" alt="Blenderでのドレス調整とPhotoshopでの人物合成をまとめた制作工程" />
+            <ProjectProcessPlateV2 name="x-learning" alt="活動報告と技術ラボをまとめたチーム内の知識共有資料" />
           </div>
         </section>
 
@@ -137,8 +115,7 @@ export default function XCoutureV2() {
               <Photo
                 src="/assets/team-management.webp"
                 alt="情報共有と作業ルール、メンバー編成、面談・技術レビューの予定をまとめたNotionの全体画面"
-                caption="Notionに情報共有のルールと、面談・技術レビューの流れを集約。"
-                className="x-v2-management"
+                className="x-v2-management project-process-media"
               />
             </div>
           </div>
@@ -152,7 +129,7 @@ export default function XCoutureV2() {
             </p>
             <figure className="x-v2-runway-film">
               <iframe
-                src="https://www.youtube-nocookie.com/embed/PF7KoWcs-2U?autoplay=1&mute=1&loop=1&playlist=PF7KoWcs-2U&playsinline=1&rel=0"
+                src="https://www.youtube-nocookie.com/embed/PF7KoWcs-2U?autoplay=1&mute=1&loop=1&playlist=PF7KoWcs-2U&playsinline=1&controls=0&rel=0"
                 title="yoshiokubo 2022 A/W Collection"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowFullScreen
@@ -162,7 +139,6 @@ export default function XCoutureV2() {
             <Photo
               src="/assets/fashion-week-team.webp"
               alt="Rakuten Fashion Week TOKYOでのチーム集合写真"
-              caption="Rakuten Fashion Week TOKYO 2022 A/Wでのチーム。"
               className="x-v2-team-photo"
             />
           </div>

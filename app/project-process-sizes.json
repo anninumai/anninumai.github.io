@@ -1,0 +1,34 @@
+{
+  "focus-character": {
+    "width": 2600,
+    "height": 1882
+  },
+  "focus-context": {
+    "width": 2600,
+    "height": 841
+  },
+  "focus-research": {
+    "width": 2600,
+    "height": 4400
+  },
+  "x-production": {
+    "width": 2600,
+    "height": 775
+  },
+  "x-learning": {
+    "width": 2600,
+    "height": 3411
+  },
+  "knitted-system": {
+    "width": 2600,
+    "height": 917
+  },
+  "haptics-testing": {
+    "width": 2600,
+    "height": 918
+  },
+  "sekisui-studies": {
+    "width": 2600,
+    "height": 3082
+  }
+}

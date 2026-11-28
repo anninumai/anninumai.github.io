@@ -36,13 +36,11 @@ function Label({ children }: { n: string; children: ReactNode }) {
 function Photo({
   name,
   alt,
-  caption,
   priority = false,
   className = '',
 }: {
   name: string;
   alt: string;
-  caption: string;
   priority?: boolean;
   className?: string;
 }) {
@@ -59,7 +57,6 @@ function Photo({
           priority={priority}
         />
       </a>
-      <figcaption>{caption}</figcaption>
     </figure>
   );
 }
@@ -116,12 +113,10 @@ export default function KnittedDisplayV2() {
               <Photo
                 name="display-touch.webp"
                 alt="展示された編みスクリーンに触れる来場者"
-                caption="見る画面から、素材へ働きかける画面へ。"
               />
               <Photo
                 name="display-hanging.webp"
                 alt="壁から垂れる青と白の編みスクリーン"
-                caption="生活空間に溶け込む、柔らかな表示面。"
               />
             </div>
           </div>
@@ -137,8 +132,7 @@ export default function KnittedDisplayV2() {
               <Photo
                 name="requirements.webp"
                 alt="編みスクリーンの成立条件と構造を整理した資料"
-                caption="見え方の仮説と、試作に必要な成立条件を整理。"
-                className="display-v2-requirements"
+                className="display-v2-requirements project-process-media"
               />
             </div>
           </div>
@@ -159,7 +153,6 @@ export default function KnittedDisplayV2() {
             <Photo
               name="exhibition-wide.webp"
               alt="編みスクリーンと編み花を組み合わせた展示空間"
-              caption="素材から生まれた反応を、4人による展示と次の問いへ展開。"
               className="display-v2-exhibition"
             />
           </div>

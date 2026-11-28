@@ -1,3 +1,4 @@
+import { ProjectProcessPlateV2 } from '../../project-process-plate-v2';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { V2Header } from '../v2-header';
@@ -60,7 +61,7 @@ const photos = {
   'pen-after': { width: 1600, height: 900, alt: '変形後、四角い部分が連なってずれた形になった画面内のペン' },
 };
 
-function Photo({ name, caption, priority = false }: { name: keyof typeof photos; caption?: string; priority?: boolean }) {
+function Photo({ name, priority = false }: { name: keyof typeof photos; priority?: boolean }) {
   const photo = photos[name];
   const src = `/assets/stop-motion-haptics/${name}.webp`;
   return (
@@ -69,7 +70,7 @@ function Photo({ name, caption, priority = false }: { name: keyof typeof photos;
         <Image unoptimized src={src} alt={photo.alt} width={photo.width} height={photo.height}
           priority={priority} sizes="(max-width: 760px) 90vw, 780px" />
       </a>
-      {caption && <figcaption>{caption}</figcaption>}
+
     </figure>
   );
 }
@@ -91,6 +92,7 @@ export default function StopMotionHaptics() {
             role={['企画・コンセプト', '触覚の探索・体験設計', 'ストップモーション', '3Dモデリング']}
             tools={['コマ撮り', '3Dプリント']}
             team="共同制作"
+            links={[{ label: '東京大学制作展2026 公式サイト', href: 'https://www.iiiexhibition.com/i3e20' }]}
           />
         </section>
         {sections.map((section) => (
@@ -101,44 +103,32 @@ export default function StopMotionHaptics() {
               {section.id === 'approach' && (
                 <>
                 <figure className="haptics-video">
-                  <video controls muted loop playsInline preload="metadata"
+                  <video autoPlay muted loop playsInline preload="metadata"
                     width={1440} height={810}
                     poster="/assets/stop-motion-haptics/pen-interaction-poster.webp"
-                    aria-label="指でペンを転がし、変形を確かめる操作の映像"
-                    aria-describedby="pen-video-caption">
+                    aria-label="指でペンを転がし、変形を確かめる操作の映像">
                     <source src="/assets/stop-motion-haptics/pen-interaction.mp4" type="video/mp4" />
                     <track kind="captions" src="/assets/stop-motion-haptics/pen-interaction.vtt"
                       srcLang="ja" label="映像の説明" />
                     <a href="/assets/stop-motion-haptics/pen-interaction.mp4">操作の映像を開く</a>
                   </video>
-                  <figcaption id="pen-video-caption">指で転がすと、ペンの形が変わる。動かしながら変化を確かめる操作の様子。</figcaption>
                 </figure>
                 <div className="haptics-media-pair haptics-comparison" role="group" aria-label="ペンの変形前後の比較">
-                  <Photo name="pen-before" caption="変形前：まっすぐなペンを転がす。" />
-                  <Photo name="pen-after" caption="変形後：形の変化に合わせ、刺激の位置も変わる。" />
+                  <Photo name="pen-before" />
+                  <Photo name="pen-after" />
                 </div>
                 </>
               )}
               {section.id === 'process' && (
-                <div className="haptics-media-pair">
-                  <Photo name="pen-touch" caption="指先にデバイスを装着したまま、画面を操作。" />
-                  <Photo name="carrot-touch" caption="にんじんを切る動作を、映像と触覚で体験。" />
-                </div>
+                <ProjectProcessPlateV2 name="haptics-testing" alt="ペンとにんじんの操作を比較した、指先の触覚と画面の動きの検証" />
               )}
               {section.id === 'exhibition' && (
                 <>
                 <div className="haptics-exhibition-photos">
-                  <Photo name="exhibition" caption="東京大学制作展2026での展示。" />
-                  <Photo name="visitor" caption="画面をのぞき込み、指先で操作する来場者。" />
+                  <Photo name="exhibition" />
+                  <Photo name="visitor" />
                 </div>
-                <div className="haptics-exhibition">
-                  <dl>
-                    <div><dt>会期</dt><dd>2026年11月12日（木）〜11月16日（月）</dd></div>
-                    <div><dt>会場</dt><dd>東京大学 本郷キャンパス 工学部2号館</dd></div>
-                    <div><dt>主催</dt><dd>東京大学大学院情報学環・学際情報学府</dd></div>
-                  </dl>
-                  <a href="https://www.iiiexhibition.com/i3e20" target="_blank" rel="noreferrer">東京大学制作展2026 公式サイト ↗</a>
-                </div>
+
                 </>
               )}
             </div>

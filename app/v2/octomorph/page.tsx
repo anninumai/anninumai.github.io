@@ -56,7 +56,6 @@ export default function OctomorphV2() {
             </p>
             <figure className="octomorph-v2-output">
               <video
-                controls
                 autoPlay
                 muted
                 loop
@@ -69,9 +68,8 @@ export default function OctomorphV2() {
                 <track kind="captions" src={`${base}vj-output.vtt`} srcLang="ja" label="映像の説明" />
                 お使いのブラウザでは動画を再生できません。
               </video>
-              <figcaption>制作したVJ映像。</figcaption>
             </figure>
-            <figure className="octomorph-v2-interface">
+            <figure className="octomorph-v2-interface project-process-media">
               <a href={`${base}system-interface.webp`} target="_blank" rel="noreferrer" aria-label="TouchDesignerの操作画面を拡大">
                 <Image
                   unoptimized
@@ -82,7 +80,6 @@ export default function OctomorphV2() {
                   loading="lazy"
                 />
               </a>
-              <figcaption>映像のレイヤーを操作するための画面。</figcaption>
             </figure>
           </div>
         </section>

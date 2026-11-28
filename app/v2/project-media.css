@@ -1,0 +1,76 @@
+/* Full-width project media. Text retains its existing columns and gutters.
+   The offset includes the centered page gutter and, inside section-grid,
+   its label column. Gallery descendants inherit a zero offset. */
+.v2-site main:has(#project-title) {
+  --project-column-gap:clamp(calc(36 * var(--v2-px)),5vw,calc(88 * var(--v2-px)));
+  --project-page-inset:calc((100vw - var(--v2-page-width)) / 2 + var(--gutter));
+  --project-media-left:var(--project-page-inset);
+}
+.v2-site main:has(#project-title) .section-grid {
+  --project-media-left:calc(var(--project-page-inset) + max(calc(150 * var(--v2-px)),calc((var(--v2-page-width) - 2 * var(--gutter) - var(--project-column-gap)) * .2125)) + var(--project-column-gap));
+}
+.v2-site .koho-tokyo-v2-case main:has(#project-title) .experiment-v2-section { --project-media-left:var(--project-page-inset); }
+.v2-site main:has(#project-title) :is(.experiment-v2-hero-figure,.experiment-v2-detail,.persol-v2-hero-visual,.persol-v2-photo,.persol-v2-film,.focus-v2-figure,.lens-v2-image,.x-v2-photo,.x-v2-runway-film,.knitted-v2-hero-photo,.knitted-v2-photo,.knitted-v2-performance-video,.display-v2-hero-photo,.display-v2-photo,.haptics-hero-photo,.haptics-photo,.haptics-video,.octomorph-v2-hero-media,.octomorph-v2-output,.octomorph-v2-interface,.koho-tokyo-v2-gallery,.characters-v2-gallery,.characters-v2-pair,.summer-v2-gallery,.sekisui-v2-final-media,.sekisui-v2-media-pair,.sekisui-v2-studies,.ryusei-v2-gallery,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.haptics-media-pair,.haptics-exhibition-photos) {
+  width:100vw;max-width:none;
+  margin-inline:calc(-1 * var(--project-media-left)) 0;
+  margin-block:32px 0;
+  min-width:0;
+}
+.v2-site main:has(#project-title) .hero :is(.experiment-v2-hero-figure,.experiment-v2-detail,.persol-v2-hero-visual,.persol-v2-photo,.persol-v2-film,.focus-v2-figure,.lens-v2-image,.x-v2-photo,.x-v2-runway-film,.knitted-v2-hero-photo,.knitted-v2-photo,.knitted-v2-performance-video,.display-v2-hero-photo,.display-v2-photo,.haptics-hero-photo,.haptics-photo,.haptics-video,.octomorph-v2-hero-media,.octomorph-v2-output,.octomorph-v2-interface,.koho-tokyo-v2-gallery,.characters-v2-gallery,.characters-v2-pair,.summer-v2-gallery,.sekisui-v2-final-media,.sekisui-v2-media-pair,.sekisui-v2-studies,.ryusei-v2-gallery,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.haptics-media-pair,.haptics-exhibition-photos) {margin-block:0}
+.v2-site main:has(#project-title) :is(.koho-tokyo-v2-gallery,.characters-v2-gallery,.characters-v2-pair,.summer-v2-gallery,.sekisui-v2-final-media,.sekisui-v2-media-pair,.sekisui-v2-studies,.ryusei-v2-gallery,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.haptics-media-pair,.haptics-exhibition-photos) {
+  gap:0;
+}
+.v2-site main:has(#project-title) :is(.koho-tokyo-v2-gallery,.characters-v2-gallery,.characters-v2-pair,.summer-v2-gallery,.sekisui-v2-final-media,.sekisui-v2-media-pair,.sekisui-v2-studies,.ryusei-v2-gallery,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.haptics-media-pair,.haptics-exhibition-photos) > * { --project-media-left:0px; }
+.v2-site main:has(#project-title) :is(.koho-tokyo-v2-gallery,.characters-v2-gallery,.characters-v2-pair,.summer-v2-gallery,.sekisui-v2-final-media,.sekisui-v2-media-pair,.sekisui-v2-studies,.ryusei-v2-gallery,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.haptics-media-pair,.haptics-exhibition-photos) :is(figure,img,video,svg,a) {max-width:none}
+.v2-site main:has(#project-title) :is(.koho-tokyo-v2-gallery,.characters-v2-gallery,.characters-v2-pair,.summer-v2-gallery,.sekisui-v2-final-media,.sekisui-v2-media-pair,.sekisui-v2-studies,.ryusei-v2-gallery,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.haptics-media-pair,.haptics-exhibition-photos) > *,
+.v2-site main:has(#project-title) :is(.koho-tokyo-v2-gallery,.characters-v2-gallery,.characters-v2-pair,.summer-v2-gallery,.sekisui-v2-final-media,.sekisui-v2-media-pair,.sekisui-v2-studies,.ryusei-v2-gallery,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.haptics-media-pair,.haptics-exhibition-photos) :is(.experiment-v2-hero-figure,.experiment-v2-detail,.persol-v2-hero-visual,.persol-v2-photo,.persol-v2-film,.focus-v2-figure,.lens-v2-image,.x-v2-photo,.x-v2-runway-film,.knitted-v2-hero-photo,.knitted-v2-photo,.knitted-v2-performance-video,.display-v2-hero-photo,.display-v2-photo,.haptics-hero-photo,.haptics-photo,.haptics-video,.octomorph-v2-hero-media,.octomorph-v2-output,.octomorph-v2-interface,.koho-tokyo-v2-gallery,.characters-v2-gallery,.characters-v2-pair,.summer-v2-gallery,.sekisui-v2-final-media,.sekisui-v2-media-pair,.sekisui-v2-studies,.ryusei-v2-gallery,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.haptics-media-pair,.haptics-exhibition-photos) {width:100%;margin:0;max-width:none}
+.v2-site main:has(#project-title) :is(.experiment-v2-hero-figure,.experiment-v2-detail,.persol-v2-hero-visual,.persol-v2-photo,.persol-v2-film,.focus-v2-figure,.lens-v2-image,.x-v2-photo,.x-v2-runway-film,.knitted-v2-hero-photo,.knitted-v2-photo,.knitted-v2-performance-video,.display-v2-hero-photo,.display-v2-photo,.haptics-hero-photo,.haptics-photo,.haptics-video,.octomorph-v2-hero-media,.octomorph-v2-output,.octomorph-v2-interface,.koho-tokyo-v2-gallery,.characters-v2-gallery,.characters-v2-pair,.summer-v2-gallery,.sekisui-v2-final-media,.sekisui-v2-media-pair,.sekisui-v2-studies,.ryusei-v2-gallery,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.haptics-media-pair,.haptics-exhibition-photos) + :is(.experiment-v2-hero-figure,.experiment-v2-detail,.persol-v2-hero-visual,.persol-v2-photo,.persol-v2-film,.focus-v2-figure,.lens-v2-image,.x-v2-photo,.x-v2-runway-film,.knitted-v2-hero-photo,.knitted-v2-photo,.knitted-v2-performance-video,.display-v2-hero-photo,.display-v2-photo,.haptics-hero-photo,.haptics-photo,.haptics-video,.octomorph-v2-hero-media,.octomorph-v2-output,.octomorph-v2-interface,.koho-tokyo-v2-gallery,.characters-v2-gallery,.characters-v2-pair,.summer-v2-gallery,.sekisui-v2-final-media,.sekisui-v2-media-pair,.sekisui-v2-studies,.ryusei-v2-gallery,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.haptics-media-pair,.haptics-exhibition-photos) {margin-top:0}
+.v2-site main:has(#project-title) :is(.experiment-v2-hero-figure,.experiment-v2-detail,.persol-v2-hero-visual,.persol-v2-photo,.persol-v2-film,.focus-v2-figure,.lens-v2-image,.x-v2-photo,.x-v2-runway-film,.knitted-v2-hero-photo,.knitted-v2-photo,.knitted-v2-performance-video,.display-v2-hero-photo,.display-v2-photo,.haptics-hero-photo,.haptics-photo,.haptics-video,.octomorph-v2-hero-media,.octomorph-v2-output,.octomorph-v2-interface,.koho-tokyo-v2-gallery,.characters-v2-gallery,.characters-v2-pair,.summer-v2-gallery,.sekisui-v2-final-media,.sekisui-v2-media-pair,.sekisui-v2-studies,.ryusei-v2-gallery,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.haptics-media-pair,.haptics-exhibition-photos) :is(img,video,.knitted-v2-upright-image):not(.ryusei-v2-crop img):not(dialog *) {
+  display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;
+}
+.v2-site main:has(#project-title) :is(.experiment-v2-hero-figure,.experiment-v2-detail,.persol-v2-hero-visual,.persol-v2-photo,.persol-v2-film,.focus-v2-figure,.lens-v2-image,.x-v2-photo,.x-v2-runway-film,.knitted-v2-hero-photo,.knitted-v2-photo,.knitted-v2-performance-video,.display-v2-hero-photo,.display-v2-photo,.haptics-hero-photo,.haptics-photo,.haptics-video,.octomorph-v2-hero-media,.octomorph-v2-output,.octomorph-v2-interface,.koho-tokyo-v2-gallery,.characters-v2-gallery,.characters-v2-pair,.summer-v2-gallery,.sekisui-v2-final-media,.sekisui-v2-media-pair,.sekisui-v2-studies,.ryusei-v2-gallery,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.haptics-media-pair,.haptics-exhibition-photos) > :is(a,button) {display:block;width:100%;border:0}
+.v2-site main:has(#project-title) :is(.experiment-v2-hero-figure,.experiment-v2-detail,.persol-v2-hero-visual,.persol-v2-photo,.persol-v2-film,.focus-v2-figure,.lens-v2-image,.x-v2-photo,.x-v2-runway-film,.knitted-v2-hero-photo,.knitted-v2-photo,.knitted-v2-performance-video,.display-v2-hero-photo,.display-v2-photo,.haptics-hero-photo,.haptics-photo,.haptics-video,.octomorph-v2-hero-media,.octomorph-v2-output,.octomorph-v2-interface,.koho-tokyo-v2-gallery,.characters-v2-gallery,.characters-v2-pair,.summer-v2-gallery,.sekisui-v2-final-media,.sekisui-v2-media-pair,.sekisui-v2-studies,.ryusei-v2-gallery,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.haptics-media-pair,.haptics-exhibition-photos) figcaption {padding-inline:var(--gutter);margin:0;padding-block:12px}
+.v2-site main:has(#project-title) .knitted-v2-context-copy {padding:24px var(--gutter);max-width:calc(900px + 2 * var(--gutter))}
+.v2-site main:has(#project-title) :is(.haptics-hero-photo,.experiment-v2-hero-figure,.knitted-v2-hero-photo) > * { --project-media-left:0px; }
+/* Existing contact-sheet crops must keep their carefully positioned pixels. */
+.v2-site main:has(#project-title) .ryusei-v2-gallery .ryusei-v2-crop {width:100%;aspect-ratio:4/3}
+.v2-site main:has(#project-title) .ryusei-wave-v2 .experiment-v2-hero-figure > a {aspect-ratio:auto}
+.v2-site .ryusei-wave-v2 .experiment-v2-hero-figure > a {aspect-ratio:auto}
+/* Preserve each embedded player's proportions and controls. */
+.v2-site main:has(#project-title) .x-v2-runway-film .film {width:100%;max-width:none;margin:0}
+.v2-site main:has(#project-title) .koho-tokyo-v2-video {width:100%;margin:0}
+.v2-site main:has(#project-title) .koho-tokyo-v2-video button img {height:100%;object-fit:cover}
+@media(max-width:760px) {
+  .v2-site main:has(#project-title) .section-grid { --project-media-left:var(--project-page-inset); }
+}
+
+/* Beginning already places its hero outside the text gutters. */
+.v2-site .beginning-case .hero { --project-media-left:0px; }
+
+.v2-site main:has(#project-title) figcaption:empty {display:none}
+
+/* Process and verification materials share the same scale and right inset. */
+.v2-site main:has(#project-title) .project-process-media.project-process-media {
+  --project-process-width:66.666667vw;
+  display:block;
+  width:var(--project-process-width);
+  max-width:none;
+  min-width:0;
+  margin-inline:calc(100vw - var(--project-process-width) - var(--gutter) - var(--project-media-left)) 0;
+  margin-block:32px 0;
+}
+.v2-site main:has(#project-title) .project-process-media > a,
+.v2-site main:has(#project-title) .project-process-media img {
+  display:block;
+  width:100%;
+  max-width:none;
+  height:auto;
+  aspect-ratio:auto;
+  object-fit:contain;
+}
+.v2-site main:has(#project-title) .project-process-media figcaption {padding-inline:0}
+@media(max-width:760px) {
+  .v2-site main:has(#project-title) .project-process-media.project-process-media {
+    --project-process-width:calc(100vw - 2 * var(--gutter));
+  }
+}

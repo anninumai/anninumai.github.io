@@ -1,12 +1,12 @@
 import type { ReactNode } from 'react';
-import { ProjectIntroV2 } from './project-intro-v2';
+import { ProjectIntroV2, type ProjectLinkV2 } from './project-intro-v2';
 import { ProjectNavV2 } from './project-nav-v2';
 import { V2Header } from './v2/v2-header';
 import './experiment-case-v2.css';
 
 type Credit = { label: string; value: string };
-type Figure = { src: string; alt: string; caption: string };
-type Section = { label: string; title?: string; paragraphs: string[]; figure?: Figure; gallery?: ReactNode };
+type Figure = { src: string; alt: string; videoSrc?: string };
+type Section = { label?: string; title?: string; paragraphs: string[]; figure?: Figure; gallery?: ReactNode };
 
 type ExperimentCaseV2Props = {
   className?: string;
@@ -20,6 +20,7 @@ type ExperimentCaseV2Props = {
   tools: string[];
   team: string;
   credits?: Credit[];
+  links?: ProjectLinkV2[];
   hero: Figure;
   sections: Section[];
 };
@@ -36,6 +37,7 @@ export function ExperimentCaseV2({
   tools,
   team,
   credits = [],
+  links = [],
   hero,
   sections,
 }: ExperimentCaseV2Props) {
@@ -46,9 +48,15 @@ export function ExperimentCaseV2({
       <main>
         <section className="hero wrap experiment-v2-hero" aria-label={titleLabel}>
           <figure className="experiment-v2-hero-figure">
-            <a href={hero.src} target="_blank" rel="noreferrer" aria-label={`${hero.alt}を拡大`}>
-              <img src={hero.src} alt={hero.alt} fetchPriority="high" />
-            </a>
+            {hero.videoSrc ? (
+              <video autoPlay muted loop playsInline preload="auto" poster={hero.src} aria-label={hero.alt}>
+                <source src={hero.videoSrc} type="video/mp4" />
+              </video>
+            ) : (
+              <a href={hero.src} target="_blank" rel="noreferrer" aria-label={`${hero.alt}を拡大`}>
+                <img src={hero.src} alt={hero.alt} fetchPriority="high" />
+              </a>
+            )}
           </figure>
           <ProjectIntroV2
             title={title}
@@ -59,12 +67,17 @@ export function ExperimentCaseV2({
             tools={tools}
             team={team}
             credits={credits}
+            links={links}
           />
         </section>
 
         {sections.map((section, index) => (
-          <section className="wrap section-grid experiment-v2-section" key={section.label}>
-            <div className="section-label"><span>{section.label}</span></div>
+          <section className="wrap section-grid experiment-v2-section" key={section.label ?? `section-${index}`}>
+            {section.label ? (
+              <div className="section-label"><span>{section.label}</span></div>
+            ) : (
+              <div className="section-label" aria-hidden="true" />
+            )}
             <div>
               {section.title && <h2>{section.title}</h2>}
               {section.paragraphs.map((paragraph) => <p className="body-copy" key={paragraph}>{paragraph}</p>)}
@@ -73,7 +86,6 @@ export function ExperimentCaseV2({
                   <a href={section.figure.src} target="_blank" rel="noreferrer" aria-label={`${section.figure.alt}を拡大`}>
                     <img src={section.figure.src} alt={section.figure.alt} loading={index === 0 ? 'eager' : 'lazy'} />
                   </a>
-                  <figcaption>{section.figure.caption}</figcaption>
                 </figure>
               )}
               {section.gallery}

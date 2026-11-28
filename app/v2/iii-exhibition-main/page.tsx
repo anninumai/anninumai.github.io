@@ -1,0 +1,42 @@
+import type { Metadata } from 'next';
+import { ExperimentCaseV2 } from '../../experiment-case-v2';
+import './iii-exhibition-main.css';
+
+export const dynamic = 'force-static';
+export const metadata: Metadata = {
+  title: '東京大学制作展 main — Webデザイン',
+  description: '東京大学制作展 mainのWebサイトにおける、ファーストビューとトーン＆マナーのデザイン。',
+};
+
+export default function ExhibitionMain() {
+  return <ExperimentCaseV2
+    current="/v2/iii-exhibition-main"
+    title={<h1 id="project-title">東京大学制作展 main</h1>}
+    titleLabel="東京大学制作展 main — Webデザイン"
+    subtitle="Webサイトのファーストビュー・トーン＆マナー"
+    summary="東京大学制作展 mainのWebサイトで、ファーストビューとサイト全体のトーン＆マナーを担当しました。展示との最初の接点となる画面と、Web上での見え方の方向性をデザインしました。"
+    role={['Webデザイン', 'ファーストビュー', 'トーン＆マナー']}
+    period="2026"
+    tools={[]}
+    team="東京大学制作展"
+    links={[{ label: 'main 公式サイト', href: 'https://iiiexhibition.com/2026/main' }]}
+    hero={{
+      src: '/assets/iii-exhibition-main/hero-poster.jpg',
+      alt: '緑の筆のビジュアルに、東京大学制作展のタイトルと開催情報を重ねたWebのファーストビュー',
+      videoSrc: '/assets/iii-exhibition-main/hero-motion.mp4',
+    }}
+    sections={[
+      {
+        paragraphs: [],
+        gallery: <div className="iii-main-video-gallery" aria-hidden="true">
+          <video autoPlay muted loop playsInline preload="metadata">
+            <source src="/assets/iii-exhibition-main/site-walkthrough.mp4" type="video/mp4" />
+          </video>
+          <video autoPlay muted loop playsInline preload="metadata">
+            <source src="/assets/iii-exhibition-main/visual-motion.mp4" type="video/mp4" />
+          </video>
+        </div>,
+      },
+    ]}
+  />;
+}

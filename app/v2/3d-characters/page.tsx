@@ -27,14 +27,12 @@ export default function CharactersV2() {
     hero={{
       src: '/assets/3d-characters/ghosts.webp',
       alt: '星空に浮かぶ、表情の異なる白い3Dキャラクターたち',
-      caption: '3Dキャラクターのビジュアル。',
     }}
     sections={[{
       label: 'WORKS',
       paragraphs: [],
       gallery: <div className="characters-v2-gallery" aria-label="3Dキャラクターと造形の作品">
         <video
-          controls
           autoPlay
           muted
           loop

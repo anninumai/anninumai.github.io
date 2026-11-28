@@ -21,7 +21,6 @@ export default function RainClockV2() {
     hero={{
       src: '/assets/rain-clock/hero-leaf.webp',
       alt: '葉の上の水滴に白い円と水平線を重ねた雨粒時計のビジュアル',
-      caption: '雨粒時計のために制作したビジュアル。',
     }}
     sections={[
       {
@@ -30,7 +29,6 @@ export default function RainClockV2() {
         figure: {
           src: '/assets/rain-clock/02.webp',
           alt: '条件の説明を開いた雨粒時計の画面',
-          caption: '制作時に設定した高さや表示条件を確認できる画面。',
         },
       },
     ]}

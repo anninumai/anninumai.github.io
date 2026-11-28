@@ -25,12 +25,10 @@ function Label({ children }: { n: string; children: React.ReactNode }) {
 function LensImage({
   id,
   alt,
-  caption,
   eager = false,
 }: {
   id: string;
   alt: string;
-  caption?: string;
   eager?: boolean;
 }) {
   const dimensions: Record<string, { width: number; height: number }> = {
@@ -41,7 +39,7 @@ function LensImage({
   const { width, height } = dimensions[id];
 
   return (
-    <figure className="lens-v2-image">
+    <figure className={`lens-v2-image${id === '4' ? ' project-process-media' : ''}`}>
       <a
         href={`/assets/lens/${id}.webp`}
         target="_blank"
@@ -56,7 +54,7 @@ function LensImage({
           priority={eager}
         />
       </a>
-      {caption ? <figcaption>{caption}</figcaption> : null}
+
     </figure>
   );
 }
@@ -138,7 +136,6 @@ export default function LensV2() {
             <LensImage
               id="1"
               alt="Lensの写真日記、アルバム、行動提案のUI"
-              caption="写真日記・アルバム・行動提案のUI。生成された情景を選び、記憶として蓄積する。"
             />
 
             <aside className="lens-v2-inspiration">
@@ -146,13 +143,7 @@ export default function LensV2() {
               <p>
                 『カイバ』に描かれる、記憶をデータとして保存し、売買できる世界観に着想を得ています。作中では、記憶は円錐形のデータチップに保存され、頭部に差し込むことで、その人の記憶として働きます。Lensでは、外部から与えられた情景が自分の記憶として働くという仕組みを、まだ選んでいない人生の記憶を生成し、受け取る体験へ置き換えました。
               </p>
-              <a
-                href="https://www.bunka.go.jp/j-mediaarts-festival/award/single/kaiba/index.html"
-                target="_blank"
-                rel="noreferrer"
-              >
-                『カイバ』作品情報 ↗
-              </a>
+              <a href="https://www.bunka.go.jp/j-mediaarts-festival/award/single/kaiba/index.html" target="_blank" rel="noopener noreferrer">『カイバ』作品情報 ↗</a>
             </aside>
           </div>
         </section>
@@ -183,7 +174,6 @@ export default function LensV2() {
             <LensImage
               id="4"
               alt="QWSチャレンジ期間に行った二つのプロトタイプとフィードバックの記録"
-              caption="QWSチャレンジ期間の活動。Prototype 01・02の制作と、専門家からのフィードバック。"
             />
 
             <div className="lens-v2-finding">

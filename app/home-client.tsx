@@ -6,8 +6,9 @@ type Category = 'client' | 'practice' | 'experiments';
 type Project = { category: Category; title: string; meta: string; image?: string; href?: string };
 
 const projects: Project[] = [
-  { category: 'client', title: 'PERSOL AI Career', meta: 'UX/UI · AI Interaction', image: '/assets/persol/hero-together.webp', href: '/persol' },
-  { category: 'client', title: '東大制作展 Web', meta: 'Design Lead · In progress' },
+  { category: 'client', title: 'PERSOL AI Career', meta: 'UX/UI · AI Interaction', image: '/assets/v2-thumbs/persol.webp', href: '/persol' },
+  { category: 'client', title: '東京大学制作展 Beginning', meta: 'Key Visual · Graphic Design', image: '/assets/v2-thumbs/iii-exhibition-beginning.webp', href: '/v2/iii-exhibition-beginning/' },
+  { category: 'client', title: '東京大学制作展 main — Web', meta: 'First View · Tone & Manner', image: '/assets/iii-exhibition-main/first-view.webp', href: '/v2/iii-exhibition-main/' },
   { category: 'client', title: 'Focus on', meta: 'Research · UX/UI', image: '/assets/focus-on/hero-onomatopoeia.webp', href: '/focus-on' },
   { category: 'client', title: 'X couture', meta: 'Project Management · CG', image: '/assets/runway.webp', href: '/x-couture' },
   { category: 'practice', title: 'Knitted VJ System', meta: 'Interaction · TouchDesigner', image: '/assets/knitted/live-original.webp', href: '/knitted-vj-system' },

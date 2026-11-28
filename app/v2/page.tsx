@@ -33,6 +33,8 @@ export const metadata: Metadata = {
 };
 
 const projects = [
+  { title: '東京大学制作展 Beginning — Key Visual', image: '/assets/v2-thumbs/iii-exhibition-beginning.webp', href: '/v2/iii-exhibition-beginning' },
+  { title: '東京大学制作展 main — Web Design', image: '/assets/v2-thumbs/iii-exhibition-main.webp', href: '/v2/iii-exhibition-main' },
   { title: 'Stop Motion Haptics 東京大学制作展2026 出展', image: '/assets/v2-thumbs/stop-motion-haptics.webp', href: '/v2/stop-motion-haptics' },
   { title: 'PERSOL AI Interview', image: '/assets/v2-thumbs/persol.webp', href: '/v2/persol' },
   { title: '積水ハウス — Key Visual', image: '/assets/v2-thumbs/sekisuihouse.webp', href: '/v2/sekisuihouse' },

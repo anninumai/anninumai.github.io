@@ -1,14 +1,10 @@
-import type { Metadata } from 'next';
-import { PortfolioHome } from './home-client';
-import './home.css';
+import PortfolioV2Home, { metadata } from './v2/page';
+import V2Layout from './v2/layout';
+
+export { metadata };
 
 export const dynamic = 'force-static';
 
-export const metadata: Metadata = {
-  title: 'Aino Kishimoto — Portfolio',
-  description: '岸本あいののポートフォリオ。UX/UI、リサーチ、インタラクション、クリエイティブテクノロジーのプロジェクトを紹介します。',
-};
-
 export default function Home() {
-  return <PortfolioHome />;
+  return <V2Layout><PortfolioV2Home /></V2Layout>;
 }

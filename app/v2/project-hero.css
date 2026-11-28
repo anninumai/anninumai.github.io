@@ -1,0 +1,189 @@
+/* A viewport-sized visual, with the existing project information overlaid.
+   The hero stays in normal document flow, like the NDC reference: no scroll
+   interception, pinning, or snap points. Short screens may grow to fit copy. */
+.v2-site main:has(#project-title) > .hero.wrap {
+  position:relative;
+  isolation:isolate;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  gap:0;
+  width:100%;
+  max-width:none;
+  min-height:100vh;
+  min-height:100svh;
+  margin:0;
+  padding:clamp(140px,18vh,200px) var(--gutter) 48px;
+  background:#17202a;
+  color:#fff;
+}
+.v2-site main:has(#project-title) > .hero::before {
+  content:"";
+  position:absolute;
+  z-index:1;
+  inset:0;
+  pointer-events:none;
+  background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.12) 68%,rgba(0,0,0,.62) 100%);
+}
+.v2-site main:has(#project-title) > .hero :is(
+  .experiment-v2-hero-figure,.persol-v2-hero-visual,.focus-v2-hero-image,
+  .lens-v2-image,.x-v2-hero-photo,.knitted-v2-hero-photo,
+  .display-v2-hero-photo,.haptics-hero-photo,.haptics-hero-photo .haptics-photo,
+  .octomorph-v2-hero-media
+) {
+  position:absolute;
+  z-index:0;
+  inset:0;
+  width:100%;
+  max-width:none;
+  height:100%;
+  margin:0;
+  overflow:hidden;
+  background:#17202a;
+}
+.v2-site main:has(#project-title) > .hero :is(figure,.haptics-hero-photo) > a {
+  display:block;
+  width:100%;
+  height:100%;
+  aspect-ratio:auto;
+  background:transparent;
+}
+.v2-site main:has(#project-title) > .hero.wrap :is(
+  .experiment-v2-hero-figure,.persol-v2-hero-visual,.focus-v2-hero-image,
+  .lens-v2-image,.x-v2-hero-photo,.knitted-v2-hero-photo,
+  .display-v2-hero-photo,.haptics-hero-photo,.octomorph-v2-hero-media
+) :is(img,video,.knitted-v2-upright-image) {
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  max-height:none;
+  aspect-ratio:auto;
+  object-fit:cover;
+}
+.v2-site main:has(#project-title) > .hero :is(.beginning-overview,.v2-project-intro,.persol-v2-intro-grid) {
+  position:relative;
+  z-index:2;
+  width:100%;
+  max-width:none;
+  margin:0;
+  padding:0;
+  border:0;
+  color:#fff;
+}
+.v2-site main:has(#project-title) > .hero :is(.v2-project-intro,.persol-v2-intro-grid) {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(250px,.38fr);
+  gap:24px clamp(32px,5vw,88px);
+  align-items:end;
+}
+.v2-site main:has(#project-title) > .hero #project-title {
+  max-width:100%;
+  margin:0;
+  color:inherit;
+  font-family:var(--sans);
+  font-size:clamp(28px,3.25vw,60px);
+  font-weight:500;
+  line-height:1.25;
+  letter-spacing:.025em;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  text-wrap:balance;
+}
+.v2-site main:has(#project-title) > .hero :is(.v2-project-intro-subtitle,.persol-v2-project-subtitle) {
+  max-width:780px;
+  margin:12px 0 0;
+  color:#fff;
+  font-size:clamp(15px,1.3vw,20px);
+  font-weight:400;
+  line-height:1.6;
+  letter-spacing:.04em;
+}
+.v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {
+  max-width:780px;
+  margin:16px 0 0;
+  color:#fff;
+  font-size:clamp(14px,1.1vw,17px);
+  line-height:1.8;
+  letter-spacing:.035em;
+}
+.v2-site main:has(#project-title) > .hero .persol-v2-summary p {
+  font:inherit;
+  line-height:inherit;
+  letter-spacing:inherit;
+}
+.v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) {
+  padding:0;
+  color:#fff;
+}
+.v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div {
+  grid-template-columns:76px minmax(0,1fr);
+  gap:12px;
+  padding-block:5px;
+}
+.v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dt {
+  color:rgba(255,255,255,.72);
+  font-size:12px;
+  line-height:1.6;
+}
+.v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dd {
+  color:#fff;
+  font-size:13px;
+  line-height:1.65;
+}
+.v2-site main:has(#project-title) > .hero .v2-project-tags span {
+  color:#fff;
+  border-color:rgba(255,255,255,.5);
+}
+.v2-site main:has(#project-title) > .hero :is(.v2-project-detail-panel,.persol-v2-disclosure-panel) {
+  align-self:start;
+  padding:24px;
+  color:#fff;
+  background:rgba(0,0,0,.65);
+  border-color:rgba(255,255,255,.3);
+}
+.v2-site main:has(#project-title) > .hero :is(.v2-project-panel-label,.persol-v2-panel-label) {color:rgba(255,255,255,.75)}
+/* The header shares the photograph; the former spacer would offset the hero. */
+.v2-site :has(> main .hero #project-title) > .v2-shared-header-space {display:none}
+.v2-site :has(> main .hero #project-title) > .v2-shared-header {color:#fff;background:transparent}
+.v2-site :has(> main .hero #project-title) > .v2-shared-header .v2-about-link {color:#fff}
+.v2-site :has(> main .hero #project-title) > .v2-shared-header .v2-knit-letter i.is-knit {background:#fff}
+@media(max-width:760px) {
+  .v2-site main:has(#project-title) > .hero.wrap {padding:112px var(--gutter) 28px}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro,.persol-v2-intro-grid) {
+    grid-template-columns:minmax(0,1fr);
+    gap:22px;
+  }
+  .v2-site main:has(#project-title) > .hero #project-title {font-size:clamp(25px,6.7vw,36px)}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {margin-top:12px;font-size:14px;line-height:1.7}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div {padding-block:3px}
+}
+/* Existing project typography intentionally uses important blue text.
+   Override it only where copy is placed over a photograph. */
+.v2-site main:has(#project-title) > .hero :is(h1,h2,h3,h4,p,a,span,dt,dd,li,button,summary,figcaption,strong,em,label) {color:#fff!important}
+.v2-site main:has(#project-title) > .hero #project-title {
+  font-size:clamp(28px,3.25vw,60px)!important;
+  line-height:1.25!important;
+  letter-spacing:.025em!important;
+}
+.v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dt {color:rgba(255,255,255,.72)!important}
+.v2-site :has(> main .hero #project-title) > .v2-shared-header a {color:#fff!important}
+@media(max-width:760px) {
+  .v2-site main:has(#project-title) > .hero #project-title {font-size:clamp(25px,6.7vw,36px)!important}
+}
+
+.v2-site main:has(#project-title) > .hero .v2-project-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px 16px;
+}
+.v2-site main:has(#project-title) > .hero .v2-project-links a {
+  color:inherit;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.v2-site main:has(#project-title) > .hero .v2-project-links a:hover,
+.v2-site main:has(#project-title) > .hero .v2-project-links a:focus-visible {
+  opacity:.7;
+}

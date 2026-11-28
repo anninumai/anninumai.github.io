@@ -1,3 +1,4 @@
+import { ProjectProcessPlateV2 } from '../project-process-plate-v2';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { V2Header } from '../v2/v2-header';
@@ -27,7 +28,6 @@ function Label({ children }: { n: string; children: ReactNode }) {
 function ProjectImage({
   src,
   alt,
-  caption,
   width,
   height,
   priority = false,
@@ -35,7 +35,6 @@ function ProjectImage({
 }: {
   src: string;
   alt: string;
-  caption?: string;
   width: number;
   height: number;
   priority?: boolean;
@@ -52,7 +51,7 @@ function ProjectImage({
           priority={priority}
         />
       </a>
-      {caption ? <figcaption>{caption}</figcaption> : null}
+
     </figure>
   );
 }
@@ -84,6 +83,7 @@ export default function FocusOnV2() {
             period="2022.06–12"
             tools={['Figma', 'Illustrator', 'Prototype']}
             team="Focus on チーム"
+            links={[{ label: '受賞情報', href: 'https://cvg.nikkan.co.jp/cvg_osaka_backnumber' }]}
             credits={[
               { label: '企画・事業', value: 'Focus on チーム' },
               { label: 'UX/UI・キャラクター体験', value: 'Aino Kishimoto' },
@@ -98,22 +98,7 @@ export default function FocusOnV2() {
             <p className="body-copy">
               疲れていることに気づけない、言葉にできない、伝えても理解されない。鈍麻や過敏さなど、本人の内側にある感覚は、周囲からは見えにくいものです。その感覚を共有する手段が十分にないことで、本人と周囲の間にすれ違いが生まれています。
             </p>
-            <ProjectImage
-              src="context-gap.webp"
-              alt="8.8%、28.7%、20.3%などの数値を掲載した教育支援の背景資料"
-              caption="制作時に参照した、教育支援や不登校に関する統計資料。クリックで資料全体を拡大。"
-              width={2048}
-              height={609}
-              className="focus-v2-problem-context focus-v2-problem-statistics"
-            />
-            <ProjectImage
-              src="context-gap.webp"
-              alt="本人が感じる痛みと、周囲から見える困りごとの認識のズレを図解した資料"
-              caption="本人と周囲の認識のズレを整理した背景資料。クリックで資料全体を拡大。"
-              width={2048}
-              height={609}
-              className="focus-v2-problem-context"
-            />
+            <ProjectProcessPlateV2 name="focus-context" alt="教育支援の統計と、本人・周囲の認識のズレを整理した背景資料" />
           </div>
         </section>
 
@@ -132,7 +117,6 @@ export default function FocusOnV2() {
               <ProjectImage
                 src="onomatopoeia.webp"
                 alt="その時の気持ちに近いオノマトペを選択する画面"
-                caption="説明を組み立てる前に、感覚に近いオノマトペを選ぶ。"
                 width={2225}
                 height={2400}
               />
@@ -152,33 +136,7 @@ export default function FocusOnV2() {
               <p className="body-copy">
                 ユーザーを管理したり、回復へ急かしたりするのではなく、自分のペースで旅をしながら、ときどき投稿に反応する。ユーザーが自分の感情や状態を重ねられる余白と、健康管理サービスの緊張感を和らげる親しみやすさの両立を目指しました。
               </p>
-              <div className="focus-v2-character-gallery">
-                <ProjectImage
-                  src="character-artboard-1.webp"
-                  alt="Focusくんの基本の姿と、何者なのかを探し続けるキャラクター設定"
-                  width={4787}
-                  height={3392}
-                />
-                <ProjectImage
-                  src="character-artboard-2.webp"
-                  alt="Focusくんの変形や分裂、頑張りすぎたときの姿を描いたキャラクター設定"
-                  width={4787}
-                  height={3392}
-                />
-                <ProjectImage
-                  src="character-artboard-3.webp"
-                  alt="食べられるFocusくんと、眠りに誘うFocusくんのキャラクター設定"
-                  width={4787}
-                  height={3392}
-                />
-                <ProjectImage
-                  src="sharing-insight.webp"
-                  alt="Focusくんが投稿に反応する画面と、共有後の体験の検討資料"
-                  caption="投稿に反応するFocusくんを、共有後の画面体験へ展開。"
-                  width={2400}
-                  height={1350}
-                />
-              </div>
+              <ProjectProcessPlateV2 name="focus-character" alt="Focusくんのキャラクター設定、変形と振る舞い、共有後の反応をまとめた検討資料" />
             </div>
           </div>
         </section>
@@ -189,27 +147,7 @@ export default function FocusOnV2() {
             <p className="body-copy">
               Focus onのUX/UI設計を一貫して担当しました。調査から、疲れに気づくことや言語化することだけでなく、誰かに伝えること、共有後の反応を待つことにも負担があると整理し、入力、振り返り、共有相手の選択、投稿、共有後の反応までを一続きの体験として設計しました。その体験を具体化するため、カスタマージャーニー、サイトマップ、画面遷移、情報設計、UIデザイン、プロトタイプを制作しました。また、調査結果をもとに代表と機能の優先順位を検討し、「伝えられた・受け止めてもらえた」という実感につながる体験を優先度Aとして、短い記録・投稿・共有を支える機能群を実装へ接続しました。
             </p>
-            <ProjectImage
-              src="research.webp"
-              alt="文献調査、ユーザーヒアリング、ユーザーの状態を整理したリサーチ資料"
-              caption="文献とユーザーヒアリングから、疲れの自覚・言語化・共有にある負担を整理。"
-              width={2400}
-              height={1350}
-            />
-            <ProjectImage
-              src="journey.webp"
-              alt="疲れのストーリー、カスタマージャーニー、機能検討をまとめた体験設計資料"
-              caption="カスタマージャーニーをもとに、入力から共有後の反応までの体験を設計。"
-              width={2400}
-              height={1350}
-            />
-            <ProjectImage
-              src="requirements.webp"
-              alt="機能の優先順位、サイトマップ、画面構成をまとめた設計資料"
-              caption="課題を機能の優先順位へ落とし込み、サイトマップと画面構成へ展開。"
-              width={2400}
-              height={1350}
-            />
+            <ProjectProcessPlateV2 name="focus-research" alt="調査、カスタマージャーニー、機能の優先順位と画面構成を一つにまとめた体験設計資料" />
           </div>
         </section>
 
@@ -220,13 +158,7 @@ export default function FocusOnV2() {
               <p>
                 2022年12月、「発達障害児者支援アプリFocus on」の事業プランとして、チームで第24回キャンパスベンチャーグランプリ大阪の<strong>最優秀賞</strong>を受賞しました。
               </p>
-              <a
-                href="https://cvg.nikkan.co.jp/cvg_osaka_backnumber"
-                target="_blank"
-                rel="noreferrer"
-              >
-                受賞情報を見る ↗
-              </a>
+
             </aside>
           </div>
         </section>

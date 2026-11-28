@@ -1,4 +1,6 @@
 const projects = [
+  ['/v2/iii-exhibition-beginning', '東京大学制作展 Beginning — Key Visual'],
+  ['/v2/iii-exhibition-main', '東京大学制作展 main — Web'],
   ['/v2/stop-motion-haptics', 'Stop Motion Haptics'],
   ['/v2/persol', 'PERSOL AI Interview'],
   ['/v2/sekisuihouse', '積水ハウス — Key Visual'],

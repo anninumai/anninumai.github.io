@@ -9,6 +9,8 @@ type CreditItem = {
   value: string;
 };
 
+export type ProjectLinkV2 = { label: string; href: string };
+
 type ProjectIntroV2Props = {
   title: ReactNode;
   subtitle: string;
@@ -19,6 +21,7 @@ type ProjectIntroV2Props = {
   team: string;
   periodLabel?: string;
   credits?: CreditItem[];
+  links?: ProjectLinkV2[];
 };
 
 export function ProjectIntroV2({
@@ -31,6 +34,7 @@ export function ProjectIntroV2({
   team,
   periodLabel = '期間',
   credits = [],
+  links = [],
 }: ProjectIntroV2Props) {
   const [teamOpen, setTeamOpen] = useState(false);
   const hasTeamDetail = credits.length > 0;
@@ -67,6 +71,10 @@ export function ProjectIntroV2({
             ) : team}
           </dd>
         </div>
+        {links.length > 0 && <div>
+          <dt>リンク</dt>
+          <dd className="v2-project-links">{links.map((link) => <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">{link.label} ↗</a>)}</dd>
+        </div>}
       </dl>
 
       {teamOpen && (

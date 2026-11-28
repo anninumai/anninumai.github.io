@@ -24,7 +24,6 @@ export default function RyuseiWaveV2() {
     hero={{
       src: '/assets/ryusei-wave/exhibition-original.webp',
       alt: '夜の玉川髙島屋S・Cに設置された3連LEDキューブの映像展示',
-      caption: 'Ryusei Wave — 玉川髙島屋S・Cでの展示風景。',
     }}
     sections={[
       {
@@ -33,9 +32,9 @@ export default function RyuseiWaveV2() {
         gallery: (
           <div className="ryusei-v2-gallery" aria-label="昼・夜・近景の展示写真">
             {[
-              { className: 'ryusei-v2-day', alt: '昼の3連LEDキューブの全景', caption: '昼の展示風景。' },
-              { className: 'ryusei-v2-night', alt: '夜のLEDキューブと周囲の街並み', caption: '夜の展示風景。' },
-              { className: 'ryusei-v2-detail', alt: '下から見上げたキューブの映像', caption: 'キューブの近景。' },
+              { className: 'ryusei-v2-day', alt: '昼の3連LEDキューブの全景' },
+              { className: 'ryusei-v2-night', alt: '夜のLEDキューブと周囲の街並み' },
+              { className: 'ryusei-v2-detail', alt: '下から見上げたキューブの映像' },
             ].map((photo) => (
               <figure key={photo.className}>
                 <a
@@ -47,7 +46,6 @@ export default function RyuseiWaveV2() {
                 >
                   <Image unoptimized src="/assets/ryusei-wave/work.webp" alt={photo.alt} width={2048} height={2976} loading="lazy" />
                 </a>
-                <figcaption>{photo.caption}</figcaption>
               </figure>
             ))}
           </div>
