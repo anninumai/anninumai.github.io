@@ -86,7 +86,7 @@ export default function KnittedVJSystemV2() {
             title={<h1 id="project-title">Knitted <em>VJ System</em></h1>}
             subtitle="身体知を計算機表現へ編み直す、探索的ライブパフォーマンス"
             summary="『攻殻機動隊』の世界観と「未来のクラフト」をテーマに、編む行為から表現を生み出すライブパフォーマンスを制作。衣服を身体の経験や動きを受け取るもう一つの身体として捉え、蓄積された身体知を計算機表現へ編み直すことを試みました。"
-            role={['ジェネラティブグラフィックス', 'VJ', 'インタラクティブアート']}
+            role={['インタラクションデザイン', '企画／体験設計', 'モーションデザイン', '編み物', 'ライブパフォーマンス']}
             period="2026.03.22・制作期間1週間"
             tools={['TouchDesigner', 'Sensor System']}
             team="4名共同制作"

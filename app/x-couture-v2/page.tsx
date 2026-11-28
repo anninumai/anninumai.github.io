@@ -81,7 +81,7 @@ export default function XCoutureV2() {
             title={<h1 id="project-title">X <em>couture</em></h1>}
             subtitle="デジタルとフィジカルを横断し、ファッションの新しい可能性をひらくプロジェクト"
             summary="購入者の写真へ3Dドレスを合成するデジタルファッション制作。Rakuten Fashion Week TOKYO 2022 A/Wに向けたyoshiokuboとのプロジェクトを含む、二つの実制作を約3〜4カ月、約10人のチームで進行しました。"
-            role={['デジタルファッション', '3DCG', 'チームビルディング']}
+            role={['制作進行', 'PM', '3Dデザイン', 'ファッションテック']}
             period="2021.11–2022.02"
             tools={['Notion', 'Blender', 'Photoshop']}
             team="X couture・CGインターンチーム"

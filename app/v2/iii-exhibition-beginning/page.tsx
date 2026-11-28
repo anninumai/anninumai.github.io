@@ -39,7 +39,7 @@ export default function ExhibitionBeginning() {
             title={<h1 id="project-title">東京大学制作展2026 Beginning「たゆたう」</h1>}
             subtitle="キービジュアル制作"
             summary="東京大学制作展2026 Beginning「たゆたう」のキービジュアルを制作しました。赤と緑、2つのビジュアルをデザインしました。"
-            role={['キービジュアル', 'グラフィックデザイン']}
+            role={['VIデザイン']}
             tools={[]}
             team="東京大学制作展"
             period="2026"
@@ -50,6 +50,7 @@ export default function ExhibitionBeginning() {
       <div className="beginning-photo-story wrap" role="region" aria-label="キービジュアルとコラージュのディテール">
         <Photo src="collage-detail-red.webp" alt="赤のキービジュアルの色面と切り抜きの輪郭に寄ったディテール（AIモックアップ）" />
         <Photo src="collage-detail-green.webp" alt="緑のキービジュアルの透ける色面と細かな文字に寄ったディテール（AIモックアップ）" />
+        <Photo src="exhibition-daylight.webp" alt="明るい展示空間に赤・緑のキービジュアルを吊るした展示イメージ（AIモックアップ）" />
         <Photo src="sns-01.webp" alt="コラージュと斜めに組んだ開催情報を重ねたSNS用ビジュアル" width={1440} height={1080} />
         <Photo src="sns-02.webp" alt="白地に「たゆたう」の文字と開催情報を配置したSNS用ビジュアル" width={1440} height={1080} />
       </div>

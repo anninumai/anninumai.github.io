@@ -17,7 +17,7 @@ export default function SummerV2() {
     titleLabel="夏の存在証明"
     subtitle="自分だけの夏の音を、いつでも、どこでも。"
     summary="「夏の存在証明」は、夏を想起させる音を選び、重ね、組み合わせて聴くことで、過ぎた夏を、どこにいても今この場に立ち上げられるWeb体験です。"
-    role={['サウンド', 'インタラクション', 'UX/UI']}
+    role={['企画／体験設計', '感性デザイン', '自然']}
     period="2025.08"
     tools={['Figma', 'Claude Code']}
     team="2名共同制作"

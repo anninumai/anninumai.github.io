@@ -21,7 +21,7 @@ export default function CharactersV2() {
     title={<h1 id="project-title">3D Characters</h1>}
     titleLabel="3D Characters"
     subtitle="3Dキャラクターと造形の自主制作"
-    role={['3Dキャラクター', 'アニメーション']}
+    role={['ビジュアルデザイン', '3Dモデリング', 'キャラクター']}
     tools={['Blender']}
     team="個人制作"
     hero={{

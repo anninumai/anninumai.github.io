@@ -79,7 +79,7 @@ export default function FocusOnV2() {
             title={<h1 id="project-title">Focus <em>on</em></h1>}
             subtitle="名前がない感情でも、伝え、受け止めてもらえる感覚共有アプリ"
             summary="言葉にしにくい疲れを記録し、信頼できる相手へ共有するアプリのUX/UIとキャラクター体験を設計しました。既存ユーザーへのヒアリングと論文調査から、曖昧な身体感覚と説明の間をつなぐオノマトペや、投稿を受け止めるキャラクター「Focusくん」を提案しました。"
-            role={['UX/UI', 'キャラクターデザイン', 'リサーチ']}
+            role={['サービスデザイン', 'UXリサーチ', 'UX・UIデザイン', 'インクルーシブデザイン', '新規事業']}
             period="2022.06–12"
             tools={['Figma', 'Illustrator', 'Prototype']}
             team="Focus on チーム"

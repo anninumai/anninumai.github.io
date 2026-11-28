@@ -19,7 +19,7 @@ export default function SekisuiHouseV2() {
     titleLabel="積水ハウス イノベーション施設 キービジュアル提案"
     subtitle="イノベーション施設 キービジュアル提案"
     summary="積水ハウスとAddrecによる、「暮らしと住まい」をテーマとしたイノベーション施設のキービジュアル提案において、3Dビジュアルとアニメーションを担当しました。"
-    role={['コンセプト設計', '3Dグラフィック', 'アニメーション']}
+    role={['ビジュアルデザイン', 'モーションデザイン', '住まい・暮らし']}
     period="2024.12"
     tools={['Blender']}
     team="STUDIO HOLIDAY"

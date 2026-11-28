@@ -34,7 +34,7 @@ export function PersolIntro() {
         <div>
           <dt>担当カテゴリ</dt>
           <dd className="v2-project-tags">
-            {['UX/UI', 'キャラクターインタラクション', 'アクセシビリティ', 'AI'].map((item) => (
+            {['サービスデザイン', 'UX・UIデザイン', 'UXリサーチ', 'HRテック', 'AI', '新規事業'].map((item) => (
               <span key={item}>#{item}</span>
             ))}
           </dd>
