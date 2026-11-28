@@ -253,7 +253,7 @@ h2:not(.english-heading){font-size:var(--type-heading)!important}
 }
 
 .v2-project-intro-summary {
-  max-width: calc(760 * var(--v2-px, 1px));
+  max-width: none;
   margin-top: calc(30 * var(--v2-px, 1px));
   font-size: calc(14 * var(--v2-px, 1px));
   line-height: 1.4;

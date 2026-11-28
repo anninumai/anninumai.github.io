@@ -101,7 +101,7 @@
   letter-spacing:.04em;
 }
 .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {
-  max-width:780px;
+  max-width:none;
   margin:16px 0 0;
   color:#fff;
   font-size:calc(16 * var(--v2-px, 1px));
