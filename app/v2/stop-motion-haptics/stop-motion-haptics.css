@@ -97,11 +97,11 @@
   margin-inline: 0 auto !important;
 }
 
-/* The paired before/after images fill the viewport like the photos below. */
-.v2-site .haptics-case .haptics-process .haptics-comparison {
-  width: 100vw !important;
+/* The comparison pair follows the bottom gallery's full-width layout. */
+.v2-site .haptics-case .haptics-gallery .haptics-comparison {
+  width: 100% !important;
   max-width: none !important;
-  margin-inline: calc(-1 * var(--project-media-left)) 0 !important;
+  margin: 0 !important;
 }
 
 /* Bottom gallery: full-bleed, photos flush with no margins */

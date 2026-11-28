@@ -88,13 +88,13 @@ export default function StopMotionHaptics() {
                 <a href="/assets/stop-motion-haptics/pen-interaction.mp4">操作の映像を開く</a>
               </video>
             </figure>
-            <div className="haptics-media-pair haptics-comparison" role="group" aria-label="ペンの変形前後の比較">
-              <Photo name="pen-before" />
-              <Photo name="pen-after" />
-            </div>
           </div>
         </section>
         <section className="wrap haptics-section haptics-gallery" aria-label="写真">
+          <div className="haptics-media-pair haptics-comparison" role="group" aria-label="ペンの変形前後の比較">
+            <Photo name="pen-before" />
+            <Photo name="pen-after" />
+          </div>
           <Photo name="exhibition" />
           <Photo name="visitor" />
         </section>
