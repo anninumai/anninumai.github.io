@@ -98,7 +98,7 @@ export default function XCoutureV2() {
           <Label n="01">ABSTRACT</Label>
           <div>
             <p className="body-copy">
-              購入者の写真に3Dドレスを合成するデジタルファッションを制作。約10名のCGインターンチームのPMとして、約3〜4カ月にわたり二つの実制作を進行し、yoshiokuboとの作品をRakuten Fashion Week TOKYO 2022 A/Wに向けて完成させた。
+              現実では着られない服がある。現実の自分では表現しきれない自分もいる。VTuberやバーチャルモデルといった、キャラクターとして活動する自己表現の文化を元に、購入者の写真に3Dドレスを合成するデジタルファッションを制作し販売する事業立ち上げに参画。約10名のCGインターンチームのPMとして、約3〜4カ月にわたり二つの実制作を進行し、自らもCG制作を行った。チームを複数のグループに分け、各グループにリーダーを配置し、会議や情報共有、課題のエスカレーション方法を整える体制を構築。yoshiokuboとの作品をRakuten Fashion Week TOKYO 2022 A/Wに向けて完成させた。
             </p>
           </div>
         </section>
@@ -107,10 +107,7 @@ export default function XCoutureV2() {
           <Label n="02">PROCESS</Label>
           <div>
             <p className="body-copy">
-              CGは当時、私にとって未知の領域でした。PMとして制作にも加わり、技術を学んでチームと共有。互いの疑問や困りごとを持ち寄り、それぞれの専門性を生かせる関係づくりを目指しました。
-            </p>
-            <p className="body-copy">
-              チームを複数のグループに分け、各グループにリーダーを配置。会議や情報共有、課題のエスカレーション方法を整え、進捗や負荷に応じて分担を調整しました。各自が判断しながら制作を進められる体制を築きました。
+              互いの疑問や困りごとを持ち寄り、それぞれの専門性を生かせる関係づくりを進めた。進捗や負荷に応じて分担を調整し、各自が判断しながら制作を進められる体制を築いた。
             </p>
             <ProjectProcessPlateV2 name="x-production" alt="Blenderでのドレス調整とPhotoshopでの人物合成をまとめた制作工程" />
             <ProjectProcessPlateV2 name="x-learning" alt="活動報告と技術ラボをまとめたチーム内の知識共有資料" />

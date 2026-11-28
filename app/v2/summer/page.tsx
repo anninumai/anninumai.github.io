@@ -32,7 +32,7 @@ export default function SummerV2() {
     sections={[
       {
         label: '着眼点・体験',
-        paragraphs: ['夏は、ほかの季節よりも空気を物質のように感じられる季節だ。強い光や熱、湿度、音が身体にまとわりつき、空気そのものが確かな存在感を持ちはじめる。本作では、その感覚を音によって呼び起こし、過ぎた夏を現在の身体感覚として立ち上げることを試みた。'],
+        paragraphs: ['夏は、強い光や熱、湿度、音が身体にまとわりつき、空気そのものが確かな存在感を持ちはじめる季節だ。その感覚は、音から呼び起こすこともできる。本プロジェクトでは、夏を想起させる音を選び、重ね、組み合わせて聴くことで、過ぎた夏をどこにいても今この場に立ち上げられるWeb体験を制作した。'],
         gallery: <div className="summer-v2-gallery" aria-label="夏の存在証明の展示写真">
           <Image unoptimized src="/assets/summer/exhibition.webp" alt="夏の存在証明を展示したタブレットと作品紹介" width={1920} height={1747} loading="lazy" />
           <Image unoptimized src="/assets/summer/visitors.webp" alt="展示会場で夏の存在証明を体験する来場者" width={1920} height={1464} loading="lazy" />

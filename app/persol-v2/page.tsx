@@ -74,6 +74,15 @@ export default function PersolV2() {
           <PersolIntro />
         </section>
 
+        <section className="wrap section-grid persol-v2-abstract" id="abstract">
+          <Label n="00">ABSTRACT</Label>
+          <div>
+            <p className="body-copy">
+              面接という場面には、適度な緊張感や企業らしさと、候補者が自分らしく臨めることの双方が求められる。AIが面接を行うサービスが広がりはじめるなかで、その双方を支えるインタラクション設計は、まだ確立されていない。本プロジェクトでは、パーソルと連携し、AIがキャリアバディとして寄り添う対話型面接サービスを開発し、面接画面のデザインリードを務めた。人とAIの関係性やキャラクターへの愛着・安心感に関する学術研究と先行事例を調査し、仮説とアイデアの提案、議論、フィードバックによる練り直しのサイクルを繰り返して、画面とキャラクターのインタラクションへ落とし込んだ。
+            </p>
+          </div>
+        </section>
+
         <section className="wrap section-grid persol-v2-character" id="character">
           <Label n="01">CHARACTER INTERACTION</Label>
           <div>

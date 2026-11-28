@@ -510,6 +510,7 @@
 }
 
 /* Section spacing unification: 96px / 56px */
+.persol-v2-abstract,
 .persol-v2-character,
 .persol-v2-role,
 .persol-v2-accessibility,
@@ -517,6 +518,7 @@
   padding-block: calc(96 * var(--v2-px, 1px));
 }
 @media (max-width: 760px) {
+  .persol-v2-abstract,
   .persol-v2-character,
   .persol-v2-role,
   .persol-v2-accessibility,

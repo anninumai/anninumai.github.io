@@ -52,7 +52,7 @@ export default function OctomorphV2() {
           <div className="section-label"><span>SYSTEM</span></div>
           <div>
             <p className="body-copy">
-              TouchDesignerで、背景、図形、タコのモチーフ、グリッチ、文字などをレイヤーごとに操作できるように構成。二人の映像をオーバーレイし、ライブ中に重なり方を変えられる仕組みを作った。
+              VJの映像は、通常は一人で操作する。二人の映像を重ね、同時に操作し合う仕組みがあれば、即興の掛け合いのようなライブ表現が生まれるのではないか。本プロジェクトでは、二人のVJの映像を重ねて同時に操作できるシステムを設計・制作し、文化庁メディア芸術祭のアフターイベントでライブVJを担当した。TouchDesignerで、背景、図形、タコのモチーフ、グリッチ、文字などをレイヤーごとに操作できるように構成し、ライブ中に重なり方を変えられる仕組みとした。本番の映像制作と操作も行った。
             </p>
             <figure className="octomorph-v2-output">
               <video
