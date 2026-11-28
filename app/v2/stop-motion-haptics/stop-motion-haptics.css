@@ -91,10 +91,12 @@
 .v2-site .haptics-case section.haptics-gallery { padding-block: 0 !important; }
 .v2-site main:has(#project-title) .haptics-gallery > .haptics-photo { margin-block: 0; }
 
-/* PROCESS: the plate and the video share one measure, stacked in line */
+/* PROCESS: the verification plate follows the full-width photo treatment. */
 .v2-site .haptics-case .haptics-process figure.project-process-media {
-  max-width: calc(672 * var(--v2-px, 1px)) !important;
-  margin-inline: 0 auto !important;
+  width: 100vw !important;
+  max-width: none !important;
+  margin-inline: calc(-1 * var(--project-media-left)) 0 !important;
+  margin-block: calc(32 * var(--v2-px, 1px)) 0 !important;
 }
 
 /* Bottom gallery: full-bleed, photos flush with no margins */
