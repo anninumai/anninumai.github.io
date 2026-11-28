@@ -214,7 +214,7 @@ h2:not(.english-heading){font-size:var(--type-heading)!important}
   letter-spacing:.04em!important;
 }
 :is(.v2-project-facts,.persol-v2-project-facts) dd {
-  font-size:calc(16 * var(--v2-px, 1px))!important;
+  font-size:calc(14 * var(--v2-px, 1px))!important;
   line-height:1.65!important;
 }
 .v2-project-tags span {
