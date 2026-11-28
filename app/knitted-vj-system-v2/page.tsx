@@ -114,12 +114,14 @@ export default function KnittedVJSystemV2() {
             <p className="body-copy">
               糸の張力が一定の閾値を超えたときに映像を生成する仕組みを実装した。入力を閾値で判定して映像の生成へつなげることで、演者が糸の動きから反応を捉えやすいインタラクションを実現した。
             </p>
-            <ProjectProcessPlateV2 name="knitted-system" alt="TouchDesignerの制作画面と、糸・センサーを取り付けた操作機材をまとめたシステムの制作記録" />
           </div>
         </section>
 
-        <section className="wrap section-grid knitted-v2-context" id="photos" aria-label="写真">
-          <Label n="03">PHOTOS</Label>
+        <section className="knitted-v2-process-plate" aria-label="制作システムのプロセス図版">
+          <ProjectProcessPlateV2 name="knitted-system" alt="TouchDesignerの制作画面と、糸・センサーを取り付けた操作機材をまとめたシステムの制作記録" />
+        </section>
+
+        <section className="knitted-v2-context" id="photos" aria-label="写真">
           <div className="knitted-v2-context-layout knitted-v2-photo-stack">
             <figure className="knitted-v2-performance-video">
               <video
