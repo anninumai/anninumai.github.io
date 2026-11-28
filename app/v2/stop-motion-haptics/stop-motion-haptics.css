@@ -11,7 +11,7 @@
 
 .haptics-copy {
   min-width: 0;
-  max-width: calc(760 * var(--v2-px, 1px));
+  max-width: calc(672 * var(--v2-px, 1px));
 }
 
 .haptics-section > .section-label {
@@ -88,3 +88,16 @@
 .haptics-case .haptics-process { border-bottom: none; padding-bottom: 0; }
 .haptics-case .haptics-gallery { padding-block: 0; border-bottom: none; }
 .v2-site main:has(#project-title) .haptics-gallery > .haptics-photo { margin-block: 0; }
+
+/* PROCESS: the plate and the video share one measure, stacked in line */
+.v2-site .haptics-case .haptics-process figure.project-process-media {
+  max-width: calc(672 * var(--v2-px, 1px)) !important;
+  margin-inline: 0 auto !important;
+}
+
+/* Bottom gallery: full-bleed, photos flush with no margins */
+.haptics-case .haptics-gallery {
+  max-width: none;
+  padding-inline: 0;
+}
+.haptics-case .haptics-gallery > .haptics-photo { margin: 0; }

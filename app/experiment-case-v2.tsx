@@ -88,7 +88,7 @@ export function ExperimentCaseV2({
                   </a>
                 </figure>
               )}
-              {section.gallery}
+              <div className="experiment-v2-gallery">{section.gallery}</div>
             </div>
           </section>
         ))}
