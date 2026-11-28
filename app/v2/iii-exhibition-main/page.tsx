@@ -15,7 +15,7 @@ export default function ExhibitionMain() {
     title={<h1 id="project-title">東京大学制作展 main</h1>}
     titleLabel="東京大学制作展 main — Webデザイン"
     subtitle="Webサイトのファーストビュー・トーン＆マナー"
-    summary="東京大学制作展 mainのWebサイトで、ファーストビューとサイト全体のトーン＆マナーを担当した。展示との最初の接点となる画面と、Web上での見え方の方向性をデザインした。"
+    summary={"東京大学制作展 mainのWebサイトで、ファーストビューとサイト全体のトーン＆マナーを担当した。\n展示との最初の接点となる画面と、Web上での見え方の方向性をデザインした。"}
     role={['アートディレクション', 'モーションデザイン', 'VIデザイン']}
     period="2026"
     tools={[]}
