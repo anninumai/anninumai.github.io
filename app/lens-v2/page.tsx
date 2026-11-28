@@ -78,7 +78,7 @@ export default function LensV2() {
           <ProjectIntroV2
             title={<h1 id="project-title">Lens — <strong>Memory Maker</strong></h1>}
             subtitle="存在しない人生の記憶をデザインしてくれるサービス"
-            summary="存在しない人生の情景を、写真と日記によって本人の記憶として成立させるサービスプロトタイプ。生成された情景だけでなく、届くまでの時間、選ぶ操作、アルバムへの蓄積まで、記憶が自分のものとして受け取られる前後の体験を設計しました。"
+            summary="存在しない人生の情景を、写真と日記によって本人の記憶として成立させるサービスプロトタイプ。生成された情景だけでなく、届くまでの時間、選ぶ操作、アルバムへの蓄積まで、記憶が自分のものとして受け取られる前後の体験を設計した。"
             role={['サービスデザイン', 'UX・UIデザイン', '感性デザイン', '記憶']}
             periodLabel="採択プログラム"
             period="QWSチャレンジ第22期"
@@ -92,24 +92,24 @@ export default function LensV2() {
           />
         </section>
 
-        <section className="wrap section-grid lens-v2-background" id="background">
-          <Label n="02">BACKGROUND</Label>
+        <section className="wrap section-grid lens-v2-abstract" id="abstract">
+          <Label n="01">ABSTRACT</Label>
           <div>
             <p className="body-copy">
-              デジタル上では大量の情報に触れられる一方、関心を引く情報ほど届きやすいアテンションエコノミーのなかでは、自分の好みに近い情報ばかりに触れやすくなります。フィルターバブルやエコーチェンバーによって異なる立場や生き方に出会う機会が減り、社会的な分断につながる可能性もあります。
+              存在しない人生の記憶を、本人の記憶として成立させるサービスをつくった。生成した情景を情報として説明するのではなく、写真と日記による「記憶」として届けることで、まだ選んでいない人生を実感を伴って感じられるのではないかと考えた。
             </p>
             <p className="body-copy">
-              また、画面の中の情報が切り替わっても、自分がいる場所や身体は変わりません。異なる環境に身を置いたときのように感覚が揺さぶられ、普段とは違う自分が引き出される実感は生まれにくいと考えました。そこでLensは、まだ存在しない人生を情報として説明するのではなく、その場の空気や感情まで想像できる「記憶」として届けることで、自分自身の可能性を実感を伴って感じられないか、という問いから始まりました。
+              QWSチャレンジ第22期に採択され、2つのプロトタイプを制作、約10人に体験してもらった。画像だけでは自分の記憶として受け取りにくいという反応が得られ、記憶の形成そのものは検証できていない。一方で、自分であり自分でないというずれが、現在の自分から距離を取り、別の可能性を客観視する入口になる可能性が見えた。
             </p>
           </div>
         </section>
 
         <section className="wrap section-grid lens-v2-mechanism" id="mechanism">
-          <Label n="03">INTERFACE</Label>
+          <Label n="02">INTERFACE</Label>
           <div>
             <p className="lens-v2-kicker">HOW THE MEMORY IS FORMED</p>
             <p className="body-copy lens-v2-section-intro">
-              生成された情景の記憶としての実在感を高め、自分自身の経験として知覚させるために、インターフェースには二つの仕組みを用いています。
+              生成された情景の記憶としての実在感を高め、自分自身の経験として知覚させるために、インターフェースには二つの仕組みを用いた。
             </p>
 
             <ol className="lens-v2-principles">
@@ -130,7 +130,7 @@ export default function LensV2() {
             </ol>
 
             <p className="lens-v2-statement">
-              本人が余白を補完することで、自分だけの記憶として情景を立ち上げる設計です。
+              本人が余白を補完することで、自分だけの記憶として情景を立ち上げる設計である。
             </p>
 
             <LensImage
@@ -141,54 +141,20 @@ export default function LensV2() {
             <aside className="lens-v2-inspiration">
               <span className="eyebrow">INSPIRATION</span>
               <p>
-                『カイバ』に描かれる、記憶をデータとして保存し、売買できる世界観に着想を得ています。作中では、記憶は円錐形のデータチップに保存され、頭部に差し込むことで、その人の記憶として働きます。Lensでは、外部から与えられた情景が自分の記憶として働くという仕組みを、まだ選んでいない人生の記憶を生成し、受け取る体験へ置き換えました。
+                『カイバ』に描かれる、記憶をデータとして保存し、売買できる世界観に着想を得た。作中では、記憶は円錐形のデータチップに保存され、頭部に差し込むことで、その人の記憶として働く。Lensでは、外部から与えられた情景が自分の記憶として働くという仕組みを、まだ選んでいない人生の記憶を生成し、受け取る体験へ置き換えた。
               </p>
               <a href="https://www.bunka.go.jp/j-mediaarts-festival/award/single/kaiba/index.html" target="_blank" rel="noopener noreferrer">『カイバ』作品情報 ↗</a>
             </aside>
           </div>
         </section>
 
-        <section className="lens-v2-role-section" id="role">
-          <div className="wrap section-grid">
-            <Label n="04">MY ROLE</Label>
-            <div>
-              <p className="lens-v2-kicker">FROM QUESTION TO EXPERIENCE</p>
-              <p className="body-copy">
-                問題設定、先行研究、コンセプト立案から、体験設計、UX/UI、CI・VI、プロトタイプ制作、探索的なユーザー確認までを一貫して担当しました。
-              </p>
-              <p className="body-copy">
-                生成画像だけでなく、写真日記が届くまでの時間、情景を選ぶ操作、アルバムへの蓄積まで、記憶が生成され、自分のものとして受け取られる前後の体験を設計しました。
-              </p>
-            </div>
-          </div>
-        </section>
-
         <section className="wrap section-grid lens-v2-outcome" id="outcome">
-          <Label n="05">OUTCOME / NEXT</Label>
+          <Label n="03">PROTOTYPE</Label>
           <div>
-            <p className="lens-v2-kicker">PROTOTYPE 01–02 / APPROX. 10 PEOPLE</p>
-            <p className="body-copy">
-              QWSチャレンジ第22期に採択され、二つのプロトタイプを制作。約10人に試作を体験してもらい、専門家からもフィードバックを得ました。
-            </p>
-
             <LensImage
               id="4"
               alt="QWSチャレンジ期間に行った二つのプロトタイプとフィードバックの記録"
             />
-
-            <div className="lens-v2-finding">
-              <span className="eyebrow">FINDING / LIMITATION</span>
-              <p>
-                画像だけでは自分の記憶として受け取りにくいという反応から、本作が実際に記憶を形成し、さらに行動を変化させたことは検証できていません。しかし、自分であり自分でないというずれによって現在の自分から少し距離を取り、別の可能性を客観視できる可能性を発見できました。
-              </p>
-            </div>
-
-            <blockquote className="lens-v2-next">
-              <span className="eyebrow">POSSIBLE APPLICATION</span>
-              <p>
-                このプロトタイプは、例えば、長く続く親密な関係のなかで、自分や相手に対する固定された像から距離を取り、互いの変化や可能性を捉え直す体験へ応用できるのではないかと考えています。
-              </p>
-            </blockquote>
           </div>
         </section>
 

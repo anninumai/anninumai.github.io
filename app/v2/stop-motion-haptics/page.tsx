@@ -13,42 +13,16 @@ export const metadata: Metadata = {
   description: 'ストップモーション映像と指先への触覚提示を組み合わせ、身近な物体の不可能な変形を触ってたどる体験。東京大学制作展2026に出展。',
 };
 
-const sections = [
-  {
-    id: 'approach', label: 'CONCEPT / APPROACH',
-    paragraphs: [
-      '実物の質感を残したまま、現実には起こらない動きをつくれるストップモーション。その一コマずつの動きに触覚を重ねれば、「時間の手触り」のような体験をつくれるのではないかと考えました。',
-      '身近なペンを転がす感覚から始まり、形が変わるにつれて指先の刺激の位置も変化します。操作を戻せば、映像と触覚も戻る。ありえない変形の途中を、自分の指で行き来して確かめられる構成にしました。',
-    ],
-  },
-  {
-    id: 'process', label: 'DESIGN / PROCESS',
-    paragraphs: [
-      'まず、チームで実際にデバイスを使い、指の動かし方によって、感じる触覚がどのくらい変わるかを確かめました。私も一緒に試しながら、感覚の違いが分かりやすい動作と、それに合う映像を考えました。',
-      'そこから動作や変形の大枠をチームで決め、私は3D造形とストップモーションの撮影を担当しました。制作中も実際に触って確かめながら、映像の動きと指先の感覚がつながるよう、一コマずつ調整しました。',
-      '世界観は「卓上の小さな不思議」。ペンやにんじんの素材感と可愛らしい動きを生かし、天板にはコンクリートに近いグレーを選択。デバイスに指を入れたまま無理なく画面を操作できるよう配置しました。',
-    ],
-  },
-  {
-    id: 'role', label: 'MY ROLE',
-    paragraphs: [
-      'ファーストオーサーとして、企画・構想と仮説づくりを担当しました。チームで触覚を試す段階から関わり、どんな動作や映像なら感覚の違いが伝わるかを一緒に考えました。',
-      '変形する立体の3Dデータ作成・3Dプリント、撮影準備、ストップモーションの撮影と動きの調整、展示準備まで担当しました。触覚デバイスの開発と、制作の段取り・メンバー間の調整は杉本さんが中心となって進めました。',
-    ],
-  },
-  {
-    id: 'exhibition', label: 'EXHIBITION / OBSERVATION',
-    paragraphs: [
-      '東京大学制作展2026に出展。何度も操作する来場者や、一度離れてから戻って遊ぶ子どもたちの姿が見られました。身近な動作を入口に、繰り返し触って楽しめる作品を届けられたことに手応えを感じました。',
-    ],
-  },
-  {
-    id: 'discussion', label: 'DISCUSSION / NEXT',
-    paragraphs: [
-      '実物らしい質感と予測できない動きが重なることで、自分の動きと手応えの関係を確かめ直したくなるのではないか。展示での反復操作から生まれた仮説です。微細な揺れやコマ間の引っかかりが、重さや抵抗感、操作への意識にどう関わるかは、今後確かめたい問いです。',
-      '遊びや表現を通じて、普段は意識しない身体感覚や素材との関係に目を向ける。人の感性をデジタル上で捉え、広げる制作へとつなげていきます。',
-    ],
-  },
+const abstractParagraphs = [
+  'ストップモーションは、実物の質感を残したまま、現実には起こらない動きをつくれる。その一コマの動きに触覚を重ねたらどうなるか。ペンを転がす指先の感覚が、形の変化とともに、ありえない感覚へ切り替わる。操作を戻せば、映像も触覚も戻る。ありえない変形の途中を、自分の指で行き来して確かめる体験をつくった。',
+  '東京大学制作展2026に出展。何度も操作する来場者、一度離れてから戻ってくる子どもたちの姿が見られた。',
+  '実物らしい質感と予測できない動きが重なると、人は自分の動きと手応えの関係を確かめ直したくなる。普段は意識しない身体感覚に目を向ける入口として、触覚コンテンツを提案する。',
+];
+
+const processParagraphs = [
+  'まず、チームで実際にデバイスを使い、指の動かし方によって、感じる触覚がどのくらい変わるかを確かめた。私も一緒に試しながら、感覚の違いが分かりやすい動作と、それに合う映像を考えた。',
+  'そこから動作や変形の大枠をチームで決め、私は3D造形とストップモーションの撮影を担当した。制作中も実際に触って確かめながら、映像の動きと指先の感覚がつながるよう、一コマずつ調整した。',
+  '世界観は「卓上の小さな不思議」。ペンやにんじんの素材感と可愛らしい動きを生かし、天板にはコンクリートに近いグレーを選択。デバイスに指を入れたまま無理なく画面を操作できるよう配置した。',
 ];
 
 const photos = {
@@ -88,52 +62,45 @@ export default function StopMotionHaptics() {
           <ProjectIntroV2
             title={<h1 id="project-title">Stop Motion <em>Haptics</em></h1>}
             subtitle="ありえない変形に、手触りを。"
-            summary="身近なものに触れる遊びを通じて、普段は意識しない身体感覚に目を向けてもらうことを目指しました。ストップモーションと触覚を組み合わせ、ペンを転がす感覚から、現実にはありえない変形の手触りへとつなげています。私は企画を担い、チームで触覚を試しながら動作や映像を考え、3D造形・撮影・展示準備まで担当しました。"
+            summary="身近なものに触れる遊びを通じて、普段は意識しない身体感覚に目を向けてもらうことを目指した。ストップモーションと触覚を組み合わせ、ペンを転がす感覚から、現実にはありえない変形の手触りへとつなげている。私は企画を担い、チームで触覚を試しながら動作や映像を考え、3D造形・撮影・展示準備まで担当した。"
             role={['企画／体験設計', 'インタラクションデザイン', 'ハプティクス／触覚', 'ストップモーション']}
             tools={['コマ撮り', '3Dプリント']}
             team="共同制作"
             links={[{ label: '東京大学制作展2026 公式サイト', href: 'https://www.iiiexhibition.com/i3e20' }]}
           />
         </section>
-        {sections.map((section) => (
-          <section className="wrap section-grid haptics-section" id={section.id} key={section.id} aria-labelledby={`${section.id}-heading`}>
-            <h2 className="section-label english-heading" id={`${section.id}-heading`}>{section.label}</h2>
-            <div className="haptics-copy">
-              {section.paragraphs.map((paragraph) => <p className="body-copy" key={paragraph}>{paragraph}</p>)}
-              {section.id === 'approach' && (
-                <>
-                <figure className="haptics-video">
-                  <video autoPlay muted loop playsInline preload="metadata"
-                    width={1440} height={810}
-                    poster="/assets/stop-motion-haptics/pen-interaction-poster.webp"
-                    aria-label="指でペンを転がし、変形を確かめる操作の映像">
-                    <source src="/assets/stop-motion-haptics/pen-interaction.mp4" type="video/mp4" />
-                    <track kind="captions" src="/assets/stop-motion-haptics/pen-interaction.vtt"
-                      srcLang="ja" label="映像の説明" />
-                    <a href="/assets/stop-motion-haptics/pen-interaction.mp4">操作の映像を開く</a>
-                  </video>
-                </figure>
-                <div className="haptics-media-pair haptics-comparison" role="group" aria-label="ペンの変形前後の比較">
-                  <Photo name="pen-before" />
-                  <Photo name="pen-after" />
-                </div>
-                </>
-              )}
-              {section.id === 'process' && (
-                <ProjectProcessPlateV2 name="haptics-testing" alt="ペンとにんじんの操作を比較した、指先の触覚と画面の動きの検証" />
-              )}
-              {section.id === 'exhibition' && (
-                <>
-                <div className="haptics-exhibition-photos">
-                  <Photo name="exhibition" />
-                  <Photo name="visitor" />
-                </div>
-
-                </>
-              )}
+        <section className="wrap section-grid haptics-section" aria-label="アブストラクト">
+          <h2 className="section-label english-heading">ABSTRACT</h2>
+          <div className="haptics-copy">
+            {abstractParagraphs.map((paragraph) => <p className="body-copy" key={paragraph}>{paragraph}</p>)}
+          </div>
+        </section>
+        <section className="wrap section-grid haptics-section haptics-process" aria-label="制作プロセス">
+          <h2 className="section-label english-heading">PROCESS</h2>
+          <div className="haptics-copy">
+            {processParagraphs.map((paragraph) => <p className="body-copy" key={paragraph}>{paragraph}</p>)}
+            <ProjectProcessPlateV2 name="haptics-testing" alt="ペンとにんじんの操作を比較した、指先の触覚と画面の動きの検証" />
+            <figure className="haptics-video">
+              <video autoPlay muted loop playsInline preload="metadata"
+                width={1440} height={810}
+                poster="/assets/stop-motion-haptics/pen-interaction-poster.webp"
+                aria-label="指でペンを転がし、変形を確かめる操作の映像">
+                <source src="/assets/stop-motion-haptics/pen-interaction.mp4" type="video/mp4" />
+                <track kind="captions" src="/assets/stop-motion-haptics/pen-interaction.vtt"
+                  srcLang="ja" label="映像の説明" />
+                <a href="/assets/stop-motion-haptics/pen-interaction.mp4">操作の映像を開く</a>
+              </video>
+            </figure>
+            <div className="haptics-media-pair haptics-comparison" role="group" aria-label="ペンの変形前後の比較">
+              <Photo name="pen-before" />
+              <Photo name="pen-after" />
             </div>
-          </section>
-        ))}
+          </div>
+        </section>
+        <section className="wrap haptics-section haptics-gallery" aria-label="写真">
+          <Photo name="exhibition" />
+          <Photo name="visitor" />
+        </section>
         <ProjectNavV2 current="/v2/stop-motion-haptics" />
       </main>
     </div>

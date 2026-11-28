@@ -97,11 +97,11 @@ export default function KnittedDisplayV2() {
           />
         </section>
 
-        <section className="wrap section-grid display-v2-inspiration" id="inspiration">
-          <Label n="01">INSPIRATION</Label>
+        <section className="wrap section-grid display-v2-abstract" id="abstract">
+          <Label n="01">ABSTRACT</Label>
           <div>
             <p className="body-copy">
-              人は素材に触れなくても、表面の凹凸や光の陰影、形の変化から、柔らかさや手触りを想像できます。本作では、この「触覚的視覚」に着目しました。
+              人は素材に触れなくても、表面の凹凸や光の陰影、形の変化から、柔らかさや手触りを想像できる。本作では、この「触覚的視覚」に着目した。
             </p>
             <p className="body-copy">
               情報は、視覚的な記号だけでなく、本来、素材の手触りや重さ、変形、身体との関わりを伴って受け取られるものではないか。ディスプレイを、情報から質感が切り離された状態のメタファとして扱い、一見すると画面に見えながら、近づくと糸と編み目からなる柔らかな物質だと気づく構造を考えました。
@@ -109,7 +109,7 @@ export default function KnittedDisplayV2() {
             <p className="body-copy">
               画面内の情報と現実の物質を重ねることで、情報を視覚だけで読むのではなく、質感を伴って触覚的に受け取る体験を目指しました。
             </p>
-            <div className="display-v2-pair display-v2-pair--touch">
+            <div className="display-v2-pair display-v2-pair--touch display-v2-pair--stacked">
               <Photo
                 name="display-touch.webp"
                 alt="展示された編みスクリーンに触れる来場者"
@@ -129,6 +129,9 @@ export default function KnittedDisplayV2() {
               <p className="body-copy">
                 フィッシャーマンズリブの、畝と谷が連なる立体構造を利用しました。編み地を動かすことで畝の間が開き、谷側の色が現れる構造を考案。光で像を表示するのではなく、糸、編み目、陰影、変形によって、色や模様が立ち上がる画面を構想しました。
               </p>
+              <p className="body-copy">
+                試作では狙った色の切り替わりを十分に表現できませんでした。一方で、素材から生まれた予想外の動きや反応に、新しい表現の可能性を見いだしました。
+              </p>
               <Photo
                 name="requirements.webp"
                 alt="編みスクリーンの成立条件と構造を整理した資料"
@@ -138,24 +141,12 @@ export default function KnittedDisplayV2() {
           </div>
         </section>
 
-        <section className="wrap section-grid display-v2-role" id="role">
-          <Label n="03">MY ROLE / OUTCOME</Label>
-          <div>
-            <p className="body-copy">
-              編みスクリーンのアイデア、見え方の仮説、成立条件を整理し、共同制作者へ制作を依頼。完成した試作が意図した表現につながっているかを確認し、素材条件と改善点を言語化しました。
-            </p>
-            <p className="body-copy">
-              ニッター、テクニカル担当、デザイナーと4人で共同制作。試作では、狙った色の切り替わりを十分に表現することはできませんでした。
-            </p>
-            <p className="body-copy">
-              一方で、素材から生まれた予想外の動きや反応に、新しい表現の可能性を発見しました。意図との差を失敗として終わらせず、展示表現と次の検証課題へ展開しました。
-            </p>
-            <Photo
-              name="exhibition-wide.webp"
-              alt="編みスクリーンと編み花を組み合わせた展示空間"
-              className="display-v2-exhibition"
-            />
-          </div>
+        <section className="wrap display-v2-gallery" aria-label="写真">
+          <Photo
+            name="exhibition-wide.webp"
+            alt="編みスクリーンと編み花を組み合わせた展示空間"
+            className="display-v2-exhibition"
+          />
         </section>
 
         <ProjectNavV2 current="/v2/knitted-display" />

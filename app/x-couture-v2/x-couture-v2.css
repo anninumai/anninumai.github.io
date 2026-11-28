@@ -267,3 +267,15 @@
     transition: none !important;
   }
 }
+
+/* Section spacing unification: 96px / 56px */
+.x-v2-abstract,
+.x-v2-process {
+  padding-block: calc(96 * var(--v2-px, 1px));
+}
+@media (max-width: 760px) {
+  .x-v2-abstract,
+  .x-v2-process {
+    padding-block: calc(56 * var(--v2-px, 1px));
+  }
+}

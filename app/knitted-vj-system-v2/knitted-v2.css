@@ -75,6 +75,10 @@
   align-items: start;
 }
 
+.knitted-v2-photo-stack {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .knitted-v2-context .knitted-v2-photo img {
   display: block;
   width: 100%;
@@ -299,5 +303,19 @@
   .knitted-v2-case * {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+/* Section spacing unification: 96px / 56px */
+.knitted-v2-abstract,
+.knitted-v2-process,
+.knitted-v2-context {
+  padding-block: calc(96 * var(--v2-px, 1px));
+}
+@media (max-width: 760px) {
+  .knitted-v2-abstract,
+  .knitted-v2-process,
+  .knitted-v2-context {
+    padding-block: calc(56 * var(--v2-px, 1px));
   }
 }

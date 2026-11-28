@@ -78,7 +78,7 @@ export default function PersolV2() {
           <Label n="01">CHARACTER INTERACTION</Label>
           <div>
             <p className="body-copy">
-              特に注力したのは、利用者とAIの関係性です。人とAIの関係や、キャラクターへの愛着・安心感に関する学術研究、先行事例を調査しました。調査をもとに複数の仮説やアイデアを提案し、チームで議論して、フィードバックを受けて練り直す。このサイクルを繰り返しながら、画面やキャラクターとのインタラクションへ落とし込みました。
+              特に注力したのは、利用者とAIの関係性だった。人とAIの関係や、キャラクターへの愛着・安心感に関する学術研究、先行事例を調査した。調査をもとに複数の仮説やアイデアを提案し、チームで議論して、フィードバックを受けて練り直す。このサイクルを繰り返しながら、画面やキャラクターとのインタラクションへ落とし込んだ。
             </p>
             <Photo
               name="plates/character-exploration.webp"
@@ -92,10 +92,10 @@ export default function PersolV2() {
             <Label n="02">UI / ACCESSIBILITY</Label>
             <div>
               <p className="body-copy">
-                利用者が途中で離脱せず、迷わず面接を進められるよう、入力項目の整理やマイクの配置など、アクセシビリティ設計にも取り組みました。現在地、マイク・カメラの状態、待ち時間、正常・エラー通知を整理し、「いま何が起きているか」「次に何をすればよいか」が伝わるUIを目指しました。
+                利用者が途中で離脱せず、迷わず面接を進められるよう、入力項目の整理やマイクの配置など、アクセシビリティ設計にも取り組んだ。現在地、マイク・カメラの状態、待ち時間、正常・エラー通知を整理し、「いま何が起きているか」「次に何をすればよいか」が伝わるUIを目指した。
               </p>
               <p className="body-copy">
-                各状態に対して複数のUI案を制作し、違いと判断理由を資料化。レビューで提案・説明し、フィードバックを受けて修正するサイクルを重ねながら、チームでデザインを具体化しました。
+                各状態に対して複数のUI案を制作し、違いと判断理由を資料化。レビューで提案・説明し、フィードバックを受けて修正するサイクルを重ねながら、チームでデザインを具体化した。
               </p>
               <Photo
                 name="plates/progress-comparison.webp"
@@ -124,10 +124,10 @@ export default function PersolV2() {
               将来の体験設計として、AIが自律的な代理人として発展した場合を想定し、タレント・ディスカバリー・ネットワークやAIエージェントによる転職フェアのコンセプトを構想。
             </p>
             <p className="body-copy">
-              別のAI面接サービスでは、AIアバターの外見と振る舞いを論文や事例から調査し、印象の比較整理、キャラクターデザインの方向性提案、提案資料の作成を担当しました。
+              別のAI面接サービスでは、AIアバターの外見と振る舞いを論文や事例から調査し、印象の比較整理、キャラクターデザインの方向性提案、提案資料の作成を担当した。
             </p>
             <p className="body-copy">
-              こうした検討は、現在の<a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener noreferrer">OpenAIのdots</a>や<a href="https://x.ai/bot" target="_blank" rel="noopener noreferrer">xAIのGrok Bot</a>に見られる、文脈を理解し、自律的に動くAIの方向性とも重なると考えています。人がAIとどんな距離感で関わり、何を任せられるのか。目の前の使いやすさだけでなく、その先の関係性まで視野に入れた取り組みとなりました。
+              こうした検討は、現在の<a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener noreferrer">OpenAIのdots</a>や<a href="https://x.ai/bot" target="_blank" rel="noopener noreferrer">xAIのGrok Bot</a>に見られる、文脈を理解し、自律的に動くAIの方向性とも重なると考えている。人がAIとどんな距離感で関わり、何を任せられるのか。目の前の使いやすさだけでなく、その先の関係性まで視野に入れた取り組みとなった。
             </p>
             <Photo
               name="plates/future-concepts.webp"

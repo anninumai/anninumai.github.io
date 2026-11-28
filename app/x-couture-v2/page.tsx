@@ -80,7 +80,7 @@ export default function XCoutureV2() {
           <ProjectIntroV2
             title={<h1 id="project-title">X <em>couture</em></h1>}
             subtitle="デジタルとフィジカルを横断し、ファッションの新しい可能性をひらくプロジェクト"
-            summary="購入者の写真へ3Dドレスを合成するデジタルファッション制作。Rakuten Fashion Week TOKYO 2022 A/Wに向けたyoshiokuboとのプロジェクトを含む、二つの実制作を約3〜4カ月、約10人のチームで進行しました。"
+            summary="購入者の写真に3Dドレスを合成する、デジタルファッションの制作プロジェクト。"
             role={['制作進行', 'PM', '3Dデザイン', 'ファッションテック']}
             period="2021.11–2022.02"
             tools={['Notion', 'Blender', 'Photoshop']}
@@ -94,54 +94,49 @@ export default function XCoutureV2() {
             ]}
           />
         </section>
-        <section className="wrap section-grid x-v2-collaboration" id="collaboration">
-          <Label n="01">COLLABORATION</Label>
+        <section className="wrap section-grid x-v2-abstract" id="abstract">
+          <Label n="01">ABSTRACT</Label>
           <div>
             <p className="body-copy">
-              CGは、当時の私にとって未知の技術領域でした。分からないことを曖昧にしたまま進めるのではなく、プロジェクトマネジメントに加えて自分も制作へ参加し、知らない技術でも面白がって学びながら、メンバーとの対話に必要な共通言語を獲得しました。得た知識を共有し、専門の異なるメンバー同士をつなぐことで、PMがすべてを理解して指示するのではなく、互いの分からなさや困りごとを共有し、それぞれの得意を持ち寄って目標へ進めるチームを目指しました。
+              購入者の写真に3Dドレスを合成するデジタルファッションを制作。約10名のCGインターンチームのPMとして、約3〜4カ月にわたり二つの実制作を進行し、yoshiokuboとの作品をRakuten Fashion Week TOKYO 2022 A/Wに向けて完成させた。
+            </p>
+          </div>
+        </section>
+
+        <section className="wrap section-grid x-v2-process" id="process">
+          <Label n="02">PROCESS</Label>
+          <div>
+            <p className="body-copy">
+              CGは当時、私にとって未知の領域でした。PMとして制作にも加わり、技術を学んでチームと共有。互いの疑問や困りごとを持ち寄り、それぞれの専門性を生かせる関係づくりを目指しました。
+            </p>
+            <p className="body-copy">
+              チームを複数のグループに分け、各グループにリーダーを配置。会議や情報共有、課題のエスカレーション方法を整え、進捗や負荷に応じて分担を調整しました。各自が判断しながら制作を進められる体制を築きました。
             </p>
             <ProjectProcessPlateV2 name="x-production" alt="Blenderでのドレス調整とPhotoshopでの人物合成をまとめた制作工程" />
             <ProjectProcessPlateV2 name="x-learning" alt="活動報告と技術ラボをまとめたチーム内の知識共有資料" />
-          </div>
-        </section>
-
-        <section className="x-v2-system" id="system">
-          <div className="wrap section-grid">
-            <Label n="02">TEAM SYSTEM / OWNERSHIP</Label>
-            <div>
-              <p className="body-copy">
-                CGインターン約10人のPMを一人で担当し、メンバーをグループに分け、各グループにリーダーを置く進行体制を考案しました。会議、情報共有、課題をエスカレーションする方法を設計するとともに、一人ひとりの進捗、余力、困りごとを把握し、作業量や得意分野に応じて分担を調整しました。制作体制が整っていない状態から、チームで判断しながら進められる仕組みを構築しました。
-              </p>
-              <Photo
-                src="/assets/team-management.webp"
-                alt="情報共有と作業ルール、メンバー編成、面談・技術レビューの予定をまとめたNotionの全体画面"
-                className="x-v2-management project-process-media"
-              />
-            </div>
-          </div>
-        </section>
-
-        <section className="wrap section-grid x-v2-outcome" id="outcome">
-          <Label n="03">MY ROLE / OUTCOME</Label>
-          <div>
-            <p className="body-copy">
-              構築した制作体制によって、約3〜4カ月にわたる二つのデジタルファッション制作を進行。うち一つを、Rakuten Fashion Week TOKYO 2022 A/Wに向けたyoshiokuboとの実制作として完成させました。
-            </p>
-            <figure className="x-v2-runway-film">
-              <iframe
-                src="https://www.youtube-nocookie.com/embed/PF7KoWcs-2U?autoplay=1&mute=1&loop=1&playlist=PF7KoWcs-2U&playsinline=1&controls=0&rel=0"
-                title="yoshiokubo 2022 A/W Collection"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowFullScreen
-                loading="lazy"
-              />
-            </figure>
             <Photo
-              src="/assets/fashion-week-team.webp"
-              alt="Rakuten Fashion Week TOKYOでのチーム集合写真"
-              className="x-v2-team-photo"
+              src="/assets/team-management.webp"
+              alt="情報共有と作業ルール、メンバー編成、面談・技術レビューの予定をまとめたNotionの全体画面"
+              className="x-v2-management project-process-media"
             />
           </div>
+        </section>
+
+        <section className="wrap x-v2-gallery" aria-label="結果">
+          <figure className="x-v2-runway-film">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/PF7KoWcs-2U?autoplay=1&mute=1&loop=1&playlist=PF7KoWcs-2U&playsinline=1&controls=0&rel=0"
+              title="yoshiokubo 2022 A/W Collection"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+              loading="lazy"
+            />
+          </figure>
+          <Photo
+            src="/assets/fashion-week-team.webp"
+            alt="Rakuten Fashion Week TOKYOでのチーム集合写真"
+            className="x-v2-team-photo"
+          />
         </section>
 
         <ProjectNavV2 current="/v2/x-couture" />

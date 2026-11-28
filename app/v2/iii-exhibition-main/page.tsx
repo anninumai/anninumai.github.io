@@ -10,11 +10,12 @@ export const metadata: Metadata = {
 
 export default function ExhibitionMain() {
   return <ExperimentCaseV2
+    className="iii-main-case"
     current="/v2/iii-exhibition-main"
     title={<h1 id="project-title">東京大学制作展 main</h1>}
     titleLabel="東京大学制作展 main — Webデザイン"
     subtitle="Webサイトのファーストビュー・トーン＆マナー"
-    summary="東京大学制作展 mainのWebサイトで、ファーストビューとサイト全体のトーン＆マナーを担当しました。展示との最初の接点となる画面と、Web上での見え方の方向性をデザインしました。"
+    summary="東京大学制作展 mainのWebサイトで、ファーストビューとサイト全体のトーン＆マナーを担当した。展示との最初の接点となる画面と、Web上での見え方の方向性をデザインした。"
     role={['アートディレクション', 'モーションデザイン', 'VIデザイン']}
     period="2026"
     tools={[]}

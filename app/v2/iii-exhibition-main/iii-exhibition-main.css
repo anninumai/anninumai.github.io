@@ -1,9 +1,14 @@
+.iii-main-case .experiment-v2-hero{padding-bottom:48px}
+.iii-main-case .experiment-v2-section{padding-block:0;border-top:none}
 .iii-main-video-gallery {
   display:grid;
   gap:0;
   width:100vw;
-  margin-block:clamp(40px,6vw,80px) 0;
+  margin-block:0;
   margin-left:calc(-1 * var(--project-media-left));
+}
+@media(max-width:700px){
+  .iii-main-case .experiment-v2-hero{padding-bottom:32px}
 }
 .iii-main-video-gallery video {
   display:block;

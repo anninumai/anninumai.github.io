@@ -41,7 +41,7 @@ export default function OctomorphV2() {
           <ProjectIntroV2
             title={<h1 id="project-title">OCTOMORPH</h1>}
             subtitle="メディア芸術祭アフターイベント｜渋谷サクラステージ 4F・404 Not Found"
-            summary="メディア芸術祭アフターイベントにて、チームたこくりのもう一人のVJ担当とライブVJを行いました。二人の映像を重ねて同時に操作できるシステムを設計・制作し、映像制作も担当しました。"
+            summary="メディア芸術祭アフターイベントにて、チームたこくりのもう一人のVJ担当とライブVJを行った。二人の映像を重ねて同時に操作できるシステムを設計・制作し、映像制作も担当した。"
             role={['ビジュアルデザイン', 'モーションデザイン', 'ライブパフォーマンス']}
             tools={['TouchDesigner']}
             team="チームたこくり"
@@ -52,7 +52,7 @@ export default function OctomorphV2() {
           <div className="section-label"><span>SYSTEM</span></div>
           <div>
             <p className="body-copy">
-              TouchDesignerで、背景、図形、タコのモチーフ、グリッチ、文字などをレイヤーごとに操作できるように構成。二人の映像をオーバーレイし、ライブ中に重なり方を変えられる仕組みを作りました。
+              TouchDesignerで、背景、図形、タコのモチーフ、グリッチ、文字などをレイヤーごとに操作できるように構成。二人の映像をオーバーレイし、ライブ中に重なり方を変えられる仕組みを作った。
             </p>
             <figure className="octomorph-v2-output">
               <video

@@ -85,7 +85,7 @@ export default function KnittedVJSystemV2() {
           <ProjectIntroV2
             title={<h1 id="project-title">Knitted <em>VJ System</em></h1>}
             subtitle="身体知を計算機表現へ編み直す、探索的ライブパフォーマンス"
-            summary="『攻殻機動隊』の世界観と「未来のクラフト」をテーマに、編む行為から表現を生み出すライブパフォーマンスを制作。衣服を身体の経験や動きを受け取るもう一つの身体として捉え、蓄積された身体知を計算機表現へ編み直すことを試みました。"
+            summary="『攻殻機動隊』の世界観と「未来のクラフト」をテーマに、編む行為から表現を生み出すライブパフォーマンスを制作。衣服を身体の経験や動きを受け取るもう一つの身体として捉え、蓄積された身体知を計算機表現へ編み直すことを試みた。"
             role={['インタラクションデザイン', '企画／体験設計', 'モーションデザイン', '編み物', 'ライブパフォーマンス']}
             period="2026.03.22・制作期間1週間"
             tools={['TouchDesigner', 'Sensor System']}
@@ -99,12 +99,31 @@ export default function KnittedVJSystemV2() {
           />
         </section>
 
-        <section className="wrap section-grid knitted-v2-inspiration" id="inspiration">
-          <Label n="01">INSPIRATION</Label>
+        <section className="wrap section-grid knitted-v2-abstract" id="abstract">
+          <Label n="01">ABSTRACT</Label>
           <div>
             <p className="body-copy">
-              身体には、触れたときの感覚、手を動かすリズム、素材の抵抗や柔らかさの記憶、ある感覚から別の感覚を呼び起こす連想が蓄積されています。編むという行為では、糸の張力や抵抗を感じ取りながら、手の力や動きを調整し、形や構造をつくっていきます。そこには、画面上の操作や言葉だけでは捉えにくい、身体を使って判断しながらつくる知があります。そこで本作では、触覚・運動感覚・素材とのやり取りを計算機への入力として扱い、身体を使って探る過程そのものから、映像表現やインタラクションを生み出せないかと考えました。糸を引く、張る、ほどくといった操作によるテンションを計測し、その値を映像の位置や大きさへ反映することで、反応を見た演者の動きが再び変化する、触覚・視覚・聴覚と身体の動きが循環するライブパフォーマンスを設計しました。
+              編むという行為には、糸の張力や抵抗を感じ取り、手の力や動きを調整する身体知が蓄積されている。その身体知を計算機への入力として扱い、表現を生み出すライブパフォーマンスをつくった。糸のテンションを計測して映像へ反映し、反応を見た演者の動きが再び変化する、感覚と身体の動きの循環を設計した。
             </p>
+            <p className="body-copy">
+              コンセプト、インタラクション、映像生成の実装と本番のVJを担当。専門家へ自ら協力を依頼し、4名のチームを1週間で編成して上演まで進めた。
+            </p>
+          </div>
+        </section>
+
+        <section className="wrap section-grid knitted-v2-process" id="process">
+          <Label n="02">PROCESS</Label>
+          <div>
+            <p className="body-copy">
+              糸の張力が一定の閾値を超えたときに映像を生成する仕組みを実装した。入力を閾値で判定して映像の生成へつなげることで、演者が糸の動きから反応を捉えやすいインタラクションを実現した。
+            </p>
+            <ProjectProcessPlateV2 name="knitted-system" alt="TouchDesignerの制作画面と、糸・センサーを取り付けた操作機材をまとめたシステムの制作記録" />
+          </div>
+        </section>
+
+        <section className="wrap section-grid knitted-v2-context" id="photos" aria-label="写真">
+          <Label n="03">PHOTOS</Label>
+          <div className="knitted-v2-context-layout knitted-v2-photo-stack">
             <figure className="knitted-v2-performance-video">
               <video
                 autoPlay
@@ -125,52 +144,20 @@ export default function KnittedVJSystemV2() {
                 お使いのブラウザでは動画を再生できません。
               </video>
             </figure>
-            <div className="knitted-v2-sensory-pair">
-              <UprightPhoto
-                src={`${base}hands.webp`}
-                alt="糸の張力を感じながら編む演者の手"
-                width={2000}
-                height={1333}
-              />
-              <Photo
-                name="interface.webp"
-                alt="衣装、演者の手、糸、センサーがつながる装置"
-              />
-            </div>
-          </div>
-        </section>
-
-        <section className="wrap section-grid knitted-v2-context" id="exhibition-context" aria-label="EXHIBITION CONTEXT">
-          <Label n="02">EXHIBITION CONTEXT</Label>
-          <div className="knitted-v2-context-layout">
+            <UprightPhoto
+              src={`${base}hands.webp`}
+              alt="糸の張力を感じながら編む演者の手"
+              width={2000}
+              height={1333}
+            />
+            <Photo
+              name="interface.webp"
+              alt="衣装、演者の手、糸、センサーがつながる装置"
+            />
             <Photo
               name="exhibition.webp"
               alt="TOKYO NODEの展示空間に掲示された攻殻機動隊のビジュアル"
             />
-            <div className="knitted-v2-context-copy">
-              <p className="body-copy">
-                『攻殻機動隊展 Ghost and the Shell』は、アニメ制作30周年を記念し、歴代アニメシリーズを横断して紹介する大規模展覧会。TOKYO NODEで、1,000点以上の制作資料や体験型展示、現代クリエイターによるインスタレーションを通して、その世界を展開しました。
-              </p>
-            </div>
-          </div>
-        </section>
-
-        <section className="knitted-v2-role" id="role">
-          <div className="wrap section-grid">
-            <Label n="03">MY ROLE</Label>
-            <div>
-              <p className="knitted-v2-kicker">FROM CONCEPT TO LIVE</p>
-              <p className="body-copy">
-                コンセプト、インタラクション、映像の振る舞いを構想し、TouchDesignerによる映像生成の実装と、本番のVJを担当しました。
-              </p>
-              <p className="body-copy">
-                また、作品の実現に必要な機材・センサー、衣装、音楽を担う専門家へ自ら協力を依頼。約1週間でチームを編成し、限られた時間のなかで実現可能な体験を判断しました。
-              </p>
-              <p className="body-copy">
-                当初は糸の張力の強弱を連続的に映像へ反映する仕組みを検討していましたが、本番での安定性と演者の操作の分かりやすさを優先し、一定の閾値を超えたときに映像を生成する方式へ変更しました。構想、試作、映像制作、協働、本番運用まで一貫して進めました。
-              </p>
-              <ProjectProcessPlateV2 name="knitted-system" alt="TouchDesignerの制作画面と、糸・センサーを取り付けた操作機材をまとめたシステムの制作記録" />
-            </div>
           </div>
         </section>
 

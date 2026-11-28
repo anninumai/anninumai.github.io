@@ -146,6 +146,13 @@
   margin-top: 0;
 }
 
+.v2-site main:has(#project-title) .focus-v2-input-showcase > .focus-v2-figure {
+  grid-column: 2;
+  justify-self: end;
+  width: min(100%, calc(430 * var(--v2-px, 1px)));
+  max-width: calc(430 * var(--v2-px, 1px));
+}
+
 .focus-v2-character {
   padding-block: calc(110 * var(--v2-px, 1px));
   background: var(--focus-pale);
@@ -315,6 +322,13 @@
     margin-inline: auto;
   }
 
+  .v2-site main:has(#project-title) .focus-v2-input-showcase > .focus-v2-figure {
+    grid-column: 1;
+    justify-self: end;
+    width: min(100%, calc(330 * var(--v2-px, 1px)));
+    max-width: calc(330 * var(--v2-px, 1px));
+  }
+
   .focus-v2-character-statement,
   .focus-v2-priority-note {
     padding: calc(22 * var(--v2-px, 1px));
@@ -334,5 +348,27 @@
   .focus-v2-case * {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+/* Section spacing unification: 96px / 56px */
+.focus-v2-abstract,
+.focus-v2-insight,
+.focus-v2-experience,
+.focus-v2-character {
+  padding-block: calc(96 * var(--v2-px, 1px));
+}
+.focus-v2-problem {
+  padding-top: calc(96 * var(--v2-px, 1px));
+}
+@media (max-width: 760px) {
+  .focus-v2-abstract,
+  .focus-v2-insight,
+  .focus-v2-experience,
+  .focus-v2-character {
+    padding-block: calc(56 * var(--v2-px, 1px));
+  }
+  .focus-v2-problem {
+    padding-top: calc(56 * var(--v2-px, 1px));
   }
 }

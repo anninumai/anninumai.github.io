@@ -38,7 +38,7 @@ export default function ExhibitionBeginning() {
           <ProjectIntroV2
             title={<h1 id="project-title">東京大学制作展2026 Beginning「たゆたう」</h1>}
             subtitle="キービジュアル制作"
-            summary="東京大学制作展2026 Beginning「たゆたう」のキービジュアルを制作しました。赤と緑、2つのビジュアルをデザインしました。"
+            summary="東京大学制作展2026 Beginning「たゆたう」のキービジュアルを制作した。赤と緑、2つのビジュアルをデザインした。"
             role={['VIデザイン']}
             tools={[]}
             team="東京大学制作展"

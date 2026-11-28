@@ -9,6 +9,11 @@
 .v2-site main:has(#project-title) .section-grid {
   --project-media-left:calc(var(--project-page-inset) + max(calc(150 * var(--v2-px)),calc((var(--v2-page-width) - 2 * var(--gutter) - var(--project-column-gap)) * .2125)) + var(--project-column-gap));
 }
+/* Keep project sections visually continuous across all detail pages. */
+.v2-site main:has(#project-title) > section:not(.hero) {
+  border-top:0 !important;
+  border-bottom:0 !important;
+}
 .v2-site .koho-tokyo-v2-case main:has(#project-title) .experiment-v2-section { --project-media-left:var(--project-page-inset); }
 .v2-site main:has(#project-title) :is(.experiment-v2-hero-figure,.experiment-v2-detail,.persol-v2-hero-visual,.persol-v2-photo,.persol-v2-film,.focus-v2-figure,.lens-v2-image,.x-v2-photo,.x-v2-runway-film,.knitted-v2-hero-photo,.knitted-v2-photo,.knitted-v2-performance-video,.display-v2-hero-photo,.display-v2-photo,.haptics-hero-photo,.haptics-photo,.haptics-video,.octomorph-v2-hero-media,.octomorph-v2-output,.octomorph-v2-interface,.koho-tokyo-v2-gallery,.characters-v2-gallery,.characters-v2-pair,.summer-v2-gallery,.sekisui-v2-final-media,.sekisui-v2-media-pair,.sekisui-v2-studies,.ryusei-v2-gallery,.persol-v2-pair,.persol-v2-ui-grid,.persol-v2-proposal-pair,.focus-v2-input-showcase,.focus-v2-character-gallery,.x-v2-production-pair,.x-v2-learning-pair,.knitted-v2-sensory-pair,.knitted-v2-tech-pair,.knitted-v2-material-pair,.knitted-v2-context-layout,.display-v2-pair,.haptics-media-pair,.haptics-exhibition-photos) {
   width:100vw;max-width:none;
