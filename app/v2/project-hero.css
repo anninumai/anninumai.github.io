@@ -95,7 +95,7 @@
   max-width:780px;
   margin:12px 0 0;
   color:#fff;
-  font-size:clamp(15px,1.3vw,20px);
+  font-size:clamp(calc(17 * var(--v2-px, 1px)),1.3vw,calc(22 * var(--v2-px, 1px)));
   font-weight:400;
   line-height:1.6;
   letter-spacing:.04em;
@@ -118,23 +118,24 @@
   color:#fff;
 }
 .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div {
-  grid-template-columns:76px minmax(0,1fr);
+  grid-template-columns:max-content minmax(0,1fr);
   gap:12px;
   padding-block:5px;
 }
 .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dt {
   color:rgba(255,255,255,.72);
-  font-size:12px;
+  font-size:calc(14 * var(--v2-px, 1px));
   line-height:1.6;
 }
 .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dd {
   color:#fff;
-  font-size:13px;
+  font-size:calc(16 * var(--v2-px, 1px));
   line-height:1.65;
 }
 .v2-site main:has(#project-title) > .hero .v2-project-tags span {
   color:#fff;
   border-color:rgba(255,255,255,.5);
+  font-size:calc(14 * var(--v2-px, 1px));
 }
 .v2-site main:has(#project-title) > .hero :is(.v2-project-detail-panel,.persol-v2-disclosure-panel) {
   align-self:start;
@@ -156,7 +157,7 @@
     gap:22px;
   }
   .v2-site main:has(#project-title) > .hero #project-title {font-size:clamp(25px,6.7vw,36px)}
-  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {margin-top:12px;font-size:calc(15 * var(--v2-px, 1px));line-height:1.7}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {margin-top:12px;font-size:calc(16 * var(--v2-px, 1px));line-height:1.7}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div {padding-block:3px}
 }
 /* Existing project typography intentionally uses important blue text.
