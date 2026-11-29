@@ -21,7 +21,7 @@
 
 .v2-index > .v2-shared-header a { color: #fff; }
 .v2-index > .v2-shared-header .v2-knit-letter i.is-knit { background: #fff; }
-.v2-index > .v2-shared-header > .v2-playground-link { margin-left: auto; font-size: calc(13 * var(--v2-px)); }
+.v2-index > .v2-shared-header > .v2-playground-link { margin-left: calc(28 * var(--v2-px)); font-size: calc(13 * var(--v2-px)); }
 .v2-index > .v2-shared-header > .v2-about-link { margin-left: calc(28 * var(--v2-px)); font-size: calc(13 * var(--v2-px)); }
 .v2-index ::selection { background: #ffe500; color: #006fc7; }
 

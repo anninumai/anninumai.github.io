@@ -60,6 +60,7 @@ export function V2Header({ reserveSpace = false }: { reserveSpace?: boolean }) {
               <span />
               <span />
             </button>
+            <a className="v2-projects-link" href="/v2/projects/">PROJECTS</a>
             <a className="v2-playground-link" href="/v2/playground/">PLAYGROUND</a>
             <a className="v2-about-link" href="/v2/about/">ABOUT</a>
           </>

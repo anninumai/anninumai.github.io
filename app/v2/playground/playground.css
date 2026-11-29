@@ -10,7 +10,7 @@
 }
 
 .playground-page .v2-shared-header > .v2-playground-link {
-  margin-left: auto;
+  margin-left: calc(28 * var(--v2-px));
   font-size: calc(13 * var(--v2-px));
 }
 
