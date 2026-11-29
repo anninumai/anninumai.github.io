@@ -62,7 +62,12 @@ export default function StopMotionHaptics() {
             summary={"ストップモーションと触覚を組み合わせ、身近なものに触れる遊びを通じて普段は\n意識しない身体感覚に目を向けるコンテンツを制作した。東京大学制作展2026出展。"}
             role={['企画／体験設計', 'インタラクションデザイン', 'ハプティクス／触覚', 'ストップモーション']}
             tools={['コマ撮り', '3Dプリント']}
-            team="共同制作"
+            team="4名共同制作"
+            credits={[
+              { label: 'ディレクション・ストップモーションアニメーション', value: '岸本安維乃' },
+              { label: 'デバイス開発', value: <a href="https://x.com/Sugiduino" target="_blank" rel="noopener noreferrer">杉本隆平</a> },
+              { label: '体験設計', value: <>岸本安維乃、小谷新太、<a href="https://x.com/Sugiduino" target="_blank" rel="noopener noreferrer">杉本隆平</a>、戸田圭吾</> },
+            ]}
             links={[{ label: '東京大学制作展2026 公式サイト', href: 'https://www.iiiexhibition.com/i3e20' }]}
           />
         </section>

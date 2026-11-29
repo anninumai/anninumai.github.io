@@ -6,7 +6,7 @@ import { ToolList } from './tool-list';
 
 type CreditItem = {
   label: string;
-  value: string;
+  value: ReactNode;
 };
 
 export type ProjectLinkV2 = { label: string; href: string };
@@ -81,7 +81,7 @@ export function ProjectIntroV2({
         <section className="v2-project-detail-panel v2-project-credits-panel" id="v2-team-detail" aria-label="プロジェクトクレジット">
           <p className="v2-project-panel-label">プロジェクトクレジット</p>
           <dl className="v2-project-credits-list">
-            {credits.map((item) => <div key={`${item.label}-${item.value}`}><dt>{item.label}</dt><dd>{item.value}</dd></div>)}
+            {credits.map((item, index) => <div key={`${item.label}-${index}`}><dt>{item.label}</dt><dd>{item.value}</dd></div>)}
           </dl>
         </section>
       )}
