@@ -46,8 +46,10 @@
   .about-v2-record-grid>section:nth-child(3),.about-v2-record-grid>section:nth-child(4){grid-column:auto}
   .about-v2-record-grid h2{font-size:calc(32 * var(--v2-px, 1px))}
   .about-v2-record-description{font-size:calc(14 * var(--v2-px, 1px))}
-  .about-v2-record-year{flex-basis:calc(42 * var(--v2-px, 1px))}
-  .about-v2-education>div{grid-template-columns:calc(98 * var(--v2-px, 1px)) minmax(0,1fr);gap:calc(16 * var(--v2-px, 1px))}
+  .about-v2-record-list>a,.about-v2-record-list>div{flex-wrap:wrap;row-gap:calc(8 * var(--v2-px, 1px))}
+  .about-v2-record-year{flex-basis:100%}
+  .about-v2-experience .about-v2-record-year{flex-basis:100%}
+  .about-v2-education>div{grid-template-columns:minmax(0,1fr);gap:calc(6 * var(--v2-px, 1px))}
   .about-v2-education dd{font-size:calc(14 * var(--v2-px, 1px))}
 }
 @media(prefers-reduced-motion:reduce){.about-v2-profile-copy{transition:none}}

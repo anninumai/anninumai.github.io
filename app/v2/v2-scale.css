@@ -85,4 +85,6 @@
   }
   .v2-site .v2-shared-header.is-open > .v2-playground-link{margin-top:8px}
   .v2-site .v2-shared-header .v2-knit-wordmark > :nth-child(n+6){display:none}
+  .v2-site .v2-shared-header.is-open{height:auto}
+  .v2-site .v2-shared-header .v2-about-link::before{content:none}
 }
