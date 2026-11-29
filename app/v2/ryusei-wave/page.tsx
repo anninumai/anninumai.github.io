@@ -17,7 +17,7 @@ export default function RyuseiWaveV2() {
     titleLabel="Ryusei Wave"
     subtitle="星にも、魚の群れにも見える波。"
     summary={"点の集まりが、空の星にも海を泳ぐ魚の群れにも見える映像を制作。\n玉川髙島屋S・Cの3連LEDキューブにて展示上映。"}
-    role={['企画／体験設計', 'インタラクションデザイン', 'モーションデザイン', '空間インスタレーション']}
+    role={['企画／体験設計', 'インタラクションデザイン', 'モーションデザイン', '空間インスタレーション', '自然']}
     period="2025.08"
     tools={['p5.js', 'ChatGPT', 'Visual Studio Code']}
     team="個人制作"

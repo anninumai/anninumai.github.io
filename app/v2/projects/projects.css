@@ -9,6 +9,19 @@
   color: #1a1a1a;
 }
 
+.projects-page .v2-shared-header > .v2-projects-link {
+  font-size: calc(13 * var(--v2-px));
+}
+
+.projects-page .v2-shared-header > .v2-playground-link {
+  margin-left: calc(28 * var(--v2-px));
+  font-size: calc(13 * var(--v2-px));
+}
+
+.projects-page .v2-shared-header > .v2-about-link {
+  font-size: calc(13 * var(--v2-px));
+}
+
 .projects-main {
   padding-top: calc(150 * var(--v2-px));
   padding-bottom: calc(110 * var(--v2-px));

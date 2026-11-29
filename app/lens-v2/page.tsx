@@ -79,7 +79,7 @@ export default function LensV2() {
             title={<h1 id="project-title">Lens — <strong>Memory Maker</strong></h1>}
             subtitle="存在しない人生の記憶をデザインしてくれるサービス"
             summary={"存在しない人生の情景を、本人の記憶として成立させるサービスプロトタイプ。\nShibuya QWS Challenge第22期に採択され、2種のプロトタイプを制作・検証した。"}
-            role={['サービスデザイン', 'UX・UIデザイン', '感性デザイン', '記憶']}
+            role={['サービスデザイン', 'UX・UIデザイン', '感性デザイン', 'AI', '記憶']}
             periodLabel="採択プログラム"
             period="QWSチャレンジ第22期"
             tools={['Figma', 'Claude Code', 'Generative Image', 'Prototype']}

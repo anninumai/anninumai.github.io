@@ -137,7 +137,7 @@ export function AboutGesture() {
       if (window.matchMedia('(max-width: 760px)').matches) {
         // Keep every mobile story at the same size as the longest
         // (CCさくら) story instead of enlarging shorter entries.
-        copy.style.setProperty('--about-fitted-font-size', 'calc(12 * var(--v2-px, 1px))');
+        copy.style.setProperty('--about-fitted-font-size', 'calc(11 * var(--v2-px, 1px))');
         section.style.setProperty('--about-copy-bottom', `${copy.offsetTop + copy.offsetHeight + 40}px`);
         return;
       }
@@ -145,7 +145,7 @@ export function AboutGesture() {
       // Prefer fitting above the fold, but never make the whole essay illegibly
       // tiny just to force it into a short phone viewport. No clipped text.
       const available = Math.max(200, window.innerHeight - copy.offsetTop - 24);
-      let low = 12;
+      let low = 9.5;
       let high = Math.max(low, maximum);
       copy.style.setProperty('--about-fitted-font-size', `${low}px`);
       if (copy.offsetHeight <= available) {
