@@ -63,3 +63,26 @@
 /* Phones: at the laptop scale (x1) body text lands at 11.5px. Lift the whole
    scale on small screens so body copy sits near 15px; spacing scales with it. */
 @media(max-width:760px){.v2-site{--v2-px:1.3px}}
+/* Mobile navigation: the header links collapse behind a hamburger toggle
+   on the right; opening the header stacks the links under the wordmark. */
+.v2-site .v2-nav-toggle{display:none}
+@media(max-width:760px){
+  .v2-site .v2-shared-header{flex-wrap:wrap}
+  .v2-site .v2-nav-toggle{
+    display:flex;flex-direction:column;justify-content:center;gap:5px;
+    width:44px;height:44px;margin-left:auto;padding:10px;
+    background:none;border:0;color:inherit;cursor:pointer;
+  }
+  .v2-site .v2-nav-toggle span{display:block;height:2px;background:currentColor;transition:transform 200ms ease,opacity 200ms ease}
+  .v2-site .v2-shared-header.is-open .v2-nav-toggle span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .v2-site .v2-shared-header.is-open .v2-nav-toggle span:nth-child(2){opacity:0}
+  .v2-site .v2-shared-header.is-open .v2-nav-toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .v2-site .v2-shared-header > .v2-playground-link,
+  .v2-site .v2-shared-header > .v2-about-link{display:none}
+  .v2-site .v2-shared-header.is-open > .v2-playground-link,
+  .v2-site .v2-shared-header.is-open > .v2-about-link{
+    display:block;flex-basis:100%;margin-left:0;text-align:right;padding-block:10px;
+  }
+  .v2-site .v2-shared-header.is-open > .v2-playground-link{margin-top:8px}
+  .v2-site .v2-shared-header .v2-knit-wordmark > :nth-child(n+6){display:none}
+}

@@ -85,6 +85,16 @@
   gap:24px clamp(32px,5vw,88px);
   align-items:end;
 }
+/* The summary is a sibling of the title copy (so mobile can flow it below
+   the hero); on desktop this area layout reassembles the original stack. */
+@media(min-width:761px) {
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro,.persol-v2-intro-grid) {grid-template-areas:"copy facts" "summary facts"}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-copy,.persol-v2-title-copy) {grid-area:copy}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {grid-area:summary}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) {grid-area:facts}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-overlay,.persol-v2-intro-overlay) {display:contents}
+  .v2-site main:has(#project-title) > .hero .v2-project-intro-overlay-tags {display:none}
+}
 /* Keep the selected visual in place, then softly reveal the overview and facts. */
 .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-copy,.persol-v2-title-copy) {
   view-transition-name:project-overview;
@@ -123,7 +133,7 @@
   max-width:none;
   margin:12px 0 0;
   color:#fff;
-  font-size:clamp(calc(14 * var(--v2-px, 1px)),1vw,calc(19 * var(--v2-px, 1px)));
+  font-size:clamp(calc(14 * var(--v2-px, 1px)),1vw,calc(19 * var(--v2-px, 1px)))!important;
   font-weight:400;
   line-height:1.6;
   letter-spacing:.04em;
@@ -214,7 +224,7 @@
     grid-template-columns:minmax(0,1fr);
     gap:22px;
   }
-  .v2-site main:has(#project-title) > .hero #project-title {font-size:clamp(22px,5.9vw,33px)}
+  .v2-site main:has(#project-title) > .hero #project-title {font-size:clamp(15px,4vw,23px)}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {margin-top:12px;font-size:calc(12 * var(--v2-px, 1px));line-height:1.7;white-space:normal}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div {padding-block:3px}
 }
@@ -233,7 +243,7 @@
 .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dt {color:rgba(255,255,255,.72)!important}
 .v2-site :has(> main .hero #project-title) > .v2-shared-header a {color:#fff!important}
 @media(max-width:760px) {
-  .v2-site main:has(#project-title) > .hero #project-title {font-size:clamp(22px,5.9vw,33px)!important}
+  .v2-site main:has(#project-title) > .hero #project-title {font-size:clamp(15px,4vw,23px)!important}
 }
 
 .v2-site main:has(#project-title) > .hero .v2-project-links {
@@ -256,9 +266,33 @@
   .v2-site main:has(#project-title) > .hero::before {background:linear-gradient(180deg,transparent 30%,rgba(0,0,0,.18) 55%,rgba(0,0,0,.7) 100%)}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dt,
   .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dd {font-size:calc(11 * var(--v2-px, 1px))!important}
-  .v2-site main:has(#project-title) > .hero .v2-project-tags span {font-size:calc(11 * var(--v2-px, 1px))!important}
+  .v2-site main:has(#project-title) > .hero .v2-project-tags {gap:calc(6 * var(--v2-px, 1px))}
+  .v2-site main:has(#project-title) > .hero .v2-project-tags span {font-size:calc(10 * var(--v2-px, 1px))!important;padding:calc(2 * var(--v2-px, 1px)) calc(7 * var(--v2-px, 1px));min-height:calc(20 * var(--v2-px, 1px))}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-subtitle,.persol-v2-project-subtitle) {font-size:calc(11 * var(--v2-px, 1px))!important}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:first-of-type {grid-template-columns:minmax(0,1fr)}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:first-of-type dt {display:none}
 }
 /* Wider measure so long summaries fit two lines (Focus on / Knitted Display / main). */
 .v2-site :is(.focus-v2-case,.display-v2-case,.iii-main-case) main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {
   max-width:48em;
 }
+/* Mobile first view: only the title, subtitle and category stay over the
+   photograph (the photo and its shade are exactly one screen tall). The
+   summary and the remaining facts flow below, on the hero's dark ground. */
+@media(max-width:760px) {
+  .v2-site main:has(#project-title) > .hero.wrap {justify-content:flex-start;min-height:0;padding:calc(100svh + 40px) var(--gutter) 48px}
+  .v2-site main:has(#project-title) > .hero::before {height:100svh;bottom:auto}
+  .v2-site main:has(#project-title) > .hero :is(.experiment-v2-hero-figure,.persol-v2-hero-visual,.focus-v2-hero-image,.lens-v2-image,.x-v2-hero-photo,.knitted-v2-hero-photo,.display-v2-hero-photo,.haptics-hero-photo,.haptics-hero-photo .haptics-photo,.octomorph-v2-hero-media) {height:100svh;bottom:auto}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro,.persol-v2-intro-grid) {position:static}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-overlay,.persol-v2-intro-overlay) {position:absolute;z-index:2;left:var(--gutter);right:var(--gutter);bottom:calc(100% - 100svh + 28px);display:flex;flex-direction:column;gap:16px}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:first-of-type {display:none}
+  .v2-site main:has(#project-title) > .hero.wrap {background:#fff}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {font-size:calc(10.5 * var(--v2-px, 1px))!important;color:#1a1a1a!important}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) :is(span,p) {color:#1a1a1a!important}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) dt {font-size:calc(9.5 * var(--v2-px, 1px))!important;color:rgb(0 0 0 / .55)!important}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) dd {font-size:calc(9.5 * var(--v2-px, 1px))!important;color:#1a1a1a!important}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) :is(span,a,button) {color:#1a1a1a!important}
+  .v2-site main:has(#project-title) > .hero .beginning-overview {display:contents}
+  .v2-site main:has(#project-title) .body-copy {font-size:calc(10.5 * var(--v2-px, 1px))!important}
+}
+.v2-site main:has(#project-title) {overflow-x:hidden;overflow-x:clip}

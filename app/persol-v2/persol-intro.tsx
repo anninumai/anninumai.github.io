@@ -18,16 +18,23 @@ export function PersolIntro() {
 
   return (
     <div className="persol-v2-intro-grid" id="overview">
-      <div className="persol-v2-title-copy">
-        <h1 id="project-title">PERSOL <em>AI Interview</em></h1>
-        <p className="persol-v2-project-subtitle">
-          <strong>等身大のAIバディと一緒に進める、対話型面接サービス</strong>
-        </p>
-        <div className="persol-v2-summary">
-          <p>
-            パーソルと連携し、AIがキャリアバディとして仕事を探す人に寄り添う{'\n'}サービスを開発。面接画面のデザインリードを務めた。
+      <div className="persol-v2-intro-overlay">
+        <div className="persol-v2-title-copy">
+          <h1 id="project-title">PERSOL <em>AI Interview</em></h1>
+          <p className="persol-v2-project-subtitle">
+            <strong>等身大のAIバディと一緒に進める、対話型面接サービス</strong>
           </p>
         </div>
+        <div className="v2-project-tags v2-project-intro-overlay-tags" aria-hidden="true">
+          {['サービスデザイン', 'UX・UIデザイン', 'UXリサーチ', 'HRテック', 'AI', '新規事業'].map((item) => (
+            <span key={item}>#{item}</span>
+          ))}
+        </div>
+      </div>
+      <div className="persol-v2-summary">
+        <p>
+          パーソルと連携し、AIがキャリアバディとして仕事を探す人に寄り添う{'\n'}サービスを開発。面接画面のデザインリードを務めた。
+        </p>
       </div>
 
       <dl className="persol-v2-project-facts" aria-label="プロジェクト情報">

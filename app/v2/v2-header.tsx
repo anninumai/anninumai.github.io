@@ -1,3 +1,6 @@
+'use client';
+
+import { useState } from 'react';
 import { BackToProject } from './back-to-project';
 
 const PIXEL_LETTERS: Record<string, string[]> = {
@@ -35,9 +38,10 @@ function KnitPixelWordmark() {
 }
 
 export function V2Header({ reserveSpace = false }: { reserveSpace?: boolean }) {
+  const [open, setOpen] = useState(false);
   return (
     <>
-      <header className="v2-shared-header" id="top">
+      <header className={`v2-shared-header${open ? ' is-open' : ''}`} id="top">
         {reserveSpace ? (
           <BackToProject />
         ) : (
@@ -45,6 +49,17 @@ export function V2Header({ reserveSpace = false }: { reserveSpace?: boolean }) {
             <a href="/v2/" aria-label="annin | Aino Kishimoto">
               <KnitPixelWordmark />
             </a>
+            <button
+              type="button"
+              className="v2-nav-toggle"
+              aria-expanded={open}
+              aria-label={open ? 'メニューを閉じる' : 'メニューを開く'}
+              onClick={() => setOpen((value) => !value)}
+            >
+              <span />
+              <span />
+              <span />
+            </button>
             <a className="v2-playground-link" href="/v2/playground/">PLAYGROUND</a>
             <a className="v2-about-link" href="/v2/about/">ABOUT</a>
           </>

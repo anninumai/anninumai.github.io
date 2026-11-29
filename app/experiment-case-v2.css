@@ -10,3 +10,8 @@
 .experiment-v2-detail img{display:block;width:100%;max-height:calc(760 * var(--v2-px, 1px));object-fit:contain;background:#f5f5f2}
 @media(max-width:700px){.experiment-v2-hero{gap:calc(34 * var(--v2-px, 1px))}.experiment-v2-section{padding-block:calc(56 * var(--v2-px, 1px))}.experiment-v2-detail{margin-top:calc(36 * var(--v2-px, 1px))}}
 .experiment-v2-gallery{display:contents}
+.experiment-v2-hero-figure .experiment-v2-hero-poster{display:none!important}
+@media(max-width:760px){
+  .experiment-v2-hero-figure .experiment-v2-hero-video{display:none!important}
+  .experiment-v2-hero-figure .experiment-v2-hero-poster{display:block!important}
+}

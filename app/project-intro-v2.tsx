@@ -41,11 +41,16 @@ export function ProjectIntroV2({
 
   return (
     <div className="v2-project-intro" id="overview">
-      <div className="v2-project-intro-copy">
-        {title}
-        <p className="v2-project-intro-subtitle"><strong>{subtitle}</strong></p>
-        {summary && <p className="v2-project-intro-summary"><span>{summary}</span></p>}
+      <div className="v2-project-intro-overlay">
+        <div className="v2-project-intro-copy">
+          {title}
+          <p className="v2-project-intro-subtitle"><strong>{subtitle}</strong></p>
+        </div>
+        <div className="v2-project-tags v2-project-intro-overlay-tags" aria-hidden="true">
+          {role.map((item) => <span key={item}>#{item}</span>)}
+        </div>
       </div>
+      {summary && <p className="v2-project-intro-summary"><span>{summary}</span></p>}
 
       <dl className="v2-project-facts" aria-label="プロジェクト情報">
         <div>

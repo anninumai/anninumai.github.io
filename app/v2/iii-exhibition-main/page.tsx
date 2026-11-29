@@ -22,7 +22,7 @@ export default function ExhibitionMain() {
     team="東京大学制作展"
     links={[{ label: 'main 公式サイト', href: 'https://iiiexhibition.com/2026/main' }]}
     hero={{
-      src: '/assets/iii-exhibition-main/hero-poster.jpg',
+      src: '/assets/iii-exhibition-main/hero-poster.webp',
       alt: '緑の筆のビジュアルに、東京大学制作展のタイトルと開催情報を重ねたWebのファーストビュー',
       videoSrc: '/assets/iii-exhibition-main/hero-motion.mp4',
     }}

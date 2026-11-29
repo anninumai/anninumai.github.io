@@ -77,12 +77,12 @@ html:has(.v2-index) {
 }
 
 /* Knitted VJ's hero photo is stored sideways; the detail page corrects it
-   with the same rotated SVG, sized the same way as the detail hero. */
+   with the same rotated SVG. On TOP the SVG fills the whole card (its
+   slice fit crops like object-fit: cover). */
 .v2-project-visual .knitted-v2-upright-image {
   display: block;
   width: 100%;
-  height: auto;
-  max-height: calc(820 * var(--v2-px));
+  height: 100%;
 }
 
 /* Same gradient as the detail hero overlay. */
@@ -110,7 +110,7 @@ html:has(.v2-index) {
   margin: 0;
   color: #fff;
   font-family: var(--sans);
-  font-size: clamp(25px, 2.95vw, 57px);
+  font-size: clamp(25px, 2.95vw, 57px) !important;
   font-weight: 500;
   line-height: 1.25;
   letter-spacing: .025em;
@@ -148,17 +148,15 @@ html:has(.v2-index) {
 
 @media (max-width: 760px) {
   .v2-archive-copy { inset: auto var(--gutter) 28px; grid-template-columns: minmax(0, 1fr); gap: 22px; }
-  .v2-index .v2-archive-copy h2 { font-size: clamp(22px, 5.9vw, 33px); }
+  .v2-index .v2-archive-copy h2 { font-size: clamp(15px, 4vw, 23px) !important; }
+  .v2-project-subtitle { font-size: calc(11 * var(--v2-px)) !important; }
   .v2-project-shade { background: linear-gradient(180deg, transparent 30%, rgb(0 0 0 / .18) 55%, rgb(0 0 0 / .7)); }
   .v2-archive-facts > div { padding-block: 3px; }
   .v2-archive-facts dt { font-size: calc(11 * var(--v2-px)); }
-  .v2-archive-facts .v2-project-tags span { font-size: calc(11 * var(--v2-px)) !important; }
-  .v2-project-visual .knitted-v2-upright-image { max-height: calc(600 * var(--v2-px)); }
-}
-
-@media (max-width: 700px) {
-  html:has(.v2-index) { scroll-snap-type: y proximity; }
-  .v2-archive-card { height: 100svh; }
+  .v2-archive-facts .v2-project-tags span { font-size: calc(10 * var(--v2-px)) !important; padding: calc(2 * var(--v2-px)) calc(7 * var(--v2-px)); min-height: calc(20 * var(--v2-px)); }
+  .v2-archive-card { scroll-snap-stop: normal; }
+  .v2-archive-facts > div:first-child { grid-template-columns: minmax(0, 1fr); }
+  .v2-archive-facts > div:first-child dt { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

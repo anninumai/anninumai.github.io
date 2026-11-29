@@ -49,9 +49,14 @@ export function ExperimentCaseV2({
         <section className="hero wrap experiment-v2-hero" aria-label={titleLabel}>
           <figure className="experiment-v2-hero-figure">
             {hero.videoSrc ? (
-              <video autoPlay muted loop playsInline preload="auto" poster={hero.src} aria-label={hero.alt}>
-                <source src={hero.videoSrc} type="video/mp4" />
-              </video>
+              <>
+                <a className="experiment-v2-hero-poster" href={hero.src} target="_blank" rel="noreferrer" aria-label={`${hero.alt}を拡大`}>
+                  <img src={hero.src} alt={hero.alt} fetchPriority="high" />
+                </a>
+                <video className="experiment-v2-hero-video" autoPlay muted loop playsInline preload="auto" poster={hero.src} aria-label={hero.alt}>
+                  <source src={hero.videoSrc} type="video/mp4" />
+                </video>
+              </>
             ) : (
               <a href={hero.src} target="_blank" rel="noreferrer" aria-label={`${hero.alt}を拡大`}>
                 <img src={hero.src} alt={hero.alt} fetchPriority="high" />
