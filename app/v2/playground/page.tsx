@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const entries = [
   {
     href: '/v2/playground/nagano/',
-    title: '知らない家族同士が、数日一緒に暮らすだけで、なぜこんなに近くなれるのか',
+    title: '自然、夢中。',
     image: '/assets/playground/nagano-field.webp',
     alt: '長野の野山を背に、野外で集まる親子たち',
   },
@@ -21,6 +21,18 @@ const entries = [
     title: '山頂に立つと、なぜ声が出なくなるのか',
     image: '/assets/playground/yatsugatake-summit.webp',
     alt: '八ヶ岳の稜線と、遠くに重なる山並み',
+  },
+  {
+    href: '/v2/playground/shioiri/',
+    title: '素材の匂いのする場所で',
+    image: '/assets/playground/shioiri-wall.webp',
+    alt: '白く塗りかけの壁と木目',
+  },
+  {
+    href: '/v2/playground/mizu/',
+    title: '-°C',
+    image: '/assets/playground/mizu-poster.webp',
+    alt: '青空に広がる水しぶき',
   },
 ];
 

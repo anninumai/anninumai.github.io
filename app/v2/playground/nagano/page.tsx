@@ -5,7 +5,7 @@ import '../playground.css';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: '知らない家族同士が、数日一緒に暮らすだけで、なぜこんなに近くなれるのか — Playground',
+  title: '自然、夢中。 — Playground',
   description: '長野の古民家で、複数の親子が一緒に暮らす滞在をサポートした記録。',
 };
 
@@ -19,7 +19,7 @@ export default function PlaygroundNaganoPage() {
 
         <article className="playground-entry">
           <p className="playground-entry-meta">長野・古民家 — 友人の事業の試作運営サポート</p>
-          <h1 className="playground-entry-title">知らない家族同士が、数日一緒に暮らすだけで、なぜこんなに近くなれるのか</h1>
+          <h1 className="playground-entry-title">自然、夢中。</h1>
           <figure className="playground-photo playground-photo-wide">
             <img src="/assets/playground/nagano-field.webp" alt="長野の野山を背に、野外で集まる親子たち" width={2048} height={1365} />
           </figure>
