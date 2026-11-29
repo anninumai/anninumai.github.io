@@ -71,12 +71,11 @@ export default function XCoutureV2() {
 
       <main>
         <section className="hero wrap x-v2-hero" aria-labelledby="project-title">
-          <Photo
-            src="/assets/runway.webp"
-            alt="赤い照明と映像のなかをモデルが歩くyoshiokuboのショー"
-            priority
-            className="x-v2-hero-photo"
-          />
+          <figure className="x-v2-photo x-v2-hero-photo">
+            <video autoPlay muted loop playsInline preload="auto" poster="/assets/runway-poster.webp" aria-label="赤い照明と映像のなかをモデルが歩くyoshiokuboのショー">
+              <source src="/assets/runway.mp4" type="video/mp4" />
+            </video>
+          </figure>
           <ProjectIntroV2
             title={<h1 id="project-title">X <em>couture</em></h1>}
             subtitle="デジタルとフィジカルを横断し、ファッションの新しい可能性をひらくプロジェクト"
@@ -129,6 +128,11 @@ export default function XCoutureV2() {
               loading="lazy"
             />
           </figure>
+          <Photo
+            src="/assets/runway.webp"
+            alt="赤い照明と映像のなかをモデルが歩くyoshiokuboのショー"
+            className="x-v2-runway-photo"
+          />
           <Photo
             src="/assets/fashion-week-team.webp"
             alt="Rakuten Fashion Week TOKYOでのチーム集合写真"

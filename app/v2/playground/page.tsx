@@ -1,0 +1,49 @@
+import type { Metadata } from 'next';
+import { V2Header } from '../v2-header';
+import './playground.css';
+
+export const dynamic = 'force-static';
+
+export const metadata: Metadata = {
+  title: 'Playground — annin | Aino Kishimoto',
+  description: '仕事の本線から少し外れた、好きで関わった寄り道の記録。',
+};
+
+const entries = [
+  {
+    href: '/v2/playground/nagano/',
+    title: '知らない家族同士が、数日一緒に暮らすだけで、なぜこんなに近くなれるのか',
+    image: '/assets/playground/nagano-field.webp',
+    alt: '長野の野山を背に、野外で集まる親子たち',
+  },
+  {
+    href: '/v2/playground/yatsugatake/',
+    title: '山頂に立つと、なぜ声が出なくなるのか',
+    image: '/assets/playground/yatsugatake-summit.webp',
+    alt: '八ヶ岳の稜線と、遠くに重なる山並み',
+  },
+];
+
+export default function PlaygroundPage() {
+  return (
+    <div className="playground-page">
+      <a className="skip" href="#playground-main">本文へ移動</a>
+      <V2Header />
+      <main id="playground-main" className="wrap playground-main">
+        <p className="playground-label">PLAYGROUND</p>
+        <p className="playground-intro">仕事の本線から少し外れた、好きで関わったことの記録。</p>
+        <div className="playground-index">
+          {entries.map((entry) => (
+            <a key={entry.href} className="playground-card" href={entry.href}>
+              <figure className="playground-photo">
+                <img src={entry.image} alt={entry.alt} width={2048} height={1365} />
+              </figure>
+              <p className="playground-card-title">{entry.title}</p>
+            </a>
+          ))}
+        </div>
+        <p className="playground-back"><a href="/v2/">← Works</a></p>
+      </main>
+    </div>
+  );
+}

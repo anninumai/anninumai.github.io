@@ -1,39 +1,166 @@
-.work-index.v2-index{position:relative;min-height:100vh;overflow:visible;background:#faf9f5}
-.v2-index>.v2-knit-background{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:#f7f6f1 url('/assets/knit/background-loop-poster.webp') center top / auto var(--knit-tile-height) repeat;contain:strict}
-.v2-knit-video{position:absolute;left:0;display:block;width:100%;height:var(--knit-tile-height);object-fit:cover;opacity:0}
-.v2-knit-video.is-playing{opacity:1}
-.v2-index> :not(.v2-knit-background):not(.v2-shared-header):not(.v2-background-motion):not(.v2-knit-cursor-shadow){position:relative;z-index:1}
-.v2-index>.v2-knit-cursor-shadow{position:fixed;z-index:0;left:0;top:0;opacity:0;background:url('/assets/knit/cursor-shadow.webp') center / 100% 100% no-repeat;transform:translate3d(-100px,-100px,0);transition:opacity .12s ease;pointer-events:none;contain:strict;will-change:transform}
-.v2-knit-cursor-shadow.is-visible{opacity:1}
-@media(any-hover:none),(prefers-reduced-motion:reduce){.v2-index>.v2-knit-cursor-shadow{display:none}}
-.v2-index>.v2-background-motion{position:fixed;z-index:21;right:max(3vw,calc((100vw - var(--v2-page-width))/2 + var(--v2-page-width)*.03));bottom:16px;padding:7px 10px;border:1px solid #006fc733;background:#faf9f5dc;color:#006fc7;font:500 10px var(--sans);letter-spacing:.08em;cursor:pointer}
-.v2-index>.v2-shared-header>.v2-about-link{margin-left:auto;font-size:calc(13 * var(--v2-px))}
-.v2-index ::selection{background:#ffe500;color:#006fc7}
-.v2-index>.v2-shared-header{position:fixed;z-index:20;inset:0 0 auto;background:transparent;border-bottom:0}
-.v2-archive-track{
-  --archive-start:14svh;
-  --archive-row-step:calc(var(--v2-page-width)*.26 + 34 * var(--v2-px) + clamp(32px,4svh,calc(48 * var(--v2-px))));
-  --archive-length:var(--archive-rows);
-  --archive-end-top:calc(var(--archive-start) + var(--archive-row-step)*var(--archive-length));
-  position:relative;min-height:100svh;height:calc(var(--archive-end-top) + 16 * var(--v2-px));
+.work-index.v2-index {
+  position: relative;
+  min-height: 100vh;
+  overflow: visible;
+  background: #faf9f5;
 }
-.v2-archive-world{position:absolute;top:0;left:50%;width:var(--v2-page-width);height:100%;margin-left:calc(var(--v2-page-width)/-2)}
-.v2-archive-card{position:absolute;z-index:2;top:var(--archive-card-desktop-top);width:39%}
-.v2-archive-card.is-left{left:8.5%}
-.v2-archive-card.is-right{right:8.5%}
-.v2-archive-card>a{display:block;color:inherit}
-.v2-woven-image{position:relative;aspect-ratio:3/2;overflow:hidden;background:transparent;contain:layout paint style}
-.v2-woven-image>.v2-woven-knit,.v2-woven-digital,.v2-woven-digital>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.v2-woven-image>.v2-woven-knit{filter:saturate(1.62) contrast(1.04) brightness(.99)}
-.v2-woven-digital{opacity:0;clip-path:var(--woven-reveal,inset(50%));mask-image:var(--woven-mask);mask-size:100% 100%;-webkit-mask-image:var(--woven-mask);-webkit-mask-size:100% 100%;transition:opacity .18s ease}
-.v2-woven-image.is-pointer-active>.v2-woven-digital{opacity:1}
-.v2-archive-card a:focus-visible .v2-woven-digital{opacity:1;clip-path:inset(0)}
-.v2-archive-copy{display:flex;align-items:flex-start;justify-content:space-between;gap:calc(22 * var(--v2-px));padding-top:calc(10 * var(--v2-px))}
-.v2-index .v2-archive-copy h2{flex:1 1 auto;min-width:0;color:#006fc7;font-family:var(--sans);font-size:calc(16 * var(--v2-px))!important;font-weight:600;line-height:1.45;letter-spacing:.045em}
-@media(max-width:700px){
-  .v2-archive-track{--archive-start:14svh;--archive-row-step:calc(52vw + 74px);--archive-length:var(--archive-count)}
-  .v2-archive-card{top:var(--archive-card-mobile-top);width:78%}
-  .v2-archive-card.is-left{left:9%}.v2-archive-card.is-right{right:9%}
-  .v2-archive-copy{display:block}
+
+.v2-index > :not(.v2-shared-header):not(.skip) {
+  position: relative;
+  z-index: 1;
 }
-@media(prefers-reduced-motion:reduce){.v2-woven-digital{transition:none}}
+
+.v2-index > .v2-shared-header {
+  position: fixed;
+  z-index: 20;
+  inset: 0 0 auto;
+  background: linear-gradient(180deg, rgb(0 0 0 / .34), transparent);
+  border-bottom: 0;
+  color: #fff;
+}
+
+.v2-index > .v2-shared-header a { color: #fff; }
+.v2-index > .v2-shared-header .v2-knit-letter i.is-knit { background: #fff; }
+.v2-index > .v2-shared-header > .v2-playground-link { margin-left: auto; font-size: calc(13 * var(--v2-px)); }
+.v2-index > .v2-shared-header > .v2-about-link { margin-left: calc(28 * var(--v2-px)); font-size: calc(13 * var(--v2-px)); }
+.v2-index ::selection { background: #ffe500; color: #006fc7; }
+
+html:has(.v2-index) {
+  scroll-snap-type: y mandatory;
+  scroll-padding-top: 0;
+}
+
+.v2-archive-track {
+  position: relative;
+  min-height: 100svh;
+}
+
+.v2-archive-world {
+  position: relative;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.v2-archive-card {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  margin: 0;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.v2-archive-card > a {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #252522;
+  color: #fff;
+}
+
+.v2-project-visual,
+.v2-project-shade {
+  position: absolute;
+  inset: 0;
+}
+
+.v2-project-visual img,
+.v2-project-visual video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Knitted VJ's hero photo is stored sideways; the detail page corrects it
+   with the same rotated SVG, sized the same way as the detail hero. */
+.v2-project-visual .knitted-v2-upright-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(820 * var(--v2-px));
+}
+
+/* Same gradient as the detail hero overlay. */
+.v2-project-shade {
+  background: linear-gradient(180deg, transparent 55%, rgb(0 0 0 / .12) 68%, rgb(0 0 0 / .62));
+  pointer-events: none;
+}
+
+/* The overlay mirrors the detail hero intro: same grid, bottom offset and
+   type sizes, with the detail-only parts reserved invisibly, so the title
+   and tags do not move when the page cuts over. */
+.v2-archive-copy {
+  position: absolute;
+  inset: auto var(--gutter) 48px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, .38fr);
+  gap: 24px clamp(32px, 5vw, 88px);
+  align-items: end;
+  color: #fff;
+  text-shadow: 0 1px 20px rgb(0 0 0 / .28);
+  pointer-events: none;
+}
+
+.v2-index .v2-archive-copy h2 {
+  margin: 0;
+  color: #fff;
+  font-family: var(--sans);
+  font-size: clamp(25px, 2.95vw, 57px);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: .025em;
+  text-wrap: balance;
+}
+
+.v2-project-subtitle {
+  margin: 12px 0 0;
+  color: #fff;
+  font-size: clamp(calc(14 * var(--v2-px)), 1vw, calc(19 * var(--v2-px)));
+  line-height: 1.6;
+  letter-spacing: .04em;
+}
+
+.v2-archive-facts { margin: 0; padding: 0; }
+
+.v2-archive-facts > div {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 12px;
+  padding-block: 5px;
+}
+
+.v2-archive-facts dt {
+  color: rgb(255 255 255 / .72);
+  font-size: calc(9 * var(--v2-px));
+  line-height: 1.6;
+}
+
+.v2-archive-facts dd { margin: 0; }
+
+.v2-archive-facts .v2-project-tags span { font-size: calc(9 * var(--v2-px)) !important; }
+
+.v2-archive-links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+
+@media (max-width: 760px) {
+  .v2-archive-copy { inset: auto var(--gutter) 28px; grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .v2-index .v2-archive-copy h2 { font-size: clamp(22px, 5.9vw, 33px); }
+  .v2-project-shade { background: linear-gradient(180deg, transparent 30%, rgb(0 0 0 / .18) 55%, rgb(0 0 0 / .7)); }
+  .v2-archive-facts > div { padding-block: 3px; }
+  .v2-archive-facts dt { font-size: calc(11 * var(--v2-px)); }
+  .v2-archive-facts .v2-project-tags span { font-size: calc(11 * var(--v2-px)) !important; }
+  .v2-project-visual .knitted-v2-upright-image { max-height: calc(600 * var(--v2-px)); }
+}
+
+@media (max-width: 700px) {
+  html:has(.v2-index) { scroll-snap-type: y proximity; }
+  .v2-archive-card { height: 100svh; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.v2-index) { scroll-behavior: auto; }
+}

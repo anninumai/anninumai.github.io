@@ -44,7 +44,7 @@ export function ProjectIntroV2({
       <div className="v2-project-intro-copy">
         {title}
         <p className="v2-project-intro-subtitle"><strong>{subtitle}</strong></p>
-        {summary && <p className="v2-project-intro-summary">{summary}</p>}
+        {summary && <p className="v2-project-intro-summary"><span>{summary}</span></p>}
       </div>
 
       <dl className="v2-project-facts" aria-label="プロジェクト情報">

@@ -68,6 +68,13 @@
   object-fit: cover;
 }
 
+.x-v2-hero-photo video {
+  display: block;
+  width: 100%;
+  max-height: calc(740 * var(--v2-px, 1px));
+  object-fit: cover;
+}
+
 .x-v2-collaboration,
 .x-v2-outcome {
   padding-block: calc(120 * var(--v2-px, 1px));
@@ -201,6 +208,10 @@
   border: 1px solid #d2c8c0;
   font-family: var(--mono);
   font-size: calc(11 * var(--v2-px, 1px));
+}
+
+.x-v2-runway-photo {
+  margin-top: calc(50 * var(--v2-px, 1px));
 }
 
 .x-v2-team-photo {

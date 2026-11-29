@@ -41,6 +41,13 @@
   overflow:hidden;
   background:#17202a;
 }
+.v2-site main:has(#project-title) > .hero :is(
+  .experiment-v2-hero-figure,.persol-v2-hero-visual,.focus-v2-hero-image,
+  .lens-v2-image,.x-v2-hero-photo,.knitted-v2-hero-photo,
+  .display-v2-hero-photo,.haptics-hero-photo,.octomorph-v2-hero-media
+) {
+  view-transition-name:project-visual;
+}
 .v2-site main:has(#project-title) > .hero :is(figure,.haptics-hero-photo) > a {
   display:block;
   width:100%;
@@ -77,6 +84,27 @@
   grid-template-columns:minmax(0,1fr) minmax(250px,.38fr);
   gap:24px clamp(32px,5vw,88px);
   align-items:end;
+}
+/* Keep the selected visual in place, then softly reveal the overview and facts. */
+.v2-site main:has(#project-title) > .hero :is(.v2-project-intro-copy,.persol-v2-title-copy) {
+  view-transition-name:project-overview;
+}
+.v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) {
+  view-transition-name:project-facts;
+}
+::view-transition-new(project-overview) {
+  animation:project-overview-appear 680ms cubic-bezier(.2,.7,.2,1) 90ms both;
+}
+::view-transition-new(project-facts) {
+  animation:project-facts-appear 760ms cubic-bezier(.2,.7,.2,1) 180ms both;
+}
+@keyframes project-overview-appear {
+  from { opacity:0; transform:translateY(18px); }
+  to { opacity:1; transform:translateY(0); }
+}
+@keyframes project-facts-appear {
+  from { opacity:0; transform:translateY(14px); }
+  to { opacity:1; transform:translateY(0); }
 }
 .v2-site main:has(#project-title) > .hero #project-title {
   max-width:100%;
@@ -125,18 +153,47 @@
 }
 .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dt {
   color:rgba(255,255,255,.72);
-  font-size:calc(9 * var(--v2-px, 1px));
+  font-size:calc(9 * var(--v2-px, 1px))!important;
   line-height:1.6;
 }
 .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dd {
   color:#fff;
-  font-size:calc(9 * var(--v2-px, 1px));
+  font-size:calc(9 * var(--v2-px, 1px))!important;
   line-height:1.65;
 }
 .v2-site main:has(#project-title) > .hero .v2-project-tags span {
   color:#fff;
   border-color:rgba(255,255,255,.5);
-  font-size:calc(9 * var(--v2-px, 1px));
+  font-size:calc(9 * var(--v2-px, 1px))!important;
+}
+/* Only what TOP does not show enters on arrival: the summary and the fact
+   rows beyond the first (担当カテゴリ) grow from zero height, so the title
+   and the category row start exactly where TOP put them and are pushed up
+   by the incoming content. */
+@keyframes v2-grow-summary { from {grid-template-rows:0fr; margin-top:0} to {grid-template-rows:1fr; margin-top:16px} }
+@keyframes v2-grow-row { from {grid-template-rows:0fr; padding-block:0} to {grid-template-rows:1fr; padding-block:5px} }
+@keyframes v2-fade-in-soft { from {opacity:0} to {opacity:1} }
+.v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) { display:grid; grid-template-rows:0fr; animation:v2-grow-summary .9s cubic-bezier(.19,.61,.22,1) .15s both; }
+.v2-site main:has(#project-title) > .hero .v2-project-intro-summary > span,
+.v2-site main:has(#project-title) > .hero .persol-v2-summary > p { min-height:0; overflow:hidden; animation:v2-fade-in-soft .7s ease-out .3s both; }
+.v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) { grid-template-rows:0fr; animation:v2-grow-row .9s cubic-bezier(.19,.61,.22,1) .52s both; }
+.v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:nth-of-type(2) { animation-delay:.28s; }
+.v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:nth-of-type(3) { animation-delay:.36s; }
+.v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:nth-of-type(4) { animation-delay:.44s; }
+.v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) > :is(dt,dd) { min-height:0; overflow:hidden; }
+@media (max-width:760px) {
+  @keyframes v2-grow-summary-m { from {grid-template-rows:0fr; margin-top:0} to {grid-template-rows:1fr; margin-top:12px} }
+  @keyframes v2-grow-row-m { from {grid-template-rows:0fr; padding-block:0} to {grid-template-rows:1fr; padding-block:3px} }
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) { animation-name:v2-grow-summary-m; }
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) { animation-name:v2-grow-row-m; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary),
+  .v2-site main:has(#project-title) > .hero .v2-project-intro-summary > span,
+  .v2-site main:has(#project-title) > .hero .persol-v2-summary > p,
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) { animation:none; }
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary),
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) { grid-template-rows:1fr; }
 }
 .v2-site main:has(#project-title) > .hero :is(.v2-project-detail-panel,.persol-v2-disclosure-panel) {
   align-self:start;
@@ -160,6 +217,10 @@
   .v2-site main:has(#project-title) > .hero #project-title {font-size:clamp(22px,5.9vw,33px)}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {margin-top:12px;font-size:calc(12 * var(--v2-px, 1px));line-height:1.7;white-space:normal}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div {padding-block:3px}
+}
+@media(prefers-reduced-motion:reduce) {
+  ::view-transition-new(project-overview),
+  ::view-transition-new(project-facts) {animation-duration:1ms;animation-delay:0ms}
 }
 /* Existing project typography intentionally uses important blue text.
    Override it only where copy is placed over a photograph. */
@@ -188,6 +249,14 @@
 .v2-site main:has(#project-title) > .hero .v2-project-links a:hover,
 .v2-site main:has(#project-title) > .hero .v2-project-links a:focus-visible {
   opacity:.7;
+}
+/* Mobile: the stacked intro is taller, so start the shade earlier, and lift
+   the smallest fact text from 9 to 11 scale units for readability. */
+@media(max-width:760px) {
+  .v2-site main:has(#project-title) > .hero::before {background:linear-gradient(180deg,transparent 30%,rgba(0,0,0,.18) 55%,rgba(0,0,0,.7) 100%)}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dt,
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dd {font-size:calc(11 * var(--v2-px, 1px))!important}
+  .v2-site main:has(#project-title) > .hero .v2-project-tags span {font-size:calc(11 * var(--v2-px, 1px))!important}
 }
 /* Wider measure so long summaries fit two lines (Focus on / Knitted Display / main). */
 .v2-site :is(.focus-v2-case,.display-v2-case,.iii-main-case) main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {
