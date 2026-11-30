@@ -9,6 +9,7 @@ export type ArchiveProject = {
   subtitle: string;
   summary?: string;
   summaryWide?: boolean;
+  honor?: string;
   categories: string[];
   themedCategories: string[];
   periodLabel?: string;
@@ -116,6 +117,7 @@ export function PortfolioArchive({ projects }: { projects: ArchiveProject[] }) {
               <span className="v2-project-shade" aria-hidden="true" />
               <div className="v2-archive-copy" aria-label={`${project.title}：${project.subtitle}。担当：${project.categories.filter((c) => !project.themedCategories.includes(c)).join('、')}`}>
                 <div className="v2-archive-copy-main">
+                  {project.honor ? <p className="v2-project-honor">{project.honor}</p> : null}
                   <h2>{project.title}</h2>
                   <p className="v2-project-subtitle"><strong>{project.subtitle}</strong></p>
                 </div>
