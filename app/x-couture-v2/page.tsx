@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 const sizes: Record<string, [number, number]> = {
-  '/assets/runway.webp': [2226, 1260],
+  '/assets/runway.webp': [2226, 1254],
   '/assets/blender.webp': [2260, 1222],
   '/assets/compositing.webp': [2258, 1244],
   '/assets/team-management.webp': [3346, 1966],
