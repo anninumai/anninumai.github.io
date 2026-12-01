@@ -290,3 +290,42 @@
     padding-block: calc(56 * var(--v2-px, 1px));
   }
 }
+
+/* PROCESS media frame: one width for the plate and the pair, right edges aligned */
+.v2-site .x-v2-case main:has(#project-title) .x-v2-process-frame {
+  width:72vw;
+  max-width:none;
+  margin-top:32px;
+  margin-inline:calc(100vw - 72vw - var(--gutter) - var(--project-media-left)) 0;
+}
+.v2-site .x-v2-case main:has(#project-title) .x-v2-process-frame > .project-process-media {
+  width:100%;
+  max-width:none;
+  margin:0;
+}
+.v2-site .x-v2-case main:has(#project-title) .x-v2-process-pair {
+  display:grid;
+  grid-template-columns:.762fr 1.702fr;
+  gap:calc(24 * var(--v2-px, 1px));
+  align-items:start;
+  width:83.333%;
+  max-width:none;
+  margin-top:calc(24 * var(--v2-px, 1px));
+  margin-inline:auto 0;
+}
+.v2-site .x-v2-case main:has(#project-title) .x-v2-process-pair .project-process-media {
+  width:100%;
+  max-width:none;
+  margin:0;
+}
+@media (max-width: 760px) {
+  .v2-site .x-v2-case main:has(#project-title) .x-v2-process-frame {
+    width:calc(100vw - 2 * var(--gutter));
+    margin-inline:0;
+  }
+  .v2-site .x-v2-case main:has(#project-title) .x-v2-process-pair {
+    grid-template-columns:1fr;
+    width:100%;
+    margin-inline:0;
+  }
+}

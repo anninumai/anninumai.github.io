@@ -39,18 +39,23 @@ export default function SekisuiHouseV2() {
           <>
             <ProjectProcessPlateV2 name="sekisui-studies" alt="パーツの形、立体構成、視点、動きとWeb展開をまとめたキービジュアルの検討案" />
             <div className="sekisui-v2-final-media" aria-label="3Dビジュアルとアニメーション案">
-              <div className="sekisui-v2-media-pair">
-                <a href="/assets/sekisuihouse/artwork.webp" target="_blank" rel="noreferrer" aria-label="パーツが球状に集まるアートワークを拡大">
-                  <Image unoptimized src="/assets/sekisuihouse/artwork.webp" alt="色と形の異なるパーツが球状に集まるアートワーク" width={1600} height={1578} loading="lazy" />
-                </a>
-                <video autoPlay muted loop playsInline preload="metadata" poster="/assets/sekisuihouse/composition.webp" aria-label="立体パーツが動きながら重なり合うアニメーション案">
-                  <source src="/assets/sekisuihouse/animation.mp4" type="video/mp4" />
-                  <track kind="captions" src="/assets/sekisuihouse/animation.vtt" srcLang="ja" label="日本語" />
-                  お使いのブラウザでは動画を再生できません。
-                </video>
-              </div>
-              <a className="sekisui-v2-composition" href="/assets/sekisuihouse/composition.webp" target="_blank" rel="noreferrer" aria-label="多彩な立体パーツを重ねたビジュアルを拡大">
-                <Image unoptimized src="/assets/sekisuihouse/composition.webp" alt="多彩な色と形の立体パーツが画面いっぱいに重なる3Dビジュアル" width={1282} height={904} loading="lazy" />
+              <a href="/assets/sekisuihouse/artwork-wide.webp" target="_blank" rel="noreferrer" aria-label="パーツが球状に集まるアートワークを拡大">
+                <Image unoptimized src="/assets/sekisuihouse/artwork-wide.webp" alt="色と形の異なるパーツが球状に集まるアートワーク" width={2560} height={1440} loading="lazy" />
+              </a>
+              <a href="/assets/sekisuihouse/frame-01.webp" target="_blank" rel="noreferrer" aria-label="パーツが散らばるビジュアルを拡大">
+                <Image unoptimized src="/assets/sekisuihouse/frame-01.webp" alt="多彩な色と形のパーツが空間に散らばる3Dビジュアル" width={1920} height={1080} loading="lazy" />
+              </a>
+              <a href="/assets/sekisuihouse/frame-02.webp" target="_blank" rel="noreferrer" aria-label="流れのあるビジュアルを拡大">
+                <Image unoptimized src="/assets/sekisuihouse/frame-02.webp" alt="パーツが斜めに流れる動きのある3Dビジュアル" width={1920} height={1080} loading="lazy" />
+              </a>
+              <a href="/assets/sekisuihouse/frame-03.webp" target="_blank" rel="noreferrer" aria-label="パーツのクローズアップを拡大">
+                <Image unoptimized src="/assets/sekisuihouse/frame-03.webp" alt="パーツの重なりを近くで捉えた3Dビジュアル" width={1920} height={1080} loading="lazy" />
+              </a>
+              <a href="/assets/sekisuihouse/frame-04.webp" target="_blank" rel="noreferrer" aria-label="球状のアートワーク全体を拡大">
+                <Image unoptimized src="/assets/sekisuihouse/frame-04.webp" alt="多彩なパーツが球状に集まる3Dビジュアルの全体像" width={1920} height={1080} loading="lazy" />
+              </a>
+              <a href="/assets/sekisuihouse/frame-05.webp" target="_blank" rel="noreferrer" aria-label="密集するパーツを拡大">
+                <Image unoptimized src="/assets/sekisuihouse/frame-05.webp" alt="パーツが渦状に密集する3Dビジュアル" width={2048} height={1129} loading="lazy" />
               </a>
               <a href="/assets/sekisuihouse/hero.webp" target="_blank" rel="noreferrer" aria-label="キービジュアルを拡大">
                 <Image unoptimized src="/assets/sekisuihouse/hero.webp" alt="異なる色と有機的な形が奥行きのある空間に重なる3Dキービジュアル" width={1600} height={900} loading="lazy" />

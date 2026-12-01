@@ -108,13 +108,17 @@ export default function XCoutureV2() {
             <p className="body-copy">
               互いの疑問や困りごとを持ち寄り、それぞれの専門性を生かせる関係づくりを進めた。進捗や負荷に応じて分担を調整し、各自が判断しながら制作を進められる体制を築いた。
             </p>
-            <ProjectProcessPlateV2 name="x-production" alt="Blenderでのドレス調整とPhotoshopでの人物合成をまとめた制作工程" />
-            <ProjectProcessPlateV2 name="x-learning" alt="活動報告と技術ラボをまとめたチーム内の知識共有資料" />
-            <Photo
-              src="/assets/team-management.webp"
-              alt="情報共有と作業ルール、メンバー編成、面談・技術レビューの予定をまとめたNotionの全体画面"
-              className="x-v2-management project-process-media"
-            />
+            <div className="x-v2-process-frame">
+              <ProjectProcessPlateV2 name="x-production" alt="Blenderでのドレス調整とPhotoshopでの人物合成をまとめた制作工程" />
+              <div className="x-v2-process-pair">
+              <ProjectProcessPlateV2 name="x-learning" alt="活動報告と技術ラボをまとめたチーム内の知識共有資料" />
+              <Photo
+                src="/assets/team-management.webp"
+                alt="情報共有と作業ルール、メンバー編成、面談・技術レビューの予定をまとめたNotionの全体画面"
+                className="x-v2-management project-process-media"
+              />
+              </div>
+            </div>
           </div>
         </section>
 

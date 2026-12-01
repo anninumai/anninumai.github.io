@@ -106,22 +106,28 @@ export default function PersolV2() {
               <p className="body-copy">
                 各状態に対して複数のUI案を制作し、違いと判断理由を資料化。レビューで提案・説明し、フィードバックを受けて修正するサイクルを重ねながら、チームでデザインを具体化した。
               </p>
-              <Photo
-                name="plates/progress-comparison.webp"
-                alt="面接の現在地と完了状態について、選定案と複数の比較案をまとめた図版"
-              />
-              <Photo
-                name="plates/connection-flow.webp"
-                alt="接続開始、マイク確認、発話、カメラ確認の4画面を同じ大きさで並べた図版"
-              />
-              <Photo
-                name="plates/waiting-feedback.webp"
-                alt="待機中の表示案と、正常・エラー時の通知をまとめた図版"
-              />
-              <Photo
-                name="plates/brand-direction.webp"
-                alt="配色の比較・判断理由と、カラー・書体・ロゴ・キャラクターのルールをまとめた図版"
-              />
+              <div className="persol-v2-plate-grid">
+                <div className="persol-v2-plate-row persol-v2-plate-row-1">
+                <Photo
+                  name="plates/progress-comparison.webp"
+                  alt="面接の現在地と完了状態について、選定案と複数の比較案をまとめた図版"
+                />
+                <Photo
+                  name="plates/connection-flow.webp"
+                  alt="接続開始、マイク確認、発話、カメラ確認の4画面を同じ大きさで並べた図版"
+                />
+                </div>
+                <div className="persol-v2-plate-row persol-v2-plate-row-2">
+                <Photo
+                  name="plates/waiting-feedback.webp"
+                  alt="待機中の表示案と、正常・エラー時の通知をまとめた図版"
+                />
+                <Photo
+                  name="plates/brand-direction.webp"
+                  alt="配色の比較・判断理由と、カラー・書体・ロゴ・キャラクターのルールをまとめた図版"
+                />
+                </div>
+              </div>
             </div>
           </div>
         </section>
