@@ -2,17 +2,22 @@
 .iii-main-case .experiment-v2-section{padding-block:0;border-top:none}
 .iii-main-video-gallery {
   display:grid;
-  gap:0;
+  gap:calc(24 * var(--v2-px));
+  justify-items:center;
   width:100vw;
   margin-block:0;
   margin-left:calc(-1 * var(--project-media-left));
+  background:#e6e6e6;
+  padding:calc(64 * var(--v2-px)) 0;
 }
 @media(max-width:700px){
   .iii-main-case .experiment-v2-hero{padding-bottom:32px}
+  .iii-main-video-gallery{gap:calc(12 * var(--v2-px));padding:calc(28 * var(--v2-px)) 20px}
+  .iii-main-video-gallery video{width:100%}
 }
 .iii-main-video-gallery video {
   display:block;
-  width:100%;
+  width:76%;
   height:auto;
   background:#f3f3f0;
 }

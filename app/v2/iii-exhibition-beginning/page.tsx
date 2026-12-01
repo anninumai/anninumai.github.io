@@ -51,8 +51,10 @@ export default function ExhibitionBeginning() {
         <Photo src="collage-detail-red.webp" alt="赤のキービジュアルの色面と切り抜きの輪郭に寄ったディテール（AIモックアップ）" />
         <Photo src="collage-detail-green.webp" alt="緑のキービジュアルの透ける色面と細かな文字に寄ったディテール（AIモックアップ）" />
         <Photo src="exhibition-daylight.webp" alt="明るい展示空間に赤・緑のキービジュアルを吊るした展示イメージ（AIモックアップ）" />
-        <Photo src="sns-01.webp" alt="コラージュと斜めに組んだ開催情報を重ねたSNS用ビジュアル" width={1440} height={1080} />
-        <Photo src="sns-02.webp" alt="白地に「たゆたう」の文字と開催情報を配置したSNS用ビジュアル" width={1440} height={1080} />
+        <div className="beginning-photo-pair">
+          <Photo src="sns-01.webp" alt="コラージュと斜めに組んだ開催情報を重ねたSNS用ビジュアル" width={1440} height={1080} />
+          <Photo src="sns-02.webp" alt="白地に「たゆたう」の文字と開催情報を配置したSNS用ビジュアル" width={1440} height={1080} />
+        </div>
       </div>
       <ProjectNavV2 current="/v2/iii-exhibition-beginning" />
     </main>

@@ -6,7 +6,10 @@
 .beginning-photo-story figure{margin:0;width:100%;min-width:0}
 .beginning-photo-story a{display:block}
 .beginning-photo-story img{display:block;width:100%;height:auto}
+.beginning-photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:calc(24 * var(--v2-px));background:#e6e6e6;padding:calc(64 * var(--v2-px)) var(--gutter)}
+.beginning-photo-pair figure{margin:0;width:100%;min-width:0}
 @media(max-width:700px){
   .beginning-case .experiment-v2-hero.wrap{padding-bottom:32px}
   .beginning-case .beginning-photo-story.wrap{padding-bottom:48px}
+  .beginning-photo-pair{gap:calc(12 * var(--v2-px));padding:calc(28 * var(--v2-px)) 20px}
 }
