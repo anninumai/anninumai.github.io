@@ -3,15 +3,15 @@ import { ExperimentCaseV2 } from '../../experiment-case-v2';
 
 export const dynamic = 'force-static';
 export const metadata: Metadata = {
-  title: '雨粒時計 — 空を身近に感じられる、雨の時計',
+  title: 'webアート 雨粒時計',
   description: '雨粒が雲から地上へ届くまでの距離を時間として表したWebプロトタイプ。',
 };
 
 export default function RainClockV2() {
   return <ExperimentCaseV2
     current="/v2/rain-clock"
-    title={<h1 id="project-title">雨粒時計</h1>}
-    titleLabel="雨粒時計"
+    title={<h1 id="project-title">webアート 雨粒時計</h1>}
+    titleLabel="webアート 雨粒時計"
     subtitle="空を身近に感じられる、雨の時計"
     summary={"雨粒が身体に触れたとき、遠くにある空が急に近く感じられた経験から、雨粒が\n雲から地上へ届くまでの距離を『時間』として表すWebプロトタイプを制作した。"}
     role={['インタラクションデザイン', '企画／体験設計', '感性デザイン', '時間', '自然']}

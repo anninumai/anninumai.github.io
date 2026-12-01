@@ -10,7 +10,7 @@ import './x-couture-v2.css';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'X couture — デジタルとフィジカルを横断し、ファッションの新しい可能性をひらくプロジェクト',
+  title: 'X couture RAKUTEN FASHION WEEK 2022',
   description:
     '約10人のCGインターンチームのPMとして、制作体制をゼロから構築し、二つのデジタルファッション制作を進行。',
 };
@@ -77,7 +77,7 @@ export default function XCoutureV2() {
             </video>
           </figure>
           <ProjectIntroV2
-            title={<h1 id="project-title">X <em>couture</em></h1>}
+            title={<h1 id="project-title">X <em>couture</em> RAKUTEN FASHION WEEK 2022</h1>}
             subtitle="デジタルとフィジカルを横断し、ファッションの新しい可能性をひらくプロジェクト"
             summary="購入者の写真に3Dドレスを合成する、デジタルファッションの制作プロジェクト。"
             role={['制作進行', 'PM', '3Dデザイン', 'ファッションテック']}

@@ -11,7 +11,7 @@ import './knitted-v2.css';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'Knitted VJ System — 身体知を計算機表現へ編み直すライブパフォーマンス',
+  title: 'TOKYO NODE 攻殻機動隊展 scratch＆build Knitted VJ System',
   description:
     '触覚・運動感覚・素材経験・感覚間の連想を、音と映像が応答するライブシステムへ展開した作品。',
 };
@@ -83,7 +83,7 @@ export default function KnittedVJSystemV2() {
             />
           </figure>
           <ProjectIntroV2
-            title={<h1 id="project-title">Knitted <em>VJ System</em></h1>}
+            title={<h1 id="project-title">TOKYO NODE 攻殻機動隊展 scratch＆build Knitted <em>VJ System</em></h1>}
             subtitle="身体知を計算機表現へ編み直す、探索的ライブパフォーマンス"
             summary={"編む行為から表現を生み出すライブパフォーマンスを制作し、\n『攻殻機動隊展』（TOKYO NODE）にて上演した。"}
             role={['インタラクションデザイン', '企画／体験設計', 'モーションデザイン', '編み物', 'ライブパフォーマンス']}

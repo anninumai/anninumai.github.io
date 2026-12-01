@@ -6,7 +6,7 @@ import './koho-tokyo.css';
 
 export const dynamic = 'force-static';
 export const metadata: Metadata = {
-  title: '広報東京都 2023年9月号 — 表紙企画・デザイン',
+  title: '東京メトロ月刊 9月号表紙企画デザイン',
   description: '「広報東京都」2023年9月号の表紙企画・デザイン。企画からラフ制作、ビジュアルデザインまでを紹介します。',
 };
 
@@ -14,8 +14,8 @@ export default function KohoTokyoV2() {
   return <ExperimentCaseV2
     className="koho-tokyo-v2-case"
     current="/v2/koho-tokyo"
-    title={<h1 id="project-title">広報東京都</h1>}
-    titleLabel="広報東京都 2023年9月号"
+    title={<h1 id="project-title">東京メトロ月刊 9月号表紙企画デザイン</h1>}
+    titleLabel="東京メトロ月刊 9月号表紙企画デザイン"
     subtitle=""
     summary={"「広報東京都」2023年9月号の表紙を\n企画・デザインした。"}
     role={['ビジュアルデザイン', 'コンセプトデザイン', 'エディトリアル']}

@@ -6,7 +6,7 @@ import './sekisuihouse.css';
 
 export const dynamic = 'force-static';
 export const metadata: Metadata = {
-  title: '積水ハウス — イノベーション施設 キービジュアル提案',
+  title: '積水ハウス メインビジュアル＆アニメーション',
   description: '積水ハウスとAddrecによるイノベーション施設のキービジュアル提案。異なる色や形が有機的に重なり合う3Dビジュアル。',
 };
 
@@ -15,8 +15,8 @@ export default function SekisuiHouseV2() {
   return <ExperimentCaseV2
     className="sekisui-v2-case"
     current="/v2/sekisuihouse"
-    title={<h1 id="project-title">積水ハウス</h1>}
-    titleLabel="積水ハウス イノベーション施設 キービジュアル提案"
+    title={<h1 id="project-title">積水ハウス メインビジュアル＆アニメーション</h1>}
+    titleLabel="積水ハウス メインビジュアル＆アニメーション"
     subtitle="イノベーション施設 キービジュアル提案"
     summary={"「暮らしと住まい」をテーマとしたイノベーション施設のキービジュアル\n提案において、コンセプトを3Dビジュアルとアニメーションで制作した。"}
     role={['ビジュアルデザイン', 'モーションデザイン', '住まい・暮らし']}

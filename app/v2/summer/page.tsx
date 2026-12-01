@@ -5,7 +5,7 @@ import './summer.css';
 
 export const dynamic = 'force-static';
 export const metadata: Metadata = {
-  title: '夏の存在証明 — 自分だけの夏の音を、いつでも、どこでも。',
+  title: 'サウンドインスタレーション 夏の存在証明',
   description: '夏を想起させる音を選び、重ね、組み合わせることで、自分の夏をつくる体験。',
 };
 
@@ -13,8 +13,8 @@ export default function SummerV2() {
   return <ExperimentCaseV2
     className="summer-v2-case"
     current="/v2/summer"
-    title={<h1 id="project-title">夏の存在証明</h1>}
-    titleLabel="夏の存在証明"
+    title={<h1 id="project-title">サウンドインスタレーション 夏の存在証明</h1>}
+    titleLabel="サウンドインスタレーション 夏の存在証明"
     subtitle="自分だけの夏の音を、いつでも、どこでも。"
     summary={"「夏の存在証明」は、夏を想起させる音を選び、重ね、組み合わせて聴くことで、\n過ぎた夏を、どこにいても今この場に立ち上げられるWeb体験である。"}
     role={['企画／体験設計', '感性デザイン', '自然', '記憶']}

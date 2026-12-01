@@ -10,7 +10,7 @@ import './focus-v2.css';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'Focus on — 名前がない感情を伝え、受け止めてもらう体験',
+  title: '感覚過敏・発達学生向けアプリ Focus on',
   description:
     '疲れにまだ名前がなくても、伝え、受け止めてもらえる。Focus onのUX/UI・キャラクター体験設計。',
 };
@@ -76,7 +76,7 @@ export default function FocusOnV2() {
             className="focus-v2-hero-image"
           />
           <ProjectIntroV2
-            title={<h1 id="project-title">Focus <em>on</em></h1>}
+            title={<h1 id="project-title">感覚過敏・発達学生向けアプリ Focus <em>on</em></h1>}
             subtitle="名前がない感情でも、伝え、受け止めてもらえる感覚共有アプリ"
             summary={"オノマトペとキャラクターを介し、言葉にしにくい疲れを信頼できる相手へ共有する\nアプリのUX/UI、キャラデザインを担当。Campus Venture Grand Prix Osakaで最優秀賞を受賞。"}
             role={['サービスデザイン', 'UXリサーチ', 'UX・UIデザイン', 'インクルーシブデザイン', 'キャラクター', '新規事業']}
