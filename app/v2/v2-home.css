@@ -125,7 +125,7 @@ html:has(.v2-index) {
   letter-spacing: .04em;
 }
 
-.v2-project-honor { display: none; }
+.v2-project-honor { display: inline-block; margin: 0 0 calc(12 * var(--v2-px)); padding: calc(4 * var(--v2-px)) calc(10 * var(--v2-px)); background: #0047cc; color: #fff; font-size: calc(12 * var(--v2-px)); font-weight: 600; letter-spacing: .08em; }
 
 .v2-archive-facts { margin: 0; padding: 0; }
 
@@ -150,7 +150,7 @@ html:has(.v2-index) {
 
 @media (max-width: 760px) {
   .v2-archive-copy { inset: auto var(--gutter) 28px; grid-template-columns: minmax(0, 1fr); gap: 22px; }
-  .v2-project-honor { display: block; margin: 0 0 calc(10 * var(--v2-px)); color: rgb(255 255 255 / .85); font-size: calc(10 * var(--v2-px)); letter-spacing: .08em; }
+  .v2-project-honor { margin: 0 0 calc(10 * var(--v2-px)); padding: calc(3 * var(--v2-px)) calc(8 * var(--v2-px)); font-size: calc(10 * var(--v2-px)); }
   .v2-index .v2-archive-copy h2 { font-size: clamp(15px, 4vw, 23px) !important; }
   .v2-project-subtitle { font-size: calc(11 * var(--v2-px)) !important; }
   .v2-project-shade { background: linear-gradient(180deg, transparent 30%, rgb(0 0 0 / .18) 55%, rgb(0 0 0 / .7)); }
