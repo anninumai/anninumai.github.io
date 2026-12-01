@@ -76,6 +76,11 @@ html:has(.v2-index) {
   object-fit: cover;
 }
 
+/* Ryusei Wave: anchor the TOP crop like the detail hero (87%). */
+#project-ryusei-wave .v2-project-visual img {
+  object-position: center 87%;
+}
+
 /* Knitted VJ's hero photo is stored sideways; the detail page corrects it
    with the same rotated SVG. On TOP the SVG fills the whole card (its
    slice fit crops like object-fit: cover). */
