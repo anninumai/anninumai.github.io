@@ -529,15 +529,14 @@
 
 /* UI / ACCESSIBILITY plates in a 2x2 grid */
 .v2-site .persol-v2-case main:has(#project-title) .persol-v2-plate-grid {
-  --persol-body-visual-width:66.666667vw;
   display:grid;
   grid-template-columns:1fr;
   gap:calc(24 * var(--v2-px, 1px));
   align-items:start;
-  width:var(--persol-body-visual-width);
+  width:100%;
   max-width:none;
   margin-top:calc(40 * var(--v2-px, 1px));
-  margin-inline:calc(100vw - var(--persol-body-visual-width) - var(--gutter) - var(--project-media-left)) 0;
+  margin-inline:0;
 }
 .v2-site .persol-v2-case main:has(#project-title) .persol-v2-plate-grid .persol-v2-photo {
   width:100%;
@@ -552,8 +551,28 @@
 .v2-site .persol-v2-case main:has(#project-title) .persol-v2-plate-row-2 {grid-template-columns:1.905fr 1.446fr}
 @media(max-width:760px) {
   .v2-site .persol-v2-case main:has(#project-title) .persol-v2-plate-grid {
-    --persol-body-visual-width:calc(100vw - 2 * var(--gutter));
     grid-template-columns:1fr;
   }
   .v2-site .persol-v2-case main:has(#project-title) .persol-v2-plate-row {grid-template-columns:1fr}
+}
+
+/* FUTURE VISION / AVATAR RESEARCH plates side by side, heights matched */
+.v2-site .persol-v2-case main:has(#project-title) .persol-v2-future-pair {
+  display:grid;
+  grid-template-columns:1.589fr 1.903fr;
+  gap:calc(24 * var(--v2-px, 1px));
+  align-items:start;
+  width:100%;
+  max-width:none;
+  margin-top:calc(40 * var(--v2-px, 1px));
+  margin-inline:0;
+}
+.v2-site .persol-v2-case main:has(#project-title) .persol-v2-future-pair .persol-v2-photo {
+  width:100%;
+  margin:0;
+}
+@media(max-width:760px) {
+  .v2-site .persol-v2-case main:has(#project-title) .persol-v2-future-pair {
+    grid-template-columns:1fr;
+  }
 }

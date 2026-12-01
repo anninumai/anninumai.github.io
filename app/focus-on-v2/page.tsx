@@ -115,43 +115,32 @@ export default function FocusOnV2() {
           <Label n="02">INSIGHT / INPUT</Label>
           <div>
             <p className="focus-v2-kicker">A LANGUAGE BEFORE EXPLANATION</p>
-            <h2>オノマトペを、身体感覚と説明をつなぐ「中間言語」に。</h2>
             <p className="body-copy">
               疲れていても、自分の状態を「疲れ」「悲しみ」「怒り」といった決まった感情名へ当てはめられるとは限らない。一方、文章で詳しく説明することも、疲れているときには負担になる。
             </p>
             <p className="body-copy">
               そこで、「ずーん」「もやもや」「むかむか」のようなオノマトペを、曖昧な身体感覚と、他者へ説明する言葉の間にある「中間言語」として活用した。正確な言葉を探す前でも、そのときの感覚に近い表現を選ぶことから、記録と共有を始められる設計である。
             </p>
-            <div className="focus-v2-input-showcase">
+            <p className="body-copy">
+              Focusくんは、決まった姿や役割に縛られず、さまざまな存在へ変化できるキャラクターとして考案した。着想のひとつは、メタモンの「何者にでもなれる可変性」と、ゴンベの「自由気ままでマイペースな佇まい」である。
+            </p>
+            <p className="body-copy">
+              ユーザーを管理したり、回復へ急かしたりするのではなく、自分のペースで旅をしながら、ときどき投稿に反応する。ユーザーが自分の感情や状態を重ねられる余白と、健康管理サービスの緊張感を和らげる親しみやすさの両立を目指した。
+            </p>
+            <div className="focus-v2-media-pair">
               <ProjectImage
                 src="onomatopoeia.webp"
                 alt="その時の気持ちに近いオノマトペを選択する画面"
                 width={2225}
                 height={2400}
               />
-            </div>
-          </div>
-        </section>
-
-        <section className="focus-v2-character" id="character">
-          <div className="wrap section-grid">
-            <Label n="03">CHARACTER</Label>
-            <div>
-              <p className="focus-v2-kicker">A FLEXIBLE, UNHURRIED COMPANION</p>
-              <h2>何者にでもなれる、自由気ままなFocusくん。</h2>
-              <p className="body-copy">
-                Focusくんは、決まった姿や役割に縛られず、さまざまな存在へ変化できるキャラクターとして考案した。着想のひとつは、メタモンの「何者にでもなれる可変性」と、ゴンベの「自由気ままでマイペースな佇まい」である。
-              </p>
-              <p className="body-copy">
-                ユーザーを管理したり、回復へ急かしたりするのではなく、自分のペースで旅をしながら、ときどき投稿に反応する。ユーザーが自分の感情や状態を重ねられる余白と、健康管理サービスの緊張感を和らげる親しみやすさの両立を目指した。
-              </p>
               <ProjectProcessPlateV2 name="focus-character" alt="Focusくんのキャラクター設定、変形と振る舞い、共有後の反応をまとめた検討資料" />
             </div>
           </div>
         </section>
 
         <section className="wrap section-grid focus-v2-experience" id="experience">
-          <Label n="04">EXPERIENCE</Label>
+          <Label n="03">EXPERIENCE</Label>
           <div>
             <p className="body-copy">
               Focus onのUX/UI設計を一貫して担当した。調査から、疲れに気づくことや言語化することだけでなく、誰かに伝えること、共有後の反応を待つことにも負担があると整理し、入力、振り返り、共有相手の選択、投稿、共有後の反応までを一続きの体験として設計した。その体験を具体化するため、カスタマージャーニー、サイトマップ、画面遷移、情報設計、UIデザイン、プロトタイプを制作した。また、調査結果をもとに代表と機能の優先順位を検討し、「伝えられた・受け止めてもらえた」という実感につながる体験を優先度Aとして、短い記録・投稿・共有を支える機能群を実装へ接続した。
@@ -159,6 +148,15 @@ export default function FocusOnV2() {
             <ProjectProcessPlateV2 name="focus-research" alt="調査、カスタマージャーニー、機能の優先順位と画面構成を一つにまとめた体験設計資料" />
           </div>
         </section>
+
+        <div className="wrap focus-v2-gallery">
+          <ProjectImage
+            src="story-panels.webp"
+            alt="休ませるアラートと、支援へつなぐメッセージを描いた3枚のパネル"
+            width={1517}
+            height={1037}
+          />
+        </div>
 
         <ProjectNavV2 current="/v2/focus-on" />
       </main>

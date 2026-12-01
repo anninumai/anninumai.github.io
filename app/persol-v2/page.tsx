@@ -144,15 +144,16 @@ export default function PersolV2() {
             <p className="body-copy">
               こうした検討は、現在の<a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener noreferrer">OpenAIのdots</a>や<a href="https://x.ai/bot" target="_blank" rel="noopener noreferrer">xAIのGrok Bot</a>に見られる、文脈を理解し、自律的に動くAIの方向性とも重なると考えている。人がAIとどんな距離感で関わり、何を任せられるのか。目の前の使いやすさだけでなく、その先の関係性まで視野に入れた取り組みとなった。
             </p>
-            <Photo
-              name="plates/future-concepts.webp"
-              alt="自律型タレント・ディスカバリー・ネットワークとAIエージェントによる転職フェアの2つの構想"
-            />
-            <Photo
-              name="interviewer-hypotheses.webp"
-              alt="人間型、ロボット型、抽象型のAI面接官を比較した仮説資料"
-              className="persol-v2-research-evidence"
-            />
+            <div className="persol-v2-future-pair">
+              <Photo
+                name="plates/future-concepts.webp"
+                alt="自律型タレント・ディスカバリー・ネットワークとAIエージェントによる転職フェアの2つの構想"
+              />
+              <Photo
+                name="interviewer-hypotheses.webp"
+                alt="人間型、ロボット型、抽象型のAI面接官を比較した仮説資料"
+              />
+            </div>
           </div>
         </section>
 
