@@ -88,7 +88,7 @@
 /* The summary is a sibling of the title copy (so mobile can flow it below
    the hero); on desktop this area layout reassembles the original stack. */
 @media(min-width:761px) {
-  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro,.persol-v2-intro-grid) {grid-template-areas:"copy facts" "summary facts"}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro,.persol-v2-intro-grid) {grid-template-areas:"copy facts" "summary facts";grid-template-rows:1fr auto}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-copy,.persol-v2-title-copy) {grid-area:copy}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {grid-area:summary}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) {grid-area:facts}
