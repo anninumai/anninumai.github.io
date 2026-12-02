@@ -163,18 +163,18 @@
 }
 .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dt {
   color:rgba(255,255,255,.72);
-  font-size:calc(9 * var(--v2-px, 1px))!important;
+  font-size:calc(10.5 * var(--v2-px, 1px))!important;
   line-height:1.6;
 }
 .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dd {
   color:#fff;
-  font-size:calc(9 * var(--v2-px, 1px))!important;
+  font-size:calc(10.5 * var(--v2-px, 1px))!important;
   line-height:1.65;
 }
 .v2-site main:has(#project-title) > .hero .v2-project-tags span {
   color:#fff;
   border-color:rgba(255,255,255,.5);
-  font-size:calc(9 * var(--v2-px, 1px))!important;
+  font-size:calc(10.5 * var(--v2-px, 1px))!important;
 }
 /* Only what TOP does not show enters on arrival: the summary and the fact
    rows beyond the first (担当カテゴリ) grow from zero height, so the title

@@ -18,7 +18,7 @@ export default function KohoTokyoV2() {
     titleLabel="東京メトロ月刊 9月号表紙企画デザイン"
     subtitle=""
     summary={"「広報東京都」2023年9月号の表紙を\n企画・デザインした。"}
-    role={['ビジュアルデザイン', 'コンセプトデザイン', 'エディトリアル']}
+    role={['ビジュアルデザイン', 'エディトリアル']}
     period="2023.06–08"
     tools={['Figma', 'Illustrator', 'Photoshop']}
     team="STUDIO HOLIDAY"

@@ -61,17 +61,17 @@ export function ProjectIntroV2({
         </div>
         {period && <div><dt>{periodLabel}</dt><dd>{period}</dd></div>}
         {tools.length > 0 && <div><dt>使用ツール</dt><dd><ToolList tools={tools} /></dd></div>}
-        <div className={hasTeamDetail ? 'v2-project-fact-action' : undefined}>
+        <div className={hasTeamDetail && !teamOpen ? 'v2-project-fact-action' : undefined}>
           <dt>チーム</dt>
           <dd>
-            {hasTeamDetail ? (
+            {hasTeamDetail && !teamOpen ? (
               <button
                 type="button"
                 aria-expanded={teamOpen}
                 aria-controls="v2-team-detail"
-                onClick={() => setTeamOpen((current) => !current)}
+                onClick={() => setTeamOpen(true)}
               >
-                <span>{team}</span><span className="v2-project-disclosure-icon" aria-hidden="true">{teamOpen ? '−' : '+'}</span>
+                <span>{team}</span><span className="v2-project-disclosure-icon" aria-hidden="true">+</span>
               </button>
             ) : team}
           </dd>
@@ -88,6 +88,11 @@ export function ProjectIntroV2({
           <dl className="v2-project-credits-list">
             {credits.map((item, index) => <div key={`${item.label}-${index}`}><dt>{item.label}</dt><dd>{item.value}</dd></div>)}
           </dl>
+          <div className="v2-project-credits-close">
+            <button type="button" aria-controls="v2-team-detail" onClick={() => setTeamOpen(false)}>
+              <span>閉じる</span><span className="v2-project-disclosure-icon" aria-hidden="true">−</span>
+            </button>
+          </div>
         </section>
       )}
     </div>

@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { BackToProject } from './back-to-project';
+import { ScrollMenu } from './scroll-menu';
 
 const PIXEL_LETTERS: Record<string, string[]> = {
   a: ['00000', '00000', '01110', '00001', '01111', '10001', '01111'],
@@ -67,6 +68,7 @@ export function V2Header({ reserveSpace = false }: { reserveSpace?: boolean }) {
         )}
       </header>
       {reserveSpace ? <div className="v2-shared-header-space" aria-hidden="true" /> : null}
+      {reserveSpace ? <ScrollMenu /> : null}
     </>
   );
 }

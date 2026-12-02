@@ -57,17 +57,17 @@ export function PersolIntro() {
         <div className="persol-v2-fact-action">
           <dt>チーム</dt>
           <dd>
-            <button
-              type="button"
-              aria-expanded={teamOpen}
-              aria-controls="persol-team-detail"
-              onClick={() => setTeamOpen((current) => !current)}
-            >
-              <span>PERSOL CAREER・STUDIO HOLIDAY ほか</span>
-              <span className="persol-v2-disclosure-icon" aria-hidden="true">
-                {teamOpen ? '−' : '+'}
-              </span>
-            </button>
+            {!teamOpen ? (
+              <button
+                type="button"
+                aria-expanded={teamOpen}
+                aria-controls="persol-team-detail"
+                onClick={() => setTeamOpen(true)}
+              >
+                <span>PERSOL CAREER・STUDIO HOLIDAY ほか</span>
+                <span className="persol-v2-disclosure-icon" aria-hidden="true">+</span>
+              </button>
+            ) : 'PERSOL CAREER・STUDIO HOLIDAY ほか'}
           </dd>
         </div>
 
@@ -84,6 +84,12 @@ export function PersolIntro() {
               </div>
             ))}
           </dl>
+          <div className="persol-v2-credits-close">
+            <button type="button" aria-controls="persol-team-detail" onClick={() => setTeamOpen(false)}>
+              <span>閉じる</span>
+              <span className="persol-v2-disclosure-icon" aria-hidden="true">−</span>
+            </button>
+          </div>
         </section>
       )}
     </div>

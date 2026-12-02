@@ -260,6 +260,12 @@ h2:not(.english-heading){font-size:var(--type-heading)!important}
   letter-spacing: .1em;
 }
 
+/* The category row holds tag chips: offset its label by the chip's border
+   and padding so the label text tops align with the tag text. */
+:is(.v2-project-facts,.persol-v2-project-facts) > div:first-of-type dt {
+  padding-top: calc(2 * var(--v2-px, 1px) + 1px);
+}
+
 .v2-project-facts {
   margin: 0;
   padding-top: calc(4 * var(--v2-px, 1px));
@@ -270,7 +276,7 @@ h2:not(.english-heading){font-size:var(--type-heading)!important}
   display: grid;
   grid-template-columns: calc(82 * var(--v2-px, 1px)) minmax(0, 1fr);
   gap: calc(14 * var(--v2-px, 1px));
-  align-items: baseline;
+  align-items: start;
   padding: calc(5 * var(--v2-px, 1px)) 0;
 }
 
@@ -438,6 +444,37 @@ h2:not(.english-heading){font-size:var(--type-heading)!important}
 
 .v2-project-credits-panel {
   display: block;
+}
+
+.v2-project-credits-close {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: calc(20 * var(--v2-px, 1px));
+}
+
+.v2-project-credits-close button {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(8 * var(--v2-px, 1px));
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  font-size: calc(12 * var(--v2-px, 1px));
+  letter-spacing: .035em;
+  cursor: pointer;
+}
+
+.v2-project-credits-close button:hover,
+.v2-project-credits-close button:focus-visible {
+  color: currentColor;
+  filter: brightness(.55);
+}
+
+.v2-project-credits-close button:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: calc(4 * var(--v2-px, 1px));
 }
 
 .v2-project-credits-list {

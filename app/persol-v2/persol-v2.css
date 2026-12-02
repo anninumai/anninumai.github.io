@@ -68,7 +68,7 @@
   grid-template-columns: calc(82 * var(--v2-px, 1px)) minmax(0, 1fr);
   gap: calc(14 * var(--v2-px, 1px));
   padding: calc(5 * var(--v2-px, 1px)) 0;
-  align-items: baseline;
+  align-items: start;
 }
 
 .persol-v2-project-facts dt {
@@ -187,6 +187,36 @@
 
 .persol-v2-credits-panel {
   display: block;
+}
+
+.persol-v2-credits-close {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: calc(20 * var(--v2-px, 1px));
+}
+
+.persol-v2-credits-close button {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(8 * var(--v2-px, 1px));
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  font-size: calc(12 * var(--v2-px, 1px));
+  letter-spacing: .035em;
+  cursor: pointer;
+}
+
+.persol-v2-credits-close button:hover,
+.persol-v2-credits-close button:focus-visible {
+  color: var(--persol-ink);
+}
+
+.persol-v2-credits-close button:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: calc(4 * var(--v2-px, 1px));
 }
 
 .persol-v2-credits-list {
