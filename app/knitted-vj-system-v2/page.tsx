@@ -5,7 +5,7 @@ import { V2Header } from '../v2/v2-header';
 import type { ReactNode } from 'react';
 import { ProjectNavV2 } from '../project-nav-v2';
 import { ProjectIntroV2 } from '../project-intro-v2';
-import { UprightImage, UprightPhoto } from './upright-photo';
+import { UprightImage } from './upright-photo';
 import './knitted-v2.css';
 
 export const dynamic = 'force-static';
@@ -21,7 +21,11 @@ const base = '/assets/knitted/';
 const sizes: Record<string, [number, number]> = {
   'material.webp': [2000, 1333],
   'skin.webp': [844, 562],
-  'interface.webp': [2000, 1824],
+  'interface.webp': [2000, 1333],
+  'hands.webp': [1333, 889],
+  'live-red.webp': [2000, 1333],
+  'live-blue.webp': [2000, 1333],
+  'live-detail.webp': [2000, 1333],
   'system.webp': [2000, 1333],
   'touchdesigner.webp': [2000, 1187],
   'exhibition.webp': [1500, 2000],
@@ -140,19 +144,25 @@ export default function KnittedVJSystemV2() {
                 お使いのブラウザでは動画を再生できません。
               </video>
             </figure>
-            <UprightPhoto
-              src={`${base}hands.webp`}
+            <Photo
+              name="hands.webp"
               alt="糸の張力を感じながら編む演者の手"
-              width={2000}
-              height={1333}
             />
             <Photo
               name="interface.webp"
               alt="衣装、演者の手、糸、センサーがつながる装置"
             />
             <Photo
-              name="exhibition.webp"
-              alt="TOKYO NODEの展示空間に掲示された攻殻機動隊のビジュアル"
+              name="live-red.webp"
+              alt="赤と黄のピクセル映像を背に、ノートPCと編み装置を操作する上演の様子"
+            />
+            <Photo
+              name="live-blue.webp"
+              alt="青のピクセル映像の前で上演する様子"
+            />
+            <Photo
+              name="live-detail.webp"
+              alt="糸とセンサー、配線が絡む装置のクローズアップ"
             />
           </div>
         </section>
