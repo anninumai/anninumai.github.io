@@ -99,6 +99,18 @@
   height: 100%;
 }
 
+.projects-card-honor {
+  display: inline-block;
+  margin-top: calc(10 * var(--v2-px));
+  padding: calc(4 * var(--v2-px)) calc(10 * var(--v2-px));
+  background: #0047cc;
+  color: #fff;
+  font-size: calc(12 * var(--v2-px));
+  font-weight: 600;
+  letter-spacing: .08em;
+  line-height: 1.5;
+}
+
 .projects-card-title {
   display: block;
   margin-top: calc(14 * var(--v2-px));
@@ -106,6 +118,16 @@
   font-weight: 500;
   line-height: 1.5;
   letter-spacing: .03em;
+}
+
+.projects-card-subtitle {
+  display: block;
+  margin-top: calc(4 * var(--v2-px));
+  font-size: calc(12 * var(--v2-px));
+  font-weight: 600;
+  letter-spacing: .03em;
+  color: rgb(26 26 26 / .75);
+  line-height: 1.6;
 }
 
 .projects-card-tags {

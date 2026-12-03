@@ -289,7 +289,7 @@
   .v2-site main:has(#project-title) > .hero.wrap {background:#fff}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {font-size:calc(10.5 * var(--v2-px, 1px))!important;color:#000!important}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) :is(span,p) {color:#000!important}
-  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) dt {font-size:calc(9.5 * var(--v2-px, 1px))!important;color:rgb(0 0 0 / .55)!important}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) dt {font-size:calc(9.5 * var(--v2-px, 1px))!important;color:#000!important}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) dd {font-size:calc(9.5 * var(--v2-px, 1px))!important;color:#000!important}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) :is(span,a,button) {color:#000!important}
   .v2-site main:has(#project-title) > .hero .beginning-overview {display:contents}

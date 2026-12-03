@@ -1,6 +1,6 @@
 .persol-v2-case {
   --primary: #df2c78;
-  --persol-ink: #282039;
+  --persol-ink: #000;
   --persol-pale: #f8f2f6;
   color: var(--persol-ink);
 }

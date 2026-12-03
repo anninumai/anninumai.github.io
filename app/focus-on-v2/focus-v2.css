@@ -1,6 +1,6 @@
 .focus-v2-case {
   --primary: #28684f;
-  --focus-ink: #192b23;
+  --focus-ink: #000;
   --focus-pale: #e8f0eb;
   --focus-soft: #f3f7f4;
   color: var(--focus-ink);

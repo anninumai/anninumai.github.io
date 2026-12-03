@@ -55,7 +55,9 @@ export function ProjectsIndex({ projects }: { projects: ArchiveProject[] }) {
               )}
             </span>
             <span className="projects-card-title">{project.title}</span>
+            <span className="projects-card-subtitle">{project.subtitle}</span>
             <span className="projects-card-tags">{project.categories.map((category) => `#${category}`).join(' ')}</span>
+            {project.honor ? <span className="projects-card-honor">{project.honor}</span> : null}
           </a>
         ))}
       </div>
