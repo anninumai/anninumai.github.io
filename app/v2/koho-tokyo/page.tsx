@@ -14,9 +14,9 @@ export default function KohoTokyoV2() {
   return <ExperimentCaseV2
     className="koho-tokyo-v2-case"
     current="/v2/koho-tokyo"
-    title={<h1 id="project-title">東京メトロ月刊 9月号表紙企画デザイン</h1>}
+    title={<h1 id="project-title">東京メトロ月刊、9月号の表紙を企画・デザイン</h1>}
     titleLabel="東京メトロ月刊 9月号表紙企画デザイン"
-    subtitle=""
+    subtitle="広報東京都"
     summary={"「広報東京都」2023年9月号の表紙を\n企画・デザインした。"}
     role={['ビジュアルデザイン', 'エディトリアル']}
     period="2023.06–08"

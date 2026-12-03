@@ -15,9 +15,9 @@ export default function SekisuiHouseV2() {
   return <ExperimentCaseV2
     className="sekisui-v2-case"
     current="/v2/sekisuihouse"
-    title={<h1 id="project-title">積水ハウス メインビジュアル＆アニメーション</h1>}
+    title={<h1 id="project-title">「暮らしと住まい」をテーマにしたイノベーション施設のキービジュアル提案</h1>}
     titleLabel="積水ハウス メインビジュアル＆アニメーション"
-    subtitle="イノベーション施設 キービジュアル提案"
+    subtitle="積水ハウス"
     summary={"「暮らしと住まい」をテーマとしたイノベーション施設のキービジュアル\n提案において、コンセプトを3Dビジュアルとアニメーションで制作した。"}
     role={['ビジュアルデザイン', 'モーションデザイン', '住まい・暮らし']}
     period="2024.12"

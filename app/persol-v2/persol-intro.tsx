@@ -20,9 +20,9 @@ export function PersolIntro() {
     <div className="persol-v2-intro-grid" id="overview">
       <div className="persol-v2-intro-overlay">
         <div className="persol-v2-title-copy">
-          <h1 id="project-title">PERSOL <em>AI Interview</em></h1>
+          <h1 id="project-title">等身大のAIバディと一緒に進める、対話型面接サービス</h1>
           <p className="persol-v2-project-subtitle">
-            <strong>等身大のAIバディと一緒に進める、対話型面接サービス</strong>
+            <strong>PERSOL AI Interview</strong>
           </p>
         </div>
         <div className="v2-project-tags v2-project-intro-overlay-tags" aria-hidden="true">

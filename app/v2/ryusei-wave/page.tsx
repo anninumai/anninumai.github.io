@@ -13,9 +13,9 @@ export default function RyuseiWaveV2() {
   return <ExperimentCaseV2
     className="ryusei-wave-v2"
     current="/v2/ryusei-wave"
-    title={<h1 id="project-title">東急 玉川髙島屋S・C LED VISION CUBE インスタレーション</h1>}
+    title={<h1 id="project-title">玉川髙島屋S・Cで上映した、星にも魚の群れにも見える波</h1>}
     titleLabel="東急 玉川髙島屋S・C LED VISION CUBE インスタレーション"
-    subtitle="星にも、魚の群れにも見える波。"
+    subtitle="Ryusei Wave"
     summary={"点の集まりが、空の星にも海を泳ぐ魚の群れにも見える映像を制作。\n玉川髙島屋S・Cの3連LEDキューブにて展示上映。"}
     role={['企画／体験設計', 'インタラクションデザイン', 'モーションデザイン', '空間インスタレーション', '自然']}
     period="2025.08"

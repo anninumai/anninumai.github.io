@@ -76,12 +76,11 @@ export default function LensV2() {
             eager
           />
           <ProjectIntroV2
-            title={<h1 id="project-title">Lens — <strong>Memory Maker</strong></h1>}
-            subtitle="存在しない人生の記憶をデザインしてくれるサービス"
+            title={<h1 id="project-title">存在しない人生の記憶をデザインしてくれるサービス</h1>}
+            subtitle="Lens — Memory Maker"
             summary={"存在しない人生の情景を、本人の記憶として成立させるサービスプロトタイプ。\nShibuya QWS Challenge第22期に採択され、2種のプロトタイプを制作・検証した。"}
             role={['サービスデザイン', 'UX・UIデザイン', '感性デザイン', 'AI', '記憶']}
-            periodLabel="採択プログラム"
-            period="QWSチャレンジ第22期"
+            period="2025.02–04"
             tools={['Figma', 'Claude Code', 'Generative Image', 'Prototype']}
             team="Project Lens"
             credits={[

@@ -121,7 +121,7 @@
   margin:0;
   color:inherit;
   font-family:var(--sans);
-  font-size:clamp(25px,2.95vw,57px);
+  font-size:clamp(19px,2.1vw,40px);
   font-weight:500;
   line-height:1.25;
   letter-spacing:.025em;
@@ -224,7 +224,7 @@
     grid-template-columns:minmax(0,1fr);
     gap:22px;
   }
-  .v2-site main:has(#project-title) > .hero #project-title {font-size:clamp(15px,4vw,23px)}
+  .v2-site main:has(#project-title) > .hero #project-title {font-size:clamp(13px,3.4vw,19px)}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {margin-top:12px;font-size:calc(12 * var(--v2-px, 1px));line-height:1.7;white-space:normal}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div {padding-block:3px}
 }
@@ -236,14 +236,14 @@
    Override it only where copy is placed over a photograph. */
 .v2-site main:has(#project-title) > .hero :is(h1,h2,h3,h4,p,a,span,dt,dd,li,button,summary,figcaption,strong,em,label) {color:#fff!important}
 .v2-site main:has(#project-title) > .hero #project-title {
-  font-size:clamp(25px,2.95vw,57px)!important;
+  font-size:clamp(19px,2.1vw,40px)!important;
   line-height:1.25!important;
   letter-spacing:.025em!important;
 }
 .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) dt {color:rgba(255,255,255,.72)!important}
 .v2-site :has(> main .hero #project-title) > .v2-shared-header a {color:#fff!important}
 @media(max-width:760px) {
-  .v2-site main:has(#project-title) > .hero #project-title {font-size:clamp(15px,4vw,23px)!important}
+  .v2-site main:has(#project-title) > .hero #project-title {font-size:clamp(13px,3.4vw,19px)!important}
 }
 
 .v2-site main:has(#project-title) > .hero .v2-project-links {
@@ -287,11 +287,11 @@
   .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-overlay,.persol-v2-intro-overlay) {position:absolute;z-index:2;left:var(--gutter);right:var(--gutter);bottom:calc(100% - 100svh + 28px);display:flex;flex-direction:column;gap:16px}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:first-of-type {display:none}
   .v2-site main:has(#project-title) > .hero.wrap {background:#fff}
-  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {font-size:calc(10.5 * var(--v2-px, 1px))!important;color:#1a1a1a!important}
-  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) :is(span,p) {color:#1a1a1a!important}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) {font-size:calc(10.5 * var(--v2-px, 1px))!important;color:#000!important}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-intro-summary,.persol-v2-summary) :is(span,p) {color:#000!important}
   .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) dt {font-size:calc(9.5 * var(--v2-px, 1px))!important;color:rgb(0 0 0 / .55)!important}
-  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) dd {font-size:calc(9.5 * var(--v2-px, 1px))!important;color:#1a1a1a!important}
-  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) :is(span,a,button) {color:#1a1a1a!important}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) dd {font-size:calc(9.5 * var(--v2-px, 1px))!important;color:#000!important}
+  .v2-site main:has(#project-title) > .hero :is(.v2-project-facts,.persol-v2-project-facts) > div:not(:first-of-type) :is(span,a,button) {color:#000!important}
   .v2-site main:has(#project-title) > .hero .beginning-overview {display:contents}
   .v2-site main:has(#project-title) .body-copy {font-size:calc(10.5 * var(--v2-px, 1px))!important}
 }

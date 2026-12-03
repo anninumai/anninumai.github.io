@@ -81,8 +81,8 @@ export default function KnittedDisplayV2() {
             />
           </figure>
           <ProjectIntroV2
-            title={<h1 id="project-title">Knitted <em>Display</em></h1>}
-            subtitle="情報の手触りを感じられる、柔らかなディスプレイ"
+            title={<h1 id="project-title">情報の手触りを感じられる、柔らかなディスプレイ</h1>}
+            subtitle="Knitted Display"
             summary={"編み目を画素として扱うsoft displayのプロトタイプ。暮らしのなかの柔らかな素材そのものが\n変化し、情報や気配を伝えるインターフェースとして提案した。暮らしの思想にて展示。"}
             role={['マテリアルデザイン', 'インタラクションデザイン', '企画／体験設計', '編み物', '住まい・暮らし']}
             period="2026.07.25–08.01"

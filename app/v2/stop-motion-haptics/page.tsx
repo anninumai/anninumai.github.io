@@ -57,10 +57,11 @@ export default function StopMotionHaptics() {
             <Photo name="hero" priority />
           </div>
           <ProjectIntroV2
-            title={<h1 id="project-title">Stop Motion <em>Haptics</em></h1>}
-            subtitle="ありえない変形に、手触りを。"
+            title={<h1 id="project-title">ストップモーションとピンアレイを組み合わせた触覚コンテンツ</h1>}
+            subtitle="Stop Motion Haptics"
             summary={"ストップモーションと触覚を組み合わせ、身近なものに触れる遊びを通じて普段は\n意識しない身体感覚に目を向けるコンテンツを制作した。東京大学制作展2026出展。"}
             role={['企画／体験設計', 'インタラクションデザイン', 'ハプティクス／触覚', 'ストップモーション']}
+            period="2026"
             tools={['コマ撮り', '3Dプリント']}
             team="4名共同制作"
             credits={[

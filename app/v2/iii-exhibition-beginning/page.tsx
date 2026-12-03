@@ -36,8 +36,8 @@ export default function ExhibitionBeginning() {
         </figure>
         <div className="beginning-overview">
           <ProjectIntroV2
-            title={<h1 id="project-title">東京大学制作展2026 Beginning「たゆたう」</h1>}
-            subtitle="キービジュアル制作"
+            title={<h1 id="project-title">東京大学制作展2026 Beginningのキービジュアル</h1>}
+            subtitle="たゆたう"
             summary={"東京大学制作展2026 Beginning「たゆたう」のキービジュアルを制作した。\n赤と緑、2つのビジュアルをデザインした。"}
             role={['VIデザイン']}
             tools={[]}

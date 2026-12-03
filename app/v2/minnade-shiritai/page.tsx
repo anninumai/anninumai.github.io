@@ -36,8 +36,8 @@ export default function MinnadeShiritai() {
         </figure>
         <div className="biodiversity-overview">
           <ProjectIntroV2
-            title={<h1 id="project-title">電通SDGs児童書 グランドデザイン</h1>}
-            subtitle="インフォグラフィック／レイアウトデザイン"
+            title={<h1 id="project-title">生物多様性を伝える児童書のインフォグラフィックとレイアウト</h1>}
+            subtitle="みんなで知りたい｜電通SDGs児童書"
             summary={"電通SDGsの児童書シリーズ『みんなで知りたい』で、生物多様性を扱う巻のインフォグラフィックとレイアウトを設計した。"}
             role={['エディトリアル', 'ビジュアルデザイン', '自然']}
             tools={['Illustrator', 'Photoshop', 'InDesign']}

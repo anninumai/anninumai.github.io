@@ -77,8 +77,8 @@ export default function XCoutureV2() {
             </video>
           </figure>
           <ProjectIntroV2
-            title={<h1 id="project-title">X <em>couture</em> RAKUTEN FASHION WEEK 2022</h1>}
-            subtitle="デジタルとフィジカルを横断し、ファッションの新しい可能性をひらくプロジェクト"
+            title={<h1 id="project-title">デジタルとフィジカルを横断し、ファッションの新しい可能性をひらくプロジェクト</h1>}
+            subtitle="X couture"
             summary="購入者の写真に3Dドレスを合成する、デジタルファッションの制作プロジェクト。"
             role={['制作進行', 'PM', '3Dデザイン', 'ファッションテック']}
             period="2021.11–2022.02"
