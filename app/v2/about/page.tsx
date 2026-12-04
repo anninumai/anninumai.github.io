@@ -8,7 +8,7 @@ export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
   title: 'annin | Aino Kishimoto',
-  description: '岸本あいののプロフィール、経歴、展示・受賞歴。',
+  description: '岸本安維乃のプロフィール、経歴、展示・受賞歴。',
 };
 
 const experience = [
@@ -17,18 +17,21 @@ const experience = [
   { year: '2021', title: 'Communication Design Internship', detail: 'Landor Tokyo', logo: '/assets/about/landor.webp', href: 'https://landor.com/ja/' },
 ];
 
-const recognition = [
-  { year: '2026', title: '電通テクノロジーとアイデアの学校', detail: 'Silver Award', href: 'https://www.career.dentsu.jp/intern/technology/2026/' },
-  { year: '2025', title: 'Lens — Memory Maker', detail: 'SHIBUYA QWS 第22期採択', href: '/v2/lens' },
-  { year: '2022', title: 'Focus on', detail: 'キャンパスベンチャーグランプリ大阪 最優秀賞', href: '/v2/focus-on' },
+const awardsExhibitions = [
+  { year: '2026', title: '東京大学制作展2026 出展', detail: 'Stop Motion Haptics', href: '/v2/stop-motion-haptics' },
+  { year: '2026', title: '電通テクノロジーとアイデアの学校 銀賞', detail: '865 15', href: 'https://www.career.dentsu.jp/intern/technology/2026/' },
+  { year: '2026', title: 'んあむぃむぉにょ展「暮らしの思想」出展', detail: 'Knitted Display', href: '/v2/knitted-display' },
+  { year: '2025', title: 'SHIBUYA QWS Challenge 第22期 採択', detail: 'Lens — Memory Maker', href: '/v2/lens' },
+  { year: '2025', title: '電通グループ統合レポート2025 掲載', detail: '電通SDGs児童書 グランドデザイン', href: '/v2/minnade-shiritai' },
+  { year: '2025', title: '玉川髙島屋S・C LED VISION CUBE 上映', detail: 'Ryusei Wave', href: '/v2/ryusei-wave' },
+  { year: '2022', title: 'Rakuten Fashion Week TOKYO 2022 A/W 発表', detail: 'X couture', href: '/v2/x-couture' },
+  { year: '2022', title: 'キャンパスベンチャーグランプリ大阪 最優秀賞', detail: 'Focus on', href: '/v2/focus-on' },
 ];
 
-const exhibitions = [
-  { year: '2026', title: 'OCTOMORPH', detail: 'メディア芸術祭アフターイベント｜渋谷サクラステージ 4F・404 Not Found', href: '/v2/octomorph' },
-  { year: '2026', title: 'Knitted VJ System', detail: '攻殻機動隊展 Ghost and the Shell × TOKYO NODE', href: '/v2/knitted-vj-system' },
-  { year: '2026', title: 'Knitted Display', detail: 'んあむぃむぉにょ展「暮らしの思想」', href: '/v2/knitted-display' },
-  { year: '2025', title: 'Ryusei Wave', detail: '玉川髙島屋S・C', href: '/v2/ryusei-wave' },
-  { year: '2022', title: 'X couture', detail: 'Rakuten Fashion Week TOKYO 2022 A/W', href: '/v2/x-couture' },
+const events = [
+  { year: '2026', title: 'Knitted VJ System', detail: 'audio-visual performance ｜ TOKYO NODE『攻殻機動隊展』', href: '/v2/knitted-vj-system' },
+  { year: '2026', title: 'OCTOMORPH', detail: 'VJ ｜ 文化庁メディア芸術祭アフターイベント・渋谷サクラステージ 4F・404 Not Found', href: '/v2/octomorph' },
+  { year: '2025', title: 'U Night', detail: 'VJ ｜ 渋谷・宮下パーク or' },
 ];
 
 type Entry = { year: string; title: string; detail: string; href?: string; logo?: string };
@@ -39,7 +42,6 @@ function RecordList({ items }: { items: Entry[] }) {
       <span className="about-v2-record-year">{item.year}</span>
       {item.logo && <Image className="about-v2-record-logo" src={item.logo} alt="" width={48} height={48} unoptimized />}
       <span className="about-v2-record-description"><strong>{item.title}</strong><small>{item.detail}</small></span>
-      <span className="about-v2-record-arrow" aria-hidden="true">{item.href ? '↗' : ''}</span>
     </>;
     const external = item.href?.startsWith('http');
     return item.href
@@ -56,17 +58,21 @@ export default function AboutV2Page() {
       <section className="about-v2-records wrap" aria-label="経歴と活動" tabIndex={0}>
         <AboutGesture />
         <div className="about-v2-record-grid">
+          <div className="about-v2-profile-name">
+            <p className="about-v2-profile-name-text">岸本安維乃 <span className="about-v2-profile-name-en">Aino Kishimoto</span></p>
+            <p className="about-v2-profile-roles">サービスデザイン / 企画・体験設計 / オーディオビジュアル</p>
+          </div>
           <section className="about-v2-experience">
             <h2>Experience</h2>
             <RecordList items={experience} />
           </section>
           <section>
-            <h2>Awards / Selected</h2>
-            <RecordList items={recognition} />
+            <h2>Awards / Exhibitions</h2>
+            <RecordList items={awardsExhibitions} />
           </section>
           <section>
-            <h2>Exhibitions / Performance</h2>
-            <RecordList items={exhibitions} />
+            <h2>Events</h2>
+            <RecordList items={events} />
           </section>
           <section>
             <h2>Education</h2>
