@@ -205,12 +205,11 @@
 }
 
 .lens-v2-inspiration {
+  grid-column: 1 / -1;
   display: grid;
-  grid-template-columns: calc(150 * var(--v2-px, 1px)) 1fr;
-  gap: calc(20 * var(--v2-px, 1px)) calc(35 * var(--v2-px, 1px));
-  margin-top: calc(65 * var(--v2-px, 1px));
+  grid-template-columns: minmax(calc(150 * var(--v2-px, 1px)), .85fr) minmax(0, 3.15fr);
+  gap: 0 clamp(calc(36 * var(--v2-px, 1px)), 5vw, calc(88 * var(--v2-px, 1px)));
   padding-block: calc(30 * var(--v2-px, 1px));
-  border-block: 1px solid var(--border);
 }
 
 .lens-v2-inspiration > span {
@@ -220,17 +219,15 @@
 
 .lens-v2-inspiration p {
   max-width: calc(820 * var(--v2-px, 1px));
-  font-size: calc(16 * var(--v2-px, 1px));
-  line-height: 2.1;
+  margin-top: 0;
 }
 
 .lens-v2-inspiration a {
-  grid-column: 2;
-  display: inline-flex;
+  margin-top: calc(12 * var(--v2-px, 1px));
+  display: flex;
   align-items: center;
   min-height: calc(44 * var(--v2-px, 1px));
   width: fit-content;
-  font-size: calc(13 * var(--v2-px, 1px));
   text-decoration: underline;
   text-underline-offset: calc(5 * var(--v2-px, 1px));
 }
@@ -389,12 +386,11 @@
 
   .lens-v2-inspiration {
     display: block;
-    margin-top: calc(45 * var(--v2-px, 1px));
+    margin-top: 0;
   }
 
   .lens-v2-inspiration p {
     margin-top: calc(17 * var(--v2-px, 1px));
-    font-size: calc(15 * var(--v2-px, 1px));
   }
 
   .lens-v2-inspiration a {
@@ -428,13 +424,36 @@
 /* Section spacing unification: 96px / 56px */
 .lens-v2-abstract,
 .lens-v2-mechanism,
-.lens-v2-outcome {
+.lens-v2-outcome,
+.lens-v2-references {
   padding-block: calc(96 * var(--v2-px, 1px));
 }
 @media (max-width: 760px) {
   .lens-v2-abstract,
   .lens-v2-mechanism,
-  .lens-v2-outcome {
+  .lens-v2-outcome,
+  .lens-v2-references {
     padding-block: calc(56 * var(--v2-px, 1px));
+  }
+}
+
+.lens-v2-reference-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* ISSUE section: same treatment as text+media sections (globals compact rule) */
+.lens-v2-issue {
+  padding-block: calc(64 * var(--v2-px, 1px)) !important;
+}
+.lens-v2-issue .lens-v2-image {
+  max-width: calc(672 * var(--v2-px, 1px)) !important;
+  margin-inline: 0 !important;
+  margin-top: calc(24 * var(--v2-px, 1px)) !important;
+}
+@media (max-width: 760px) {
+  .lens-v2-issue {
+    padding-block: calc(40 * var(--v2-px, 1px)) !important;
   }
 }

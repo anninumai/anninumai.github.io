@@ -35,6 +35,9 @@ function LensImage({
     '1': { width: 2048, height: 576 },
     '2': { width: 7680, height: 4320 },
     '4': { width: 2048, height: 1152 },
+    'issue-access': { width: 2048, height: 1152 },
+    'app-usage': { width: 1024, height: 576 },
+    'interface-mechanisms': { width: 5476, height: 3100 },
   };
   const { width, height } = dimensions[id];
 
@@ -100,57 +103,64 @@ export default function LensV2() {
           </div>
         </section>
 
-        <section className="wrap section-grid lens-v2-mechanism" id="mechanism">
-          <Label n="02">INTERFACE</Label>
+        <section className="wrap section-grid lens-v2-issue" id="issue">
+          <Label n="02">ISSUE</Label>
           <div>
-            <p className="lens-v2-kicker">HOW THE MEMORY IS FORMED</p>
+            <LensImage
+              id="issue-access"
+              alt="心の傷や身体の制約によって、体験そのものが届かない人がいるという課題を示す資料"
+            />
+          </div>
+        </section>
+
+        <section className="wrap section-grid lens-v2-mechanism" id="mechanism">
+          <Label n="03">INTERFACE / HOW THE MEMORY IS FORMED</Label>
+          <div>
             <p className="body-copy lens-v2-section-intro">
               生成された情景の記憶としての実在感を高め、自分自身の経験として知覚させるために、インターフェースには二つの仕組みを用いた。
             </p>
 
-            <ol className="lens-v2-principles">
-              <li>
-                <span>01</span>
-                <h3>写真アルバムのメンタルモデル</h3>
-                <p>
-                  写真アルバムの経験した出来事を記憶として残すメンタルモデルによって、提示された情景をすでに起きた「自分の記録」として受け取らせる。
-                </p>
-              </li>
-              <li>
-                <span>02</span>
-                <h3>描かれていない物語の補完</h3>
-                <p>
-                  断片的な写真と日記から、描かれていない前後の出来事を本人に想像させる。
-                </p>
-              </li>
-            </ol>
-
-            <p className="lens-v2-statement">
-              本人が余白を補完することで、自分だけの記憶として情景を立ち上げる設計である。
-            </p>
-
             <LensImage
-              id="1"
-              alt="Lensの写真日記、アルバム、行動提案のUI"
+              id="interface-mechanisms"
+              alt="記憶を成立させる二つの仕組み。写真アルバムのメンタルモデルと、描かれていない物語の補完"
             />
 
-            <aside className="lens-v2-inspiration">
-              <span className="eyebrow">INSPIRATION</span>
-              <p>
-                『カイバ』に描かれる、記憶をデータとして保存し、売買できる世界観に着想を得た。作中では、記憶は円錐形のデータチップに保存され、頭部に差し込むことで、その人の記憶として働く。Lensでは、外部から与えられた情景が自分の記憶として働くという仕組みを、まだ選んでいない人生の記憶を生成し、受け取る体験へ置き換えた。
-              </p>
-              <a href="https://www.bunka.go.jp/j-mediaarts-festival/award/single/kaiba/index.html" target="_blank" rel="noopener noreferrer">『カイバ』作品情報 ↗</a>
-            </aside>
+            <LensImage
+              id="app-usage"
+              alt="Lensのアプリ利用イメージ。ホーム画面と写真詳細画面"
+            />
+
           </div>
+
+          <aside className="lens-v2-inspiration">
+            <span className="eyebrow">INSPIRATION</span>
+            <p className="body-copy">
+              『カイバ』に描かれる、記憶をデータとして保存し、売買できる世界観に着想を得た。作中では、記憶は円錐形のデータチップに保存され、頭部に差し込むことで、その人の記憶として働く。Lensでは、外部から与えられた情景が自分の記憶として働くという仕組みを、まだ選んでいない人生の記憶を生成し、受け取る体験へ置き換えた。
+              <a href="https://www.bunka.go.jp/j-mediaarts-festival/award/single/kaiba/index.html" target="_blank" rel="noopener noreferrer">『カイバ』作品情報 ↗</a>
+            </p>
+          </aside>
         </section>
 
         <section className="wrap section-grid lens-v2-outcome" id="outcome">
-          <Label n="03">PROTOTYPE</Label>
+          <Label n="04">PROTOTYPE</Label>
           <div>
             <LensImage
               id="4"
               alt="QWSチャレンジ期間に行った二つのプロトタイプとフィードバックの記録"
             />
+          </div>
+        </section>
+
+        <section className="wrap section-grid lens-v2-references" id="references">
+          <Label n="05">REFERENCES</Label>
+          <div>
+            <p className="body-copy">
+              「あった気がする」という感覚については、先行研究がある。Wadeら（2002）は、被験者本人の子ども時代の写真を合成して、実際にはなかった気球体験の写真を見せたところ、参加者の半数がその体験を自分の記憶として語り出した。MIT Media Labの研究「Synthetic Human Memories」（CHI 2025、Best Paper）では、AIで編集した画像を見せると誤った記憶が対照群の約1.7倍に増えることが示され、本人のトラウマに結びついた記憶を少しずつ書き換える、治療への応用も議論されている。
+            </p>
+            <p className="lens-v2-reference-links">
+              <a className="lens-v2-source-link" href="https://onlineacademiccommunity.uvic.ca/lindsaylab/wp-content/uploads/sites/4861/2020/07/WadeGarryReadLindsay2002.pdf" target="_blank" rel="noopener noreferrer">Wade, K. A., Garry, M., Read, J. D., &amp; Lindsay, D. S. (2002). A picture is worth a thousand lies: Using false photographs to create false childhood memories. Psychonomic Bulletin &amp; Review. ↗</a>
+              <a className="lens-v2-source-link" href="https://www-prod.media.mit.edu/publications/synthetic-human-memories/" target="_blank" rel="noopener noreferrer">Pataranutaporn, P., Archiwaranguprok, C., Chan, S. W. T., Loftus, E., &amp; Maes, P. (2025). Synthetic Human Memories. CHI 2025 / MIT Media Lab. ↗</a>
+            </p>
           </div>
         </section>
 
