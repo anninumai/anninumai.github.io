@@ -19,7 +19,7 @@ const experience = [
 
 const awardsExhibitions = [
   { year: '2026', title: '東京大学制作展2026 出展', detail: 'Stop Motion Haptics', href: '/v2/stop-motion-haptics' },
-  { year: '2026', title: '電通テクノロジーとアイデアの学校 銀賞', detail: '865 15', href: 'https://www.career.dentsu.jp/intern/technology/2026/' },
+  { year: '2026', title: '電通テクノロジーとアイデアの学校 銀賞', detail: '受賞企画「865 15」', href: 'https://www.career.dentsu.jp/intern/technology/2026/' },
   { year: '2026', title: 'んあむぃむぉにょ展「暮らしの思想」出展', detail: 'Knitted Display', href: '/v2/knitted-display' },
   { year: '2025', title: 'SHIBUYA QWS Challenge 第22期 採択', detail: 'Lens — Memory Maker', href: '/v2/lens' },
   { year: '2025', title: '電通グループ統合レポート2025 掲載', detail: '電通SDGs児童書 グランドデザイン', href: '/v2/minnade-shiritai' },
@@ -60,7 +60,7 @@ export default function AboutV2Page() {
         <div className="about-v2-record-grid">
           <div className="about-v2-profile-name">
             <p className="about-v2-profile-name-text">岸本安維乃 <span className="about-v2-profile-name-en">Aino Kishimoto</span></p>
-            <p className="about-v2-profile-roles">サービスデザイン / 企画・体験設計 / オーディオビジュアル</p>
+            <p className="about-v2-profile-roles">UXリサーチ・インタラクションデザイン</p>
           </div>
           <section className="about-v2-experience">
             <h2>Experience</h2>
