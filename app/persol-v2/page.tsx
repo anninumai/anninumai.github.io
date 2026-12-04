@@ -21,6 +21,7 @@ const base = '/assets/persol/';
 const sizes: Record<string, number[]> = {
   ...plateSizes,
   'interviewer-hypotheses.webp': [1918, 1008],
+  'journey-map.webp': [2410, 1800],
 };
 
 function Label({ children }: { n: string; children: ReactNode }) {
@@ -80,6 +81,10 @@ export default function PersolV2() {
             <p className="body-copy">
               面接という場面には、適度な緊張感や企業らしさと、候補者が自分らしく臨めることの双方が求められる。AIが面接を行うサービスが広がりはじめるなかで、その双方を支えるインタラクション設計は、まだ確立されていない。本プロジェクトでは、パーソルと連携し、AIがキャリアバディとして寄り添う対話型面接サービスを開発した。2024年5月から2026年3月まで面接画面のデザインリードを務め、リサーチ、仮説設計、キャラクターのインタラクション設計、UIとアクセシビリティの設計、提案とレビューの主導を担った。人とAIの関係性やキャラクターへの愛着・安心感に関する学術研究と先行事例を調査し、仮説とアイデアの提案、議論、フィードバックによる練り直しのサイクルを繰り返して、画面とキャラクターのインタラクションへ落とし込んだ。
             </p>
+            <Photo
+              name="journey-map.webp"
+              alt="オンボーディングから内定までのカスタマージャーニーに、感情の変化と対応する画面を並べた感情マップ"
+            />
           </div>
         </section>
 
