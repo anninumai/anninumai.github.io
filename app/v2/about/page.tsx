@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 const experience = [
   { year: '2023–2026', title: 'UX/UI Research & Design', detail: 'STUDIO HOLIDAY', logo: '/assets/about/studio-holiday.webp', href: 'https://studioholiday.jp/' },
   { year: '2021–2022', title: 'UX/UI Design Internship', detail: 'SEESAW', logo: '/assets/about/seesaw.webp', href: 'https://seesaw-design.co.jp/' },
-  { year: '2021', title: 'Communication Design Internship', detail: 'Landor Tokyo', logo: '/assets/about/landor.webp', href: 'https://landor.com/ja/' },
+  { year: '2021', title: 'Communication Design Internship', detail: 'Landor Tokyo（WPP）', logo: '/assets/about/landor.webp', href: 'https://landor.com/ja/' },
 ];
 
 const awardsExhibitions = [
