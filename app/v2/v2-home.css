@@ -81,6 +81,11 @@ html:has(.v2-index) {
   object-position: center 87%;
 }
 
+/* Focus on: anchor the TOP crop to the left so the title and characters stay in frame. */
+#project-focus-on .v2-project-visual img {
+  object-position: left center;
+}
+
 /* Knitted VJ's hero photo is stored sideways; the detail page corrects it
    with the same rotated SVG. On TOP the SVG fills the whole card (its
    slice fit crops like object-fit: cover). */

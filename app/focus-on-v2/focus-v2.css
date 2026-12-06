@@ -56,6 +56,11 @@
   margin-top: calc(25 * var(--v2-px, 1px));
 }
 
+/* Hero crop: anchor to the left so the title and characters stay in frame. */
+.focus-v2-case .focus-v2-hero-image img {
+  object-position: left center;
+}
+
 .focus-v2-overview {
   padding-block: calc(95 * var(--v2-px, 1px)) calc(72 * var(--v2-px, 1px));
 }
