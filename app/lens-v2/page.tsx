@@ -105,7 +105,7 @@ export default function LensV2() {
           <Label n="01">ABSTRACT</Label>
           <div>
             <p className="body-copy">
-              生成AIによって、存在しない情景を写真のように作れるようになった。この仕組みで作った情景を、情報ではなく「記憶」として届けたら、まだ選んでいない人生を自分のこととして感じられるのではないか。本プロジェクトでは、存在しない人生の情景を本人の記憶として成立させるサービスプロトタイプを制作した。生成した情景を、写真と日記による記憶の形で届ける方法をとり、QWSチャレンジ第22期に採択され、2つのプロトタイプを制作、約10人に体験してもらった。画像だけでは自分の記憶として受け取りにくいという反応が得られた一方で、自分であり自分でないというずれが、現在の自分から距離を取り、別の可能性を客観視する入口になる可能性が見えた。展示では、東京大学の畑田教授からもフィードバックを受けた。
+              生成AIによって、存在しない情景を写真のように作れるようになった。この仕組みで作った情景を、情報ではなく「記憶」として届けたら、まだ選んでいない人生を自分のこととして感じられるのではないか。本プロジェクトでは、存在しない人生の情景を本人の記憶として成立させるサービスプロトタイプを制作した。生成した情景を、写真と日記による記憶の形で届ける方法をとり、QWSチャレンジ第22期に採択され、2つのプロトタイプを制作、約10人に体験してもらった。画像だけでは自分の記憶として受け取りにくいという反応が得られた一方で、自分であり自分でないというずれが、現在の自分から距離を取り、別の可能性を客観視する入口になる可能性が見えた。体験設計については、東京大学の畑田教授からもフィードバックを受けた。
             </p>
           </div>
         </section>
@@ -117,6 +117,10 @@ export default function LensV2() {
               id="issue-access"
               alt="心の傷や身体の制約によって、体験そのものが届かない人がいるという課題を示す資料"
             />
+            <p className="lens-v2-reference-links">
+              <a className="lens-v2-source-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4169235/" target="_blank" rel="noopener noreferrer">Kawakami, N., et al. &amp; The World Mental Health Survey Japan. ↗</a>
+              <a className="lens-v2-source-link" href="https://www.fukushi.metro.tokyo.lg.jp/kiban/chosa_tokei/zenbun/heisei25/25gaiyo" target="_blank" rel="noopener noreferrer">東京都福祉保健局「平成25年度 東京都福祉保健基礎調査『障害者の生活実態』」↗</a>
+            </p>
           </div>
         </section>
 
