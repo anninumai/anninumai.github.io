@@ -95,8 +95,8 @@ export default function LensV2() {
             team="Project Lens"
             credits={[
               { label: 'プロジェクト', value: 'Project Lens' },
-              { label: 'ディレクション・リサーチ・コンセプト・体験設計', value: 'Aino Kishimoto' },
-              { label: 'システム実装・生成AIチューニング・アーキテクチャ設計', value: 'Shuhey Koyama' },
+              { label: 'ディレクション・体験設計', value: 'Aino Kishimoto' },
+              { label: '設計・実装', value: 'Shuhey Koyama' },
               { label: '採択プログラム', value: 'QWSチャレンジ第22期' },
             ]}
           />
