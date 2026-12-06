@@ -38,6 +38,13 @@ function LensImage({
     'issue-access': { width: 2048, height: 1152 },
     'app-usage': { width: 1024, height: 576 },
     'interface-mechanisms': { width: 5476, height: 3100 },
+    'exhibition-1': { width: 2000, height: 1333 },
+    'exhibition-2': { width: 2000, height: 1333 },
+    'exhibition-3': { width: 2000, height: 1333 },
+    'exhibition-4': { width: 2000, height: 1333 },
+    'exhibition-5': { width: 2000, height: 1333 },
+    'exhibition-6': { width: 2000, height: 1333 },
+    'exhibition-7': { width: 2000, height: 1333 },
   };
   const { width, height } = dimensions[id];
 
@@ -98,7 +105,7 @@ export default function LensV2() {
           <Label n="01">ABSTRACT</Label>
           <div>
             <p className="body-copy">
-              生成AIによって、存在しない情景を写真のように作れるようになった。この仕組みで作った情景を、情報ではなく「記憶」として届けたら、まだ選んでいない人生を自分のこととして感じられるのではないか。本プロジェクトでは、存在しない人生の情景を本人の記憶として成立させるサービスプロトタイプを制作した。生成した情景を、写真と日記による記憶の形で届ける方法をとり、QWSチャレンジ第22期に採択され、2つのプロトタイプを制作、約10人に体験してもらった。画像だけでは自分の記憶として受け取りにくいという反応が得られた一方で、自分であり自分でないというずれが、現在の自分から距離を取り、別の可能性を客観視する入口になる可能性が見えた。
+              生成AIによって、存在しない情景を写真のように作れるようになった。この仕組みで作った情景を、情報ではなく「記憶」として届けたら、まだ選んでいない人生を自分のこととして感じられるのではないか。本プロジェクトでは、存在しない人生の情景を本人の記憶として成立させるサービスプロトタイプを制作した。生成した情景を、写真と日記による記憶の形で届ける方法をとり、QWSチャレンジ第22期に採択され、2つのプロトタイプを制作、約10人に体験してもらった。画像だけでは自分の記憶として受け取りにくいという反応が得られた一方で、自分であり自分でないというずれが、現在の自分から距離を取り、別の可能性を客観視する入口になる可能性が見えた。展示では、東京大学の畑田教授からもフィードバックを受けた。
             </p>
           </div>
         </section>
@@ -141,16 +148,6 @@ export default function LensV2() {
           </aside>
         </section>
 
-        <section className="wrap section-grid lens-v2-outcome" id="outcome">
-          <Label n="04">PROTOTYPE</Label>
-          <div>
-            <LensImage
-              id="4"
-              alt="QWSチャレンジ期間に行った二つのプロトタイプとフィードバックの記録"
-            />
-          </div>
-        </section>
-
         <section className="wrap section-grid lens-v2-references" id="references">
           <Label n="05">REFERENCES</Label>
           <div>
@@ -161,6 +158,40 @@ export default function LensV2() {
               <a className="lens-v2-source-link" href="https://onlineacademiccommunity.uvic.ca/lindsaylab/wp-content/uploads/sites/4861/2020/07/WadeGarryReadLindsay2002.pdf" target="_blank" rel="noopener noreferrer">Wade, K. A., Garry, M., Read, J. D., &amp; Lindsay, D. S. (2002). A picture is worth a thousand lies: Using false photographs to create false childhood memories. Psychonomic Bulletin &amp; Review. ↗</a>
               <a className="lens-v2-source-link" href="https://www-prod.media.mit.edu/publications/synthetic-human-memories/" target="_blank" rel="noopener noreferrer">Pataranutaporn, P., Archiwaranguprok, C., Chan, S. W. T., Loftus, E., &amp; Maes, P. (2025). Synthetic Human Memories. CHI 2025 / MIT Media Lab. ↗</a>
             </p>
+          </div>
+        </section>
+
+        <section className="wrap section-grid lens-v2-gallery" id="gallery">
+          <div className="section-label" aria-hidden="true" />
+          <div>
+            <LensImage
+              id="exhibition-3"
+              alt="Lensの展示パネルと、プロトタイプを操作する来場者"
+            />
+            <LensImage
+              id="exhibition-1"
+              alt="Lensのアプリを操作する来場者の手元"
+            />
+            <LensImage
+              id="exhibition-7"
+              alt="来場者の感想が書かれた付箋"
+            />
+            <LensImage
+              id="exhibition-4"
+              alt="付箋の貼られたLensの展示パネル"
+            />
+            <LensImage
+              id="exhibition-6"
+              alt="糸を張って自分のタイプを表す参加型のボード"
+            />
+            <LensImage
+              id="exhibition-2"
+              alt="展示パネルを読む来場者"
+            />
+            <LensImage
+              id="exhibition-5"
+              alt="ブースでプロトタイプを体験する来場者"
+            />
           </div>
         </section>
 
