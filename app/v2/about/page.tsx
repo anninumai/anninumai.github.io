@@ -18,6 +18,7 @@ const experience = [
 ];
 
 const awardsExhibitions = [
+  { year: '2026', title: 'Haptic Design School & Hackathon 2026 採択', detail: 'Loftwork × 慶應義塾大学大学院メディアデザイン研究科（KMD）' },
   { year: '2026', title: '東京大学制作展2026 出展', detail: 'Stop Motion Haptics', href: '/v2/stop-motion-haptics' },
   { year: '2026', title: '電通テクノロジーとアイデアの学校 銀賞', detail: '受賞企画「865 15」', href: 'https://www.career.dentsu.jp/intern/technology/2026/' },
   { year: '2026', title: 'んあむぃむぉにょ展「暮らしの思想」出展', detail: 'Knitted Display', href: '/v2/knitted-display' },
