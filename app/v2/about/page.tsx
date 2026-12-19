@@ -7,7 +7,7 @@ import './about-v2.css';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'annin｜岸本安維乃 Aino Kishimoto — About',
+  title: 'annin・Aino Kishimoto | 岸本安維乃',
   description: '岸本安維乃（annin / Aino Kishimoto）のプロフィール、経歴、展示・受賞歴。キャンパスベンチャーグランプリ大阪最優秀賞、電通テクノロジーとアイデアの学校銀賞、Rakuten Fashion Week TOKYO 2022 A/W発表、東京大学制作展2026出展。',
 };
 
@@ -61,7 +61,7 @@ export default function AboutV2Page() {
         <div className="about-v2-record-grid">
           <div className="about-v2-profile-name">
             <p className="about-v2-profile-name-text">岸本安維乃 <span className="about-v2-profile-name-en">Aino Kishimoto</span></p>
-            <p className="about-v2-profile-roles">UXリサーチ・インタラクションデザイン</p>
+            <p className="about-v2-profile-roles">UXプランニング・インタラクションデザイン</p>
           </div>
           <section className="about-v2-experience">
             <h2>Experience</h2>
