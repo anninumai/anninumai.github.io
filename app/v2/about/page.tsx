@@ -7,8 +7,8 @@ import './about-v2.css';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'annin | Aino Kishimoto',
-  description: '岸本安維乃のプロフィール、経歴、展示・受賞歴。',
+  title: 'annin｜岸本安維乃 Aino Kishimoto — About',
+  description: '岸本安維乃（annin / Aino Kishimoto）のプロフィール、経歴、展示・受賞歴。キャンパスベンチャーグランプリ大阪最優秀賞、電通テクノロジーとアイデアの学校銀賞、Rakuten Fashion Week TOKYO 2022 A/W発表、東京大学制作展2026出展。',
 };
 
 const experience = [
