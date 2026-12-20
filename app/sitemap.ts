@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { playgroundEntries } from './v2/playground/entries';
 
 export const dynamic = 'force-static';
 
@@ -9,10 +10,7 @@ const routes = [
   '/v2/about/',
   '/v2/projects/',
   '/v2/playground/',
-  '/v2/playground/nagano/',
-  '/v2/playground/yatsugatake/',
-  '/v2/playground/shioiri/',
-  '/v2/playground/mizu/',
+  ...playgroundEntries.map((entry) => `/v2/playground/${entry.slug}/`),
   '/v2/3d-characters/',
   '/v2/focus-on/',
   '/v2/iii-exhibition-beginning/',
