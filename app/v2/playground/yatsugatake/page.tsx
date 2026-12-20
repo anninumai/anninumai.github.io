@@ -5,13 +5,41 @@ import '../playground.css';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: '山頂に立つと、なぜ声が出なくなるのか — Playground',
-  description: '会社の先輩に誘われて登った、八ヶ岳での初めての登山の記録。',
+  title: '山頂に立つと、なぜ声が出なくなるのか｜annin 岸本安維乃',
+  description: '会社の先輩に誘われて登った、八ヶ岳での初めての登山の記録。 annin（岸本安維乃）のPlayground。',
+  alternates: { canonical: 'https://anninumai.github.io/v2/playground/yatsugatake/' },
+  openGraph: {
+    title: '山頂に立つと、なぜ声が出なくなるのか｜annin 岸本安維乃',
+    description: '会社の先輩に誘われて登った、八ヶ岳での初めての登山の記録。 annin（岸本安維乃）のPlayground。',
+    url: 'https://anninumai.github.io/v2/playground/yatsugatake/',
+    siteName: 'annin｜岸本安維乃 Aino Kishimoto',
+    images: [{ url: '/assets/playground/yatsugatake-summit.webp', alt: '八ヶ岳の稜線と、遠くに重なる山並み' }],
+    locale: 'ja_JP',
+    type: 'article',
+    authors: ['岸本安維乃'],
+  },
+};
+
+const articleJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: '山頂に立つと、なぜ声が出なくなるのか',
+  description: '会社の先輩に誘われて登った、八ヶ岳での初めての登山の記録。 annin（岸本安維乃）のPlayground。',
+  image: 'https://anninumai.github.io/assets/playground/yatsugatake-summit.webp',
+  author: {
+    '@type': 'Person',
+    '@id': 'https://anninumai.github.io/v2/about/#person',
+    name: '岸本安維乃',
+    alternateName: ['annin', 'Aino Kishimoto'],
+  },
+  mainEntityOfPage: 'https://anninumai.github.io/v2/playground/yatsugatake/',
+  inLanguage: 'ja',
 };
 
 export default function PlaygroundYatsugatakePage() {
   return (
     <div className="playground-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
       <a className="skip" href="#playground-main">本文へ移動</a>
       <V2Header />
       <main id="playground-main" className="wrap playground-main playground-detail">

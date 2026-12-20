@@ -5,13 +5,41 @@ import '../playground.css';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: '-°C — Playground',
-  description: '家の前でホースの水飛沫を撮った、22秒の動画。',
+  title: '-°C｜annin 岸本安維乃',
+  description: '家の前でホースの水飛沫を撮った、22秒の動画。 annin（岸本安維乃）のPlayground。',
+  alternates: { canonical: 'https://anninumai.github.io/v2/playground/mizu/' },
+  openGraph: {
+    title: '-°C｜annin 岸本安維乃',
+    description: '家の前でホースの水飛沫を撮った、22秒の動画。 annin（岸本安維乃）のPlayground。',
+    url: 'https://anninumai.github.io/v2/playground/mizu/',
+    siteName: 'annin｜岸本安維乃 Aino Kishimoto',
+    images: [{ url: '/assets/playground/mizu-poster.webp', alt: '青空に広がる水しぶき' }],
+    locale: 'ja_JP',
+    type: 'article',
+    authors: ['岸本安維乃'],
+  },
+};
+
+const articleJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: '-°C',
+  description: '家の前でホースの水飛沫を撮った、22秒の動画。 annin（岸本安維乃）のPlayground。',
+  image: 'https://anninumai.github.io/assets/playground/mizu-poster.webp',
+  author: {
+    '@type': 'Person',
+    '@id': 'https://anninumai.github.io/v2/about/#person',
+    name: '岸本安維乃',
+    alternateName: ['annin', 'Aino Kishimoto'],
+  },
+  mainEntityOfPage: 'https://anninumai.github.io/v2/playground/mizu/',
+  inLanguage: 'ja',
 };
 
 export default function PlaygroundMizuPage() {
   return (
     <div className="playground-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
       <a className="skip" href="#playground-main">本文へ移動</a>
       <V2Header />
       <main id="playground-main" className="wrap playground-main playground-detail">

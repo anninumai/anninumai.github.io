@@ -5,13 +5,41 @@ import '../playground.css';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: '素材の匂いのする場所で — Playground',
-  description: '横須賀・汐入の古民家をみんなで改装した、場所作りの記録。',
+  title: '素材の匂いのする場所で｜annin 岸本安維乃',
+  description: '横須賀・汐入の古民家をみんなで改装した、場所作りの記録。 annin（岸本安維乃）のPlayground。',
+  alternates: { canonical: 'https://anninumai.github.io/v2/playground/shioiri/' },
+  openGraph: {
+    title: '素材の匂いのする場所で｜annin 岸本安維乃',
+    description: '横須賀・汐入の古民家をみんなで改装した、場所作りの記録。 annin（岸本安維乃）のPlayground。',
+    url: 'https://anninumai.github.io/v2/playground/shioiri/',
+    siteName: 'annin｜岸本安維乃 Aino Kishimoto',
+    images: [{ url: '/assets/playground/shioiri-hero.webp', alt: '夕日の中、木材を担いで運ぶ人' }],
+    locale: 'ja_JP',
+    type: 'article',
+    authors: ['岸本安維乃'],
+  },
+};
+
+const articleJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: '素材の匂いのする場所で',
+  description: '横須賀・汐入の古民家をみんなで改装した、場所作りの記録。 annin（岸本安維乃）のPlayground。',
+  image: 'https://anninumai.github.io/assets/playground/shioiri-hero.webp',
+  author: {
+    '@type': 'Person',
+    '@id': 'https://anninumai.github.io/v2/about/#person',
+    name: '岸本安維乃',
+    alternateName: ['annin', 'Aino Kishimoto'],
+  },
+  mainEntityOfPage: 'https://anninumai.github.io/v2/playground/shioiri/',
+  inLanguage: 'ja',
 };
 
 export default function PlaygroundShioiriPage() {
   return (
     <div className="playground-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
       <a className="skip" href="#playground-main">本文へ移動</a>
       <V2Header />
       <main id="playground-main" className="wrap playground-main playground-detail">

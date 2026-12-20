@@ -5,8 +5,18 @@ import './playground.css';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'Playground — annin | Aino Kishimoto',
-  description: '仕事の本線から少し外れた、好きで関わった寄り道の記録。',
+  title: 'Playground｜annin 岸本安維乃 Aino Kishimoto',
+  description: 'annin（岸本安維乃 / Aino Kishimoto）のPlayground。仕事の本線から少し外れた、好きで関わった寄り道の記録。',
+  alternates: { canonical: 'https://anninumai.github.io/v2/playground/' },
+  openGraph: {
+    title: 'Playground｜annin 岸本安維乃 Aino Kishimoto',
+    description: 'annin（岸本安維乃 / Aino Kishimoto）のPlayground。仕事の本線から少し外れた、好きで関わった寄り道の記録。',
+    url: 'https://anninumai.github.io/v2/playground/',
+    siteName: 'annin｜岸本安維乃 Aino Kishimoto',
+    images: [{ url: '/assets/playground/nagano-field.webp', alt: '長野の野山を背に、野外で集まる親子たち' }],
+    locale: 'ja_JP',
+    type: 'website',
+  },
 };
 
 const entries = [

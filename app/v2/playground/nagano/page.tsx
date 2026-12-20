@@ -5,13 +5,41 @@ import '../playground.css';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: '自然、夢中。 — Playground',
-  description: '長野の古民家で、複数の親子が一緒に暮らす滞在をサポートした記録。',
+  title: '自然、夢中。｜annin 岸本安維乃',
+  description: '長野の古民家で、複数の親子が一緒に暮らす滞在をサポートした記録。 annin（岸本安維乃）のPlayground。',
+  alternates: { canonical: 'https://anninumai.github.io/v2/playground/nagano/' },
+  openGraph: {
+    title: '自然、夢中。｜annin 岸本安維乃',
+    description: '長野の古民家で、複数の親子が一緒に暮らす滞在をサポートした記録。 annin（岸本安維乃）のPlayground。',
+    url: 'https://anninumai.github.io/v2/playground/nagano/',
+    siteName: 'annin｜岸本安維乃 Aino Kishimoto',
+    images: [{ url: '/assets/playground/nagano-field.webp', alt: '長野の野山を背に、野外で集まる親子たち' }],
+    locale: 'ja_JP',
+    type: 'article',
+    authors: ['岸本安維乃'],
+  },
+};
+
+const articleJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: '自然、夢中。',
+  description: '長野の古民家で、複数の親子が一緒に暮らす滞在をサポートした記録。 annin（岸本安維乃）のPlayground。',
+  image: 'https://anninumai.github.io/assets/playground/nagano-field.webp',
+  author: {
+    '@type': 'Person',
+    '@id': 'https://anninumai.github.io/v2/about/#person',
+    name: '岸本安維乃',
+    alternateName: ['annin', 'Aino Kishimoto'],
+  },
+  mainEntityOfPage: 'https://anninumai.github.io/v2/playground/nagano/',
+  inLanguage: 'ja',
 };
 
 export default function PlaygroundNaganoPage() {
   return (
     <div className="playground-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
       <a className="skip" href="#playground-main">本文へ移動</a>
       <V2Header />
       <main id="playground-main" className="wrap playground-main playground-detail">
