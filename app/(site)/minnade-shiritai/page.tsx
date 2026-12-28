@@ -43,7 +43,7 @@ export default function MinnadeShiritai() {
             tools={['Illustrator', 'Photoshop', 'InDesign']}
             team="STUDIO HOLIDAY"
             period="2024.04–08"
-            links={[{ label: '電通グループ統合レポート2025', href: 'https://www.group.dentsu.com/jp/sustainability/common/pdf/integrated-report2025.pdf' }]}
+            links={[{ label: '電通グループ統合レポート2025', href: 'https://www.group.dentsu.com/jp/sustainability/common/pdf/integrated-report2025.pdf' }, { label: '電通『みんなで知りたいダイバーシティ』公式ページ', href: 'https://www.dentsu.co.jp/knowledge/publish/diversity.html' }]}
           />
         </div>
       </section>
