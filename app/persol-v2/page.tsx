@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import { V2Header } from '../v2/v2-header';
+import { V2Header } from '../(site)/v2-header';
 import type { ReactNode } from 'react';
 import { ProjectNavV2 } from '../project-nav-v2';
 import { PersolIntro } from './persol-intro';
@@ -180,7 +180,7 @@ export default function PersolV2() {
           </figure>
         </section>
 
-        <ProjectNavV2 current="/v2/persol" />
+        <ProjectNavV2 current="/persol" />
       </main>
 
     </div>

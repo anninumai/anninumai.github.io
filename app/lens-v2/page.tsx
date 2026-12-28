@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import { V2Header } from '../v2/v2-header';
+import { V2Header } from '../(site)/v2-header';
 import { ProjectNavV2 } from '../project-nav-v2';
 import { ProjectIntroV2 } from '../project-intro-v2';
-import '../lens/lens.css';
+import './lens.css';
 import './lens-v2.css';
 
 export const dynamic = 'force-static';
@@ -200,7 +200,7 @@ export default function LensV2() {
           </div>
         </section>
 
-        <ProjectNavV2 current="/v2/lens" />
+        <ProjectNavV2 current="/lens" />
       </main>
 
     </div>

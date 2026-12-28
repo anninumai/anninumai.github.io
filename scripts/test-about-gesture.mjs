@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { advanceGesture, initialGestureState, gestureFrameAt, gestureFrames, gestureOpenness, gestureShowsProfile } from '../app/v2/about/gesture-sequence.ts';
-import { aboutStories } from '../app/v2/about/about-stories.ts';
+import { advanceGesture, initialGestureState, gestureFrameAt, gestureFrames, gestureOpenness, gestureShowsProfile } from '../app/(site)/about/gesture-sequence.ts';
+import { aboutStories } from '../app/(site)/about/about-stories.ts';
 
 await test('five photographs run open to closed to open across the viewport', () => {
   assert.equal(gestureFrames.length, 5);

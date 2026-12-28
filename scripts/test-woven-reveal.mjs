@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { performance } from 'node:perf_hooks';
-import { COLUMN_GAP, ROW_GAP, WOVEN_WIDTH, WOVEN_HEIGHT, wovenRevealClip, wovenRevealOutline } from '../app/v2/woven-reveal.ts';
+import { COLUMN_GAP, ROW_GAP, WOVEN_WIDTH, WOVEN_HEIGHT, wovenRevealClip, wovenRevealOutline } from '../app/(site)/woven-reveal.ts';
 
 function contains(points, x, y) {
   let inside = false;

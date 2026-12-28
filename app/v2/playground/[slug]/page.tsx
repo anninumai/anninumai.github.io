@@ -1,32 +1,9 @@
-import type { Metadata } from 'next';
-import { notFound } from 'next/navigation';
-import { getPlaygroundEntry, playgroundEntries } from '../entries';
-import { PlaygroundEntryPage, playgroundMetadata } from '../playground-entry';
-
+import { playgroundEntries } from '../../../(site)/playground/entries';
 export const dynamic = 'force-static';
-
-export function generateStaticParams() {
-  return playgroundEntries.map((entry) => ({ slug: entry.slug }));
-}
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}): Promise<Metadata> {
+export function generateStaticParams() { return playgroundEntries.map((entry) => ({ slug: entry.slug })); }
+export const metadata = { robots: { index: false, follow: true } };
+export default async function RedirectPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const entry = getPlaygroundEntry(slug);
-  if (!entry) return {};
-  return playgroundMetadata(entry);
-}
-
-export default async function PlaygroundArticlePage({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
-  const { slug } = await params;
-  const entry = getPlaygroundEntry(slug);
-  if (!entry) notFound();
-  return <PlaygroundEntryPage entry={entry} />;
+  const target = '/playground/' + slug + '/';
+  return (<main><meta httpEquiv="refresh" content={'0; url=' + target} /><p><a href={target}>annin | Aino Kishimoto</a></p></main>);
 }

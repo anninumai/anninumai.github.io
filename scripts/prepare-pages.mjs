@@ -24,35 +24,35 @@ async function prepareRoutes(directory) {
 // Playground記事は entries.ts の slug から自動で入る。
 async function writeSitemap() {
   const entriesSource = await readFile(
-    new URL('../app/v2/playground/entries.ts', import.meta.url),
+    new URL('../app/(site)/playground/entries.ts', import.meta.url),
     'utf8',
   );
   const playgroundRoutes = [...entriesSource.matchAll(/slug: '([^']+)'/g)].map(
-    (match) => `/v2/playground/${match[1]}/`,
+    (match) => `/playground/${match[1]}/`,
   );
   const routes = [
-    '/v2/',
-    '/v2/about/',
-    '/v2/projects/',
-    '/v2/playground/',
+    '/',
+    '/about/',
+    '/projects/',
+    '/playground/',
     ...playgroundRoutes,
-    '/v2/3d-characters/',
-    '/v2/focus-on/',
-    '/v2/iii-exhibition-beginning/',
-    '/v2/iii-exhibition-main/',
-    '/v2/knitted-display/',
-    '/v2/knitted-vj-system/',
-    '/v2/koho-tokyo/',
-    '/v2/lens/',
-    '/v2/minnade-shiritai/',
-    '/v2/octomorph/',
-    '/v2/persol/',
-    '/v2/rain-clock/',
-    '/v2/ryusei-wave/',
-    '/v2/sekisuihouse/',
-    '/v2/stop-motion-haptics/',
-    '/v2/summer/',
-    '/v2/x-couture/',
+    '/3d-characters/',
+    '/focus-on/',
+    '/iii-exhibition-beginning/',
+    '/iii-exhibition-main/',
+    '/knitted-display/',
+    '/knitted-vj-system/',
+    '/koho-tokyo/',
+    '/lens/',
+    '/minnade-shiritai/',
+    '/octomorph/',
+    '/persol/',
+    '/rain-clock/',
+    '/ryusei-wave/',
+    '/sekisuihouse/',
+    '/stop-motion-haptics/',
+    '/summer/',
+    '/x-couture/',
   ];
   const urls = routes
     .map((route) => `  <url><loc>https://anninumai.github.io${route}</loc></url>`)

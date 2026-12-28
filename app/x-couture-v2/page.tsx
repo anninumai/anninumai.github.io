@@ -1,7 +1,7 @@
 import { ProjectProcessPlateV2 } from '../project-process-plate-v2';
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import { V2Header } from '../v2/v2-header';
+import { V2Header } from '../(site)/v2-header';
 import type { ReactNode } from 'react';
 import { ProjectNavV2 } from '../project-nav-v2';
 import { ProjectIntroV2 } from '../project-intro-v2';
@@ -144,7 +144,7 @@ export default function XCoutureV2() {
           />
         </section>
 
-        <ProjectNavV2 current="/v2/x-couture" />
+        <ProjectNavV2 current="/x-couture" />
       </main>
 
     </div>

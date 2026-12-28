@@ -1,7 +1,7 @@
 import { ProjectProcessPlateV2 } from '../project-process-plate-v2';
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import { V2Header } from '../v2/v2-header';
+import { V2Header } from '../(site)/v2-header';
 import type { ReactNode } from 'react';
 import { ProjectNavV2 } from '../project-nav-v2';
 import { ProjectIntroV2 } from '../project-intro-v2';
@@ -167,7 +167,7 @@ export default function KnittedVJSystemV2() {
           </div>
         </section>
 
-        <ProjectNavV2 current="/v2/knitted-vj-system" />
+        <ProjectNavV2 current="/knitted-vj-system" />
       </main>
 
     </div>

@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { ProjectIntroV2, type ProjectLinkV2 } from './project-intro-v2';
 import { ProjectNavV2 } from './project-nav-v2';
-import { V2Header } from './v2/v2-header';
+import { V2Header } from './(site)/v2-header';
 import './experiment-case-v2.css';
 
 type Credit = { label: string; value: string };
