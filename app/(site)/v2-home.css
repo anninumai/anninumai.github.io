@@ -81,9 +81,22 @@ html:has(.v2-index) {
   object-position: center 87%;
 }
 
-/* Focus on: anchor the TOP crop to the left so the title and characters stay in frame. */
+/* Focus on: show the whole key visual smaller, letterboxed on its own
+   green ground, instead of cropping it to fill the card. */
+#project-focus-on > a {
+  background: #5d8062;
+}
+
 #project-focus-on .v2-project-visual img {
-  object-position: left center;
+  object-fit: contain;
+  object-position: center 42%;
+  padding: 11svh 9vw 19svh;
+}
+
+@media (max-width: 760px) {
+  #project-focus-on .v2-project-visual img {
+    padding: 16svh 5vw 24svh;
+  }
 }
 
 /* Knitted VJ's hero photo is stored sideways; the detail page corrects it

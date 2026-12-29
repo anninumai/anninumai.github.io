@@ -56,9 +56,26 @@
   margin-top: calc(25 * var(--v2-px, 1px));
 }
 
-/* Hero crop: anchor to the left so the title and characters stay in frame. */
-.focus-v2-case .focus-v2-hero-image img {
-  object-position: left center;
+/* Hero: show the whole key visual smaller, letterboxed on its own green
+   ground, instead of cropping it to fill the screen. */
+.v2-site .focus-v2-case main:has(#project-title) > .hero.wrap {
+  background: #5d8062;
+}
+
+.v2-site main:has(#project-title) > .hero .focus-v2-hero-image {
+  background: #5d8062;
+}
+
+.v2-site main:has(#project-title) > .hero.wrap .focus-v2-hero-image img {
+  object-fit: contain;
+  object-position: center 42%;
+  padding: 11svh 9vw 19svh;
+}
+
+@media (max-width: 760px) {
+  .v2-site main:has(#project-title) > .hero.wrap .focus-v2-hero-image img {
+    padding: 16svh 5vw 24svh;
+  }
 }
 
 .focus-v2-overview {

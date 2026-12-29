@@ -93,6 +93,16 @@
   object-fit: cover;
 }
 
+/* Focus on: whole key visual, letterboxed on its own green ground. */
+.projects-card[href="/focus-on/"] .projects-card-media {
+  background: #5d8062;
+}
+
+.projects-card[href="/focus-on/"] .projects-card-media img {
+  object-fit: contain;
+  padding: 7% 8%;
+}
+
 .projects-card-media .knitted-v2-upright-image {
   display: block;
   width: 100%;
