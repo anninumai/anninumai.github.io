@@ -1,10 +1,12 @@
 'use client';
 
 import { useMemo, useState } from 'react';
-import type { ArchiveProject } from '../portfolio-archive';
+import { LockedPlaceholder, type ArchiveProject } from '../portfolio-archive';
+import { useGatedProjects } from '../use-gated-projects';
 import { UprightImage } from '../../knitted-vj-system-v2/upright-photo';
 
-export function ProjectsIndex({ projects }: { projects: ArchiveProject[] }) {
+export function ProjectsIndex({ projects: initialProjects }: { projects: ArchiveProject[] }) {
+  const projects = useGatedProjects(initialProjects);
   const [selected, setSelected] = useState<string | null>(null);
 
   const tags = useMemo(() => {
@@ -48,7 +50,9 @@ export function ProjectsIndex({ projects }: { projects: ArchiveProject[] }) {
         {visible.map((project) => (
           <a key={project.href} className="projects-card" href={`${project.href}/`}>
             <span className="projects-card-media">
-              {project.upright ? (
+              {project.locked ? (
+                <LockedPlaceholder />
+              ) : project.upright ? (
                 <UprightImage src={project.image} alt="" width={project.upright[0]} height={project.upright[1]} />
               ) : (
                 <img src={project.image} alt="" loading="lazy" decoding="async" />
@@ -56,7 +60,9 @@ export function ProjectsIndex({ projects }: { projects: ArchiveProject[] }) {
             </span>
             <span className="projects-card-title">{project.title}</span>
             <span className="projects-card-subtitle">{project.subtitle}</span>
-            <span className="projects-card-tags">{project.categories.map((category) => `#${category}`).join(' ')}</span>
+            {project.locked ? null : (
+              <span className="projects-card-tags">{project.categories.map((category) => `#${category}`).join(' ')}</span>
+            )}
             {project.honor ? <span className="projects-card-honor">{project.honor}</span> : null}
           </a>
         ))}

@@ -102,19 +102,31 @@ export function LoginButton() {
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
-        aria-label="ログイン"
+        aria-label={loggedIn ? 'ログイン中' : 'ログイン'}
+        title={loggedIn ? 'ログイン中' : 'ログイン'}
         style={{
-          padding: '6px 14px',
+          width: 36,
+          height: 36,
+          padding: 0,
+          display: 'grid',
+          placeItems: 'center',
           border: '1px solid rgba(0,0,0,0.25)',
           borderRadius: 999,
-          background: 'rgba(255,255,255,0.85)',
-          color: '#111',
-          fontSize: 13,
+          background: loggedIn ? 'rgba(17,17,17,0.88)' : 'rgba(255,255,255,0.85)',
+          color: loggedIn ? '#fff' : '#111',
           cursor: 'pointer',
           backdropFilter: 'blur(6px)',
         }}
       >
-        {loggedIn ? 'ログイン中' : 'ログイン'}
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <rect x="4" y="11" width="16" height="10" rx="2" />
+          {loggedIn ? (
+            <path d="M8 11V7a4 4 0 0 1 7.7-1.5" />
+          ) : (
+            <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+          )}
+          <circle cx="12" cy="16" r="1" fill="currentColor" stroke="none" />
+        </svg>
       </button>
     </div>
   );

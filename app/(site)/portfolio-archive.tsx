@@ -3,6 +3,33 @@
 import { useEffect, useRef } from 'react';
 import type { CSSProperties } from 'react';
 import { UprightImage } from '../knitted-vj-system-v2/upright-photo';
+import { useGatedProjects } from './use-gated-projects';
+
+function LockedPlaceholder({ large = false }: { large?: boolean }) {
+  return (
+    <span
+      aria-hidden="true"
+      style={{
+        display: 'grid',
+        placeItems: 'center',
+        width: '100%',
+        height: '100%',
+        background: large
+          ? 'linear-gradient(160deg, #3a3a38 0%, #252522 70%)'
+          : 'linear-gradient(160deg, #ececea 0%, #e2e2df 100%)',
+        color: large ? 'rgba(255,255,255,0.75)' : 'rgba(26,26,26,0.45)',
+      }}
+    >
+      <svg width={large ? 44 : 28} height={large ? 44 : 28} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="4" y="11" width="16" height="10" rx="2" />
+        <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+        <circle cx="12" cy="16" r="1" fill="currentColor" stroke="none" />
+      </svg>
+    </span>
+  );
+}
+
+export { LockedPlaceholder };
 
 export type ArchiveProject = {
   title: string;
@@ -22,6 +49,8 @@ export type ArchiveProject = {
   video?: string;
   image: string;
   href: string;
+  // Placeholder entry for password-gated works; full data loads after login.
+  locked?: boolean;
 };
 
 // Native document scrolling keeps every work reachable even before hydration,
@@ -29,7 +58,8 @@ export type ArchiveProject = {
 // The overlay shows only the title, subtitle and role tags, bottom-anchored
 // like the detail hero intro. On the detail page the summary and the
 // remaining fact rows grow in from zero height and push them up.
-export function PortfolioArchive({ projects }: { projects: ArchiveProject[] }) {
+export function PortfolioArchive({ projects: initialProjects }: { projects: ArchiveProject[] }) {
+  const projects = useGatedProjects(initialProjects);
   const preloaded = useRef(new Set<string>());
   const cardRefs = useRef(new Map<string, HTMLElement>());
   const videoRefs = useRef(new Map<string, HTMLVideoElement>());
@@ -38,6 +68,7 @@ export function PortfolioArchive({ projects }: { projects: ArchiveProject[] }) {
   // document itself and preload its hero, so the TOP -> detail cut never
   // waits on (or visibly reloads) anything.
   const preloadHero = (project: ArchiveProject) => {
+    if (project.locked) return;
     const docKey = `doc:${project.href}`;
     if (!preloaded.current.has(docKey)) {
       preloaded.current.add(docKey);
@@ -104,7 +135,9 @@ export function PortfolioArchive({ projects }: { projects: ArchiveProject[] }) {
           >
             <a href={`${project.href}/`} onMouseEnter={() => preloadHero(project)} onFocus={() => preloadHero(project)}>
               <div className="v2-project-visual">
-                {project.video ? (
+                {project.locked ? (
+                  <LockedPlaceholder large />
+                ) : project.video ? (
                   <video muted loop playsInline preload="metadata" poster={project.image} src={project.video}
                     ref={(el) => { if (el) videoRefs.current.set(project.href, el); }} aria-hidden="true" />
                 ) : project.upright ? (
@@ -115,12 +148,13 @@ export function PortfolioArchive({ projects }: { projects: ArchiveProject[] }) {
                 )}
               </div>
               <span className="v2-project-shade" aria-hidden="true" />
-              <div className="v2-archive-copy" aria-label={`${project.title}：${project.subtitle}。担当：${project.categories.filter((c) => !project.themedCategories.includes(c)).join('、')}`}>
+              <div className="v2-archive-copy" aria-label={project.locked ? `${project.title}。${project.subtitle}` : `${project.title}：${project.subtitle}。担当：${project.categories.filter((c) => !project.themedCategories.includes(c)).join('、')}`}>
                 <div className="v2-archive-copy-main">
                   {project.honor ? <p className="v2-project-honor">{project.honor}</p> : null}
                   <h2>{project.title}</h2>
                   <p className="v2-project-subtitle"><strong>{project.subtitle}</strong></p>
                 </div>
+                {project.locked ? null : (
                 <dl className="v2-archive-facts">
                   <div>
                     <dt>担当カテゴリ</dt>
@@ -131,6 +165,7 @@ export function PortfolioArchive({ projects }: { projects: ArchiveProject[] }) {
                     </dd>
                   </div>
                 </dl>
+                )}
               </div>
             </a>
           </article>
