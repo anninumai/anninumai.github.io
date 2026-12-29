@@ -62,18 +62,18 @@
   background: #5d8062;
 }
 
-.v2-site main:has(#project-title) > .hero .focus-v2-hero-image {
+.v2-site .focus-v2-case main:has(#project-title) > .hero .focus-v2-hero-image {
   background: #5d8062;
 }
 
-.v2-site main:has(#project-title) > .hero.wrap .focus-v2-hero-image img {
+.v2-site .focus-v2-case main:has(#project-title) > .hero.wrap .focus-v2-hero-image img {
   object-fit: contain;
   object-position: center 42%;
   padding: 11svh 9vw 19svh;
 }
 
 @media (max-width: 760px) {
-  .v2-site main:has(#project-title) > .hero.wrap .focus-v2-hero-image img {
+  .v2-site .focus-v2-case main:has(#project-title) > .hero.wrap .focus-v2-hero-image img {
     padding: 16svh 5vw 24svh;
   }
 }
