@@ -46,7 +46,6 @@ async function writeSitemap() {
     '/lens/',
     '/minnade-shiritai/',
     '/octomorph/',
-    '/persol/',
     '/rain-clock/',
     '/ryusei-wave/',
     '/sekisuihouse/',

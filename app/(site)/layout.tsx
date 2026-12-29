@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { V2RouteReset } from './v2-route-reset';
+import { LoginButton } from '../login-gate';
 import './v2-scale.css';
 import './project-media.css';
 import './project-hero.css';
@@ -62,6 +63,7 @@ export default function V2Layout({ children }: { children: ReactNode }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }} />
       <V2RouteReset />
       {children}
+      <LoginButton />
     </div>
   );
 }
