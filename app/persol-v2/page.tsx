@@ -4,7 +4,7 @@ import PersolGate from './persol-gate';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'PERSOL AI Interview',
+  title: '非公開案件',
   description: 'パスワードをお持ちの方のみご覧いただける案件ページです。',
   robots: { index: false, follow: false },
 };

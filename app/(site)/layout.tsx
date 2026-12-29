@@ -44,8 +44,8 @@ const personJsonLd = {
         '編み物・テキスタイル',
       ],
       award: ['Campus Venture Grand Prix Osaka 最優秀賞（Focus on）', '電通テクノロジーとアイデアの学校 銀賞'],
+      // The password-gated work is intentionally not listed here either.
       workExample: [
-        { '@type': 'CreativeWork', name: 'PERSOL AI Interview', url: 'https://anninumai.github.io/persol' },
         { '@type': 'CreativeWork', name: '感覚過敏・発達学生向けアプリ Focus on', url: 'https://anninumai.github.io/focus-on', award: 'Campus Venture Grand Prix Osaka 最優秀賞' },
         { '@type': 'CreativeWork', name: 'Lens (Memory Maker)', url: 'https://anninumai.github.io/lens', award: 'Shibuya QWS Challenge 第22期 採択' },
         { '@type': 'CreativeWork', name: 'Stop Motion Haptics', url: 'https://anninumai.github.io/stop-motion-haptics', award: '東京大学制作展2026 出展' },
